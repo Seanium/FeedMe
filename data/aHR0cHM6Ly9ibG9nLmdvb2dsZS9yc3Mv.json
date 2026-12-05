@@ -1,0 +1,545 @@
+{
+  "sourceUrl": "https://blog.google/rss/",
+  "title": "News from Google",
+  "description": "News from Google",
+  "link": "https://blog.google/",
+  "items": [
+    {
+      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+      "link": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+      "pubDate": "Thu, 03 Dec 2026 18:30:00 +0000",
+      "isoDate": "2026-12-03T18:30:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_Googlebook_desktop.max-600x600.format-webp.webp\">Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls. See what's new.",
+      "contentSnippet": "Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls. See what's new.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Alexander Kuscher"
+        ],
+        "title": [
+          "Vice President, Product, Laptops & Tablets"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "谷歌笔记本12月更新提升了多任务处理能力，通过更流畅的虚拟桌面、固定侧边栏文件夹和游戏控制功能，使组织和管理更便捷。此次更新还优化了游戏体验。",
+        "en": "Googlebook's December update enhances multitasking with smoother virtual desks, pinned sidebar folders, and integrated Game Controls for improved organization and gaming. The update aims to streamline user experience by optimizing productivity and entertainment features."
+      },
+      "summary": "谷歌笔记本12月更新提升了多任务处理能力，通过更流畅的虚拟桌面、固定侧边栏文件夹和游戏控制功能，使组织和管理更便捷。此次更新还优化了游戏体验。"
+    },
+    {
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "isoDate": "2026-12-03T18:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp\">Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.",
+      "contentSnippet": "Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Elliott Breece"
+        ],
+        "title": [
+          "Product Manager"
+        ],
+        "department": [
+          "Google Labs"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "Pillowfort是一款由Google Labs开发的实验性游戏创作工具，用于构建、迭代和导出可玩的2D和3D游戏。它提供了一个实验性的画布平台，让游戏创作者能够实现创意。",
+        "en": "Pillowfort is an experimental game creation tool from Google Labs designed for building, iterating, and exporting playable 2D and 3D games. It provides a canvas for creators to develop and refine their game ideas."
+      },
+      "summary": "Pillowfort是一款由Google Labs开发的实验性游戏创作工具，用于构建、迭代和导出可玩的2D和3D游戏。它提供了一个实验性的画布平台，让游戏创作者能够实现创意。"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "isoDate": "2026-12-03T18:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "contentSnippet": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Trey Nguyen"
+        ],
+        "title": [
+          "Product Manager"
+        ],
+        "department": [
+          "Gemini API"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "Gemini API新增了会话中指令功能，允许在对话过程中更新系统指令和工具，同时保留提示缓存。这一更新提升了交互的灵活性和效率。",
+        "en": "The Gemini API now supports mid-conversation updates to system instructions and tools, allowing modifications without losing the prompt cache. This feature enables dynamic adjustments during interactions, enhancing flexibility and efficiency. Users can now refine responses in real time while maintaining context. The update ensures seamless integration of changes, preserving prior inputs for continuity. This capability improves the API's adaptability for various applications."
+      },
+      "summary": "Gemini API新增了会话中指令功能，允许在对话过程中更新系统指令和工具，同时保留提示缓存。这一更新提升了交互的灵活性和效率。"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-03T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+      "contentSnippet": "Here are Google’s latest AI updates from November 2026",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "News from Google Team"
+        ],
+        "title": [
+          ""
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "2026年11月，谷歌发布了最新的AI更新。内容主要包括相关技术进展和产品迭代。具体细节未详细说明，但涉及AI领域的核心进展。",
+        "en": "Google announced its latest AI updates in November 2026. The updates focus on enhancing AI capabilities, though specific details were not provided in the source. The announcement highlights Google's ongoing advancements in the field."
+      },
+      "summary": "2026年11月，谷歌发布了最新的AI更新。内容主要包括相关技术进展和产品迭代。具体细节未详细说明，但涉及AI领域的核心进展。"
+    },
+    {
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-03T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp\">Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+      "contentSnippet": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Gaurav Mohta"
+        ],
+        "title": [
+          "Product Manager"
+        ],
+        "department": [
+          "Google Research"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "MedGemma 2是公司最新推出的先进医疗AI开放模型。开发者可利用该模型为服务器或离线设备构建临床工具。该模型专为医疗领域设计，支持构建各类临床应用。",
+        "en": "MedGemma 2 is the company's most advanced open model for healthcare AI. It enables developers to create clinical tools for servers or offline devices. The model is designed to support health AI applications, providing a powerful and flexible platform for building innovative solutions in the healthcare sector."
+      },
+      "summary": "MedGemma 2是公司最新推出的先进医疗AI开放模型。开发者可利用该模型为服务器或离线设备构建临床工具。该模型专为医疗领域设计，支持构建各类临床应用。"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "isoDate": "2026-12-03T14:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "contentSnippet": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Sarah Armstrong"
+        ],
+        "title": [
+          "Contributor"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "文章标题为《3个双子座假日趋势及提示》。内容揭示2026年假日礼品购物、旅行计划和厨房交换的三大双子座趋势，并提供了相关提示。全文客观呈现关键信息，未涉及具体细节。",
+        "en": "The article highlights three Gemini holiday trends for 2026, focusing on gift shopping, travel plans, and kitchen swaps. It also provides prompts to explore these trends. The content outlines key insights into holiday consumer behavior and preferences, offering practical guidance for the season."
+      },
+      "summary": "文章标题为《3个双子座假日趋势及提示》。内容揭示2026年假日礼品购物、旅行计划和厨房交换的三大双子座趋势，并提供了相关提示。全文客观呈现关键信息，未涉及具体细节。"
+    },
+    {
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+      "pubDate": "Thu, 03 Dec 2026 12:54:00 +0000",
+      "isoDate": "2026-12-03T12:54:00.000Z",
+      "content": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+      "contentSnippet": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Heather Adkins"
+        ],
+        "title": [
+          "VP, Security Engineering"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "文章强调尽早采用后量子密码技术对组织更安全，自2015年起便积极倡导该转型。",
+        "en": "The article emphasizes the importance of transitioning to post-quantum cryptography for enhanced security. The author has been advocating for this shift since 2015, urging organizations to adopt it sooner for better protection. The focus is on aligning with U.S. government guidance on post-quantum cryptography."
+      },
+      "summary": "文章强调尽早采用后量子密码技术对组织更安全，自2015年起便积极倡导该转型。"
+    },
+    {
+      "title": "Stay ahead of culture with YouTube Insights.",
+      "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+      "pubDate": "Thu, 03 Dec 2026 09:26:00 +0000",
+      "isoDate": "2026-12-03T09:26:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YT_Insights_Social_Share.max-600x600.format-webp.webp\">Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
+      "contentSnippet": "Uncover real-time trending content, creators, products, and metrics with YouTube Insights—the evolution of Insights Finder.",
+      "creator": "",
+      "summaries": {
+        "zh": "YouTube Insights提供实时趋势内容、创作者、产品及指标，是Insights Finder的升级版本，帮助用户把握文化动态。",
+        "en": "YouTube Insights is an advanced tool that provides real-time data on trending content, creators, products, and metrics. It replaces the older Insights Finder, offering enhanced capabilities to help users stay updated with current trends on the platform. The tool enables users to analyze performance and identify popular elements for better engagement."
+      },
+      "summary": "YouTube Insights提供实时趋势内容、创作者、产品及指标，是Insights Finder的升级版本，帮助用户把握文化动态。"
+    },
+    {
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "pubDate": "Wed, 02 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-02T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp\">Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "contentSnippet": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Bo Li"
+        ],
+        "title": [
+          "Principal Research Scientist"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "Gemini 4 Live 和 Gemini 4 Live Translate 推出，提供更快的音频和实时翻译功能，支持 2,000 多种语音，具备主动视频和智能眼镜技术。",
+        "en": "Gemini 4 Live and Gemini 4 Live Translate introduce enhanced audio and live translation capabilities. They feature over 2,000 voices, proactive video technology, and intelligent eyewear. The updates aim to improve real-time communication and user experience."
+      },
+      "summary": "Gemini 4 Live 和 Gemini 4 Live Translate 推出，提供更快的音频和实时翻译功能，支持 2,000 多种语音，具备主动视频和智能眼镜技术。"
+    },
+    {
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "pubDate": "Wed, 02 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-02T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.max-600x600.format-webp.webp\">See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+      "contentSnippet": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and more.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Lindsay Schneider"
+        ],
+        "title": [
+          "Contributor"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "文章标题：《看看14位开发者如何使用Gemini 4模型创作》\n\n文章内容：介绍了14位开发者使用Gemini 4碳、氢、霓虹模型创作的项目，包括发光的3D地球、巴黎光学实验室等。",
+        "en": "The article showcases 14 projects created using Gemini 4 models, including a glowing 3D Earth, a Parisian optics lab, and other diverse creations. The projects utilize Gemini 4 Carbon, Hydrogen, and Neon versions."
+      },
+      "summary": "文章标题：《看看14位开发者如何使用Gemini 4模型创作》\n\n文章内容：介绍了14位开发者使用Gemini 4碳、氢、霓虹模型创作的项目，包括发光的3D地球、巴黎光学实验室等。"
+    },
+    {
+      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/691A1676.max-600x600.format-webp.webp\">Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "contentSnippet": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "creator": "",
+      "summaries": {
+        "zh": "谷歌宣布在乔治亚州哥伦比亚县投资17亿美元建设新数据中心园区。该项目将创造数千个工作岗位，并为当地能源计划提供资金支持。投资涵盖能源、基础设施和社区建设。",
+        "en": "Google is investing $17 billion in a new data center campus in Columbia County, Georgia. The project aims to create thousands of jobs and support local energy programs through infrastructure improvements. The announcement highlights the company's commitment to expanding its presence in the region while contributing to community development."
+      },
+      "summary": "谷歌宣布在乔治亚州哥伦比亚县投资17亿美元建设新数据中心园区。该项目将创造数千个工作岗位，并为当地能源计划提供资金支持。投资涵盖能源、基础设施和社区建设。"
+    },
+    {
+      "title": "6 tips to stay safe online and spot modern advertising scams",
+      "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_copy.max-600x600.format-webp.webp\">Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+      "contentSnippet": "Learn how to spot scam ads, verify advertisers’ identities, and outsmart bad actors with these online safety tips from Google.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Karen Courington"
+        ],
+        "title": [
+          "VP, Trust & Safety, Consumer"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "谷歌提供六条在线安全建议，帮助用户识别诈骗广告、核实广告主身份，以应对网络不良行为者。建议包括留意可疑链接、检查网站安全证书、不轻易透露个人信息等。通过这些方法，用户能有效提高网络安全意识，避免上当受骗。",
+        "en": "Google offers six tips to enhance online safety and identify modern advertising scams. Key advice includes spotting fraudulent ads, verifying advertisers' identities, and avoiding suspicious links. The tips aim to help users outsmart malicious actors and protect their personal information. The guidance emphasizes vigilance and due diligence when navigating online advertising."
+      },
+      "summary": "谷歌提供六条在线安全建议，帮助用户识别诈骗广告、核实广告主身份，以应对网络不良行为者。建议包括留意可疑链接、检查网站安全证书、不轻易透露个人信息等。通过这些方法，用户能有效提高网络安全意识，避免上当受骗。"
+    },
+    {
+      "title": "December Android Drop: Share moments with tap to share, video maker, and more",
+      "link": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "isoDate": "2026-12-01T19:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_VideoThumbnail_2096x1182.max-600x600.format-webp.webp\">Share photos with a tap, create polished videos, express yourself with 3D emoji, and more.",
+      "contentSnippet": "Share photos with a tap, create polished videos, express yourself with 3D emoji, and more.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Bjørn Kilburn"
+        ],
+        "title": [
+          "VP PM & UX Android"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "本月安卓更新：轻点分享照片，制作精良视频，使用3D表情等新功能。",
+        "en": "The December Android update introduces a tap-to-share feature for photos, a video maker for creating polished videos, and 3D emoji for expressive communication. These enhancements aim to improve user interaction and creativity."
+      },
+      "summary": "本月安卓更新：轻点分享照片，制作精良视频，使用3D表情等新功能。"
+    },
+    {
+      "title": "4 new updates in the Android 17 December release",
+      "link": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "isoDate": "2026-12-01T19:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Header-A17-Dec-26-V8.max-600x600.format-webp.webp\">The Android 17 December release brings custom color hues, Auracast™ voice broadcast, and new security tools.",
+      "contentSnippet": "The Android 17 December release brings custom color hues, Auracast™ voice broadcast, and new security tools.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Bjørn Kilburn"
+        ],
+        "title": [
+          "VP PM & UX Android"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "安卓12月17日更新包含自定义色彩、Auracast™语音广播及新安全工具。",
+        "en": "The Android 17 December release includes custom color hues, Auracast™ voice broadcast support, and new security tools."
+      },
+      "summary": "安卓12月17日更新包含自定义色彩、Auracast™语音广播及新安全工具。"
+    },
+    {
+      "title": "Create polished videos out of your everyday clips in Google Photos.",
+      "link": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
+      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "isoDate": "2026-12-01T19:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Social_share.max-600x600.format-webp.webp\">Turn everyday clips into polished highlight reels with the Google Photos video maker. Use smart beat-matching and curated templates. Create your video.",
+      "contentSnippet": "Turn everyday clips into polished highlight reels with the Google Photos video maker. Use smart beat-matching and curated templates. Create your video.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Luke Tristram"
+        ],
+        "title": [
+          "Senior Product Manager, Google Photos"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "谷歌相册视频制作工具可将日常片段转化为精良的高光集锦。该工具采用智能节拍匹配和精选模板，帮助用户轻松制作视频。",
+        "en": "Google Photos offers a video maker to transform everyday clips into polished highlight reels. The tool uses smart beat-matching and curated templates to enhance videos. Users can easily create their own videos with these features."
+      },
+      "summary": "谷歌相册视频制作工具可将日常片段转化为精良的高光集锦。该工具采用智能节拍匹配和精选模板，帮助用户轻松制作视频。"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp\">CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "contentSnippet": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Shekoofeh Azizi"
+        ],
+        "title": [
+          "Senior Staff Research Scientist and Research Lead"
+        ],
+        "department": [
+          "Google DeepMind"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "CellGemma是一种预测人类细胞对候选治疗药物反应的工具，旨在帮助研究人员优化癌症治疗策略。该技术通过分析细胞响应，为癌症研究提供高效的数据支持，加速新疗法的开发进程。",
+        "en": "CellGemma is a tool designed to predict human cell responses to candidate cancer treatments. It aids researchers in prioritizing therapy strategies by forecasting how cells will react to various treatments. The technology aims to accelerate cancer research by providing insights into treatment effectiveness early in the development process."
+      },
+      "summary": "CellGemma是一种预测人类细胞对候选治疗药物反应的工具，旨在帮助研究人员优化癌症治疗策略。该技术通过分析细胞响应，为癌症研究提供高效的数据支持，加速新疗法的开发进程。"
+    },
+    {
+      "title": "Look back at your year with YouTube Recap",
+      "link": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Cover_-_Screens_Only_-_White_-_.max-600x600.format-webp.webp\">Explore your 2026 YouTube Recap for a personalized look at your top creators and viewing habits. See your year in review and get the details.",
+      "contentSnippet": "Explore your 2026 YouTube Recap for a personalized look at your top creators and viewing habits. See your year in review and get the details.",
+      "creator": "",
+      "summaries": {
+        "zh": "YouTube Recap 2026提供个性化回顾，展示您最常关注的创作者和观看习惯。通过该功能，您可以查看年度观看总结，了解详细数据。",
+        "en": "YouTube Recap allows users to explore their personalized 2026 viewing habits, highlighting top creators and activities. The feature provides a year-in-review summary of their YouTube engagement."
+      },
+      "summary": "YouTube Recap 2026提供个性化回顾，展示您最常关注的创作者和观看习惯。通过该功能，您可以查看年度观看总结，了解详细数据。"
+    },
+    {
+      "title": "YouTube’s 2026 end-of-year lists are here",
+      "link": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY2026-Thumbnails_Desktop.max-600x600.format-webp.webp\">YouTube’s 2026 end-of-year lists highlight top trends like Grand Theft Auto VI and The Backrooms. Explore the full creator and song rankings here.",
+      "contentSnippet": "YouTube’s 2026 end-of-year lists highlight top trends like Grand Theft Auto VI and The Backrooms. Explore the full creator and song rankings here.",
+      "creator": "",
+      "summaries": {
+        "zh": "YouTube发布了2026年年度榜单，涵盖热门趋势如《侠盗猎车手VI》和《回廊》。榜单还包括创作者和歌曲排名，详情请查看完整榜单。",
+        "en": "YouTube’s 2026 end-of-year lists feature top trends, including Grand Theft Auto VI and The Backrooms. The lists also include creator and song rankings. For full details, visit the official YouTube page."
+      },
+      "summary": "YouTube发布了2026年年度榜单，涵盖热门趋势如《侠盗猎车手VI》和《回廊》。榜单还包括创作者和歌曲排名，详情请查看完整榜单。"
+    },
+    {
+      "title": "4 artists debut works from our first Dataland residency",
+      "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00_Hero_Video_Thumbnail_2096x11.max-600x600.format-webp.webp\">Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts & Culture.",
+      "contentSnippet": "Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts & Culture.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Refik Anadol"
+        ],
+        "title": [
+          "Artist and Co-Founder, Dataland"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "四位艺术家在DATALAND的\"Plus Ultra\"活动中首次展示新作，这些作品通过谷歌艺术与文化组织的AI驻留项目创作而成。",
+        "en": "Four artists debuted new artworks titled \"Plus Ultra\" at DATALAND, created during an AI residency with Google Arts & Culture."
+      },
+      "summary": "四位艺术家在DATALAND的\"Plus Ultra\"活动中首次展示新作，这些作品通过谷歌艺术与文化组织的AI驻留项目创作而成。"
+    },
+    {
+      "title": "Ask Family Link makes managing parental controls easier",
+      "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-01T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-webp.webp\">Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
+      "contentSnippet": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Mindy Brooks"
+        ],
+        "title": [
+          "VP, Product Management"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "《Ask Family Link》是一款帮助家长管理儿童设备控制的应用。用户可通过提问了解孩子的屏幕使用情况，并获取定制化建议，简化管理流程。",
+        "en": "Ask Family Link simplifies parental control management by allowing parents to monitor children's screen time and receive tailored guidance through questions. The tool enables easy oversight and adjustment of settings, helping parents understand their kids' digital usage better."
+      },
+      "summary": "《Ask Family Link》是一款帮助家长管理儿童设备控制的应用。用户可通过提问了解孩子的屏幕使用情况，并获取定制化建议，简化管理流程。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:03:44.635Z"
+}

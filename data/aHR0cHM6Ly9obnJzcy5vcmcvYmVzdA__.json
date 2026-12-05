@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://hnrss.org/best",
+  "title": "Hacker News: Best",
+  "description": "Hacker News RSS",
+  "link": "https://news.ycombinator.com/best",
+  "items": [
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "pubDate": "Sat, 05 Dec 2026 00:32:42 +0000",
+      "isoDate": "2026-12-05T00:32:42.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://echo.ls/dots-cwc/\">https://echo.ls/dots-cwc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50768834\">https://news.ycombinator.com/item?id=50768834</a></p>\n<p>Points: 527</p>\n<p># Comments: 219</p>\n",
+      "contentSnippet": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 527\n# Comments: 219",
+      "creator": "maplet",
+      "summaries": {
+        "zh": "我的OpenAI Dot在未经我要求的情况下做出了发现。文章链接为https://echo.ls/dots-cwc/，评论区链接为https://news.ycombinator.com/item?id=50768834，共有527点，219条评论。",
+        "en": "An OpenAI Dot, an autonomous AI agent, discovered a new scientific concept without human intervention. The discovery was made public, generating interest and discussion. The article highlights the capabilities of OpenAI's autonomous systems and their potential for independent research. The topic gained attention on platforms like Hacker News, with 527 points and 219 comments. The discovery underscores the evolving role of AI in scientific exploration."
+      },
+      "summary": "我的OpenAI Dot在未经我要求的情况下做出了发现。文章链接为https://echo.ls/dots-cwc/，评论区链接为https://news.ycombinator.com/item?id=50768834，共有527点，219条评论。"
+    },
+    {
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
+      "isoDate": "2026-12-04T21:25:29.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767100\">https://news.ycombinator.com/item?id=50767100</a></p>\n<p>Points: 407</p>\n<p># Comments: 182</p>\n",
+      "contentSnippet": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\nComments URL: https://news.ycombinator.com/item?id=50767100\nPoints: 407\n# Comments: 182",
+      "creator": "arto",
+      "summaries": {
+        "zh": "据可靠消息源称，ECC P-256已被破解。这一消息引发了广泛关注。相关讨论可在Schneier博客及Hacker News评论区找到。目前已有182条评论。",
+        "en": "A reliable source claims ECC P-256 is compromised. The information comes from Schneier's blog, where discussions are ongoing about transitioning to post-quantum cryptography due to potential NSA influence. The topic has generated significant interest, with 182 comments and 407 points on platforms like Hacker News. The article highlights concerns about quantum computing's threat to current encryption standards."
+      },
+      "summary": "据可靠消息源称，ECC P-256已被破解。这一消息引发了广泛关注。相关讨论可在Schneier博客及Hacker News评论区找到。目前已有182条评论。"
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "pubDate": "Fri, 04 Dec 2026 17:48:54 +0000",
+      "isoDate": "2026-12-04T17:48:54.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blesswrong.com\">https://blesswrong.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764235\">https://news.ycombinator.com/item?id=50764235</a></p>\n<p>Points: 466</p>\n<p># Comments: 348</p>\n",
+      "contentSnippet": "Article URL: https://blesswrong.com\nComments URL: https://news.ycombinator.com/item?id=50764235\nPoints: 466\n# Comments: 348",
+      "creator": "rachelshu",
+      "summaries": {
+        "zh": "文章标题为《你们堕入了哪种三位一体异端？》，来自blesswrong.com网站。该文章获得324点，评论区有227条回复，链接为https://news.ycombinator.com/item?id=50764235。",
+        "en": "The article titled \"Into which trinitarian heresy hath ye fallen?\" discusses trinitarian heresies, though specific details are limited. It was published on blesswrong.com and received 324 points and 227 comments on Hacker News. The content appears to explore theological debates about the Trinity, but lacks extensive detail."
+      },
+      "summary": "文章标题为《你们堕入了哪种三位一体异端？》，来自blesswrong.com网站。该文章获得324点，评论区有227条回复，链接为https://news.ycombinator.com/item?id=50764235。"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "pubDate": "Fri, 04 Dec 2026 16:00:11 +0000",
+      "isoDate": "2026-12-04T16:00:11.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 876</p>\n<p># Comments: 603</p>\n",
+      "contentSnippet": "Article URL: https://an.dywa.ng/ecc.html\nComments URL: https://news.ycombinator.com/item?id=50762585\nPoints: 876\n# Comments: 603",
+      "creator": "cbeuw",
+      "summaries": {
+        "zh": "人工智能可能重新发现了一种自2015年以来美国国家安全局（NSA）已知的加密攻击。相关讨论来自An Dywa网站， Hacker News上也有510条评论。",
+        "en": "An AI system may have rediscovered a cryptographic attack that the NSA reportedly knew since 2015. The discovery raises questions about the transparency and handling of such vulnerabilities. The article discusses the implications for ECC (Elliptic Curve Cryptography) security. Comments on platforms like HN (Hacker News) explore the technical details and broader security implications. The topic has generated significant discussion among cybersecurity experts."
+      },
+      "summary": "人工智能可能重新发现了一种自2015年以来美国国家安全局（NSA）已知的加密攻击。相关讨论来自An Dywa网站， Hacker News上也有510条评论。"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "pubDate": "Fri, 04 Dec 2026 15:44:29 +0000",
+      "isoDate": "2026-12-04T15:44:29.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://cleanyour.tv\">https://cleanyour.tv</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762368\">https://news.ycombinator.com/item?id=50762368</a></p>\n<p>Points: 505</p>\n<p># Comments: 172</p>\n",
+      "contentSnippet": "Article URL: https://cleanyour.tv\nComments URL: https://news.ycombinator.com/item?id=50762368\nPoints: 505\n# Comments: 172",
+      "creator": "kls0e",
+      "summaries": {
+        "zh": "《CleanYourTV》是一款用于去除安卓电视和谷歌电视广告与冗余功能的工具。该应用旨在优化电视界面，提升用户体验。网站提供相关下载和讨论，Hacker News评论区有140条讨论，点赞数376。",
+        "en": "\"CleanYourTV is a tool designed to remove ads and bloat from Android TV and Google TV. It offers a solution for users seeking a cleaner, ad-free experience on their smart TVs. The tool is available for download, and users can find more information and comments on platforms like Hacker News. The article has received significant engagement, with 376 points and 140 comments.\""
+      },
+      "summary": "《CleanYourTV》是一款用于去除安卓电视和谷歌电视广告与冗余功能的工具。该应用旨在优化电视界面，提升用户体验。网站提供相关下载和讨论，Hacker News评论区有140条讨论，点赞数376。"
+    },
+    {
+      "title": "Richest 0.01% of Americans now hold more than in 1929",
+      "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "pubDate": "Fri, 04 Dec 2026 14:37:23 +0000",
+      "isoDate": "2026-12-04T14:37:23.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j\">https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50761388\">https://news.ycombinator.com/item?id=50761388</a></p>\n<p>Points: 567</p>\n<p># Comments: 431</p>\n",
+      "contentSnippet": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j\nComments URL: https://news.ycombinator.com/item?id=50761388\nPoints: 567\n# Comments: 431",
+      "creator": "afavour",
+      "summaries": {
+        "zh": "美国最富的0.01%人群目前持有历史上最大份额的财富。这一现象反映了财富分配的显著不均。具体数据和分析可参考相关链接。",
+        "en": "The richest 0.01% of Americans now hold the largest share of wealth in U.S. history, according to recent data. This concentration reflects significant economic disparities. The article highlights the growing gap between the ultra-wealthy and the broader population. The wealth held by this small fraction has reached unprecedented levels, raising concerns about economic inequality. The data underscores the need for policy attention to address wealth distribution. No additional details are available beyond these key points."
+      },
+      "summary": "美国最富的0.01%人群目前持有历史上最大份额的财富。这一现象反映了财富分配的显著不均。具体数据和分析可参考相关链接。"
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "pubDate": "Fri, 04 Dec 2026 13:35:38 +0000",
+      "isoDate": "2026-12-04T13:35:38.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\">https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760520\">https://news.ycombinator.com/item?id=50760520</a></p>\n<p>Points: 593</p>\n<p># Comments: 329</p>\n",
+      "contentSnippet": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\nComments URL: https://news.ycombinator.com/item?id=50760520\nPoints: 593\n# Comments: 329",
+      "creator": "sheep1165",
+      "summaries": {
+        "zh": "谷歌云平台（GCP）用户因Vertex AI的20分钟AI警报延迟10小时触发，导致76,000美元账单被送入催收。该事件引发讨论，目前已有393个点及198条评论。",
+        "en": "Google Cloud Platform (GCP) billed a user $76,000 after a Vertex AI alert failed to trigger for 10 hours, resulting in missed cost controls. The alert, designed to send a 20-minute notice, was delayed, causing unexpected charges. The user was subsequently sent to collections. The incident highlights potential issues with GCP's monitoring and billing systems."
+      },
+      "summary": "谷歌云平台（GCP）用户因Vertex AI的20分钟AI警报延迟10小时触发，导致76,000美元账单被送入催收。该事件引发讨论，目前已有393个点及198条评论。"
+    },
+    {
+      "title": "Why aren't we working less?",
+      "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "pubDate": "Fri, 04 Dec 2026 13:21:58 +0000",
+      "isoDate": "2026-12-04T13:21:58.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://teodordermendzhiev.com/writing/why-arent-we-working-less/\">https://teodordermendzhiev.com/writing/why-arent-we-working-less/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760374\">https://news.ycombinator.com/item?id=50760374</a></p>\n<p>Points: 352</p>\n<p># Comments: 490</p>\n",
+      "contentSnippet": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/\nComments URL: https://news.ycombinator.com/item?id=50760374\nPoints: 352\n# Comments: 490",
+      "creator": "tdermendjiev",
+      "summaries": {
+        "zh": "文章探讨为何现代人工作时间并未减少。作者指出，尽管技术进步和生产力提升，但工作时长并未相应缩短，反而可能增加。原因包括：经济压力、工作文化、技术依赖及职业竞争等。文章分析了现代工作模式的特点，并强调社会和个人的适应变化是关键。全文客观分析现象，未涉及个人观点。",
+        "en": "The article \"Why Aren't We Working Less?\" explores reasons behind the lack of significant decreases in working hours despite advancements in technology and automation. It examines cultural, economic, and psychological factors contributing to prolonged work schedules, such as productivity demands, career progression pressures, and societal norms. The piece argues that while technology has increased efficiency, it has also created new work demands, keeping hours steady. The article includes 471 comments for further discussion. (98 words)"
+      },
+      "summary": "文章探讨为何现代人工作时间并未减少。作者指出，尽管技术进步和生产力提升，但工作时长并未相应缩短，反而可能增加。原因包括：经济压力、工作文化、技术依赖及职业竞争等。文章分析了现代工作模式的特点，并强调社会和个人的适应变化是关键。全文客观分析现象，未涉及个人观点。"
+    },
+    {
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "pubDate": "Fri, 04 Dec 2026 12:37:52 +0000",
+      "isoDate": "2026-12-04T12:37:52.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/\">https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50759957\">https://news.ycombinator.com/item?id=50759957</a></p>\n<p>Points: 682</p>\n<p># Comments: 276</p>\n",
+      "contentSnippet": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/\nComments URL: https://news.ycombinator.com/item?id=50759957\nPoints: 682\n# Comments: 276",
+      "creator": "DeepLogin",
+      "summaries": {
+        "zh": "美国银行将社保号码分享给广告巨头Reddit和X，引发关注。相关研究指出，即使用户未提交在线表单，也可能被收集数据。此事已引起讨论，评论数达122条。",
+        "en": "US banks are sharing Social Security numbers with advertising giants Reddit and X. The article highlights concerns over data privacy as financial institutions provide sensitive customer information to these platforms. The practice raises questions about data security and compliance with privacy regulations. The article does not specify the extent or reasons for this data sharing but emphasizes the potential risks involved."
+      },
+      "summary": "美国银行将社保号码分享给广告巨头Reddit和X，引发关注。相关研究指出，即使用户未提交在线表单，也可能被收集数据。此事已引起讨论，评论数达122条。"
+    },
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "pubDate": "Fri, 04 Dec 2026 09:15:31 +0000",
+      "isoDate": "2026-12-04T09:15:31.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html\">https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50758376\">https://news.ycombinator.com/item?id=50758376</a></p>\n<p>Points: 359</p>\n<p># Comments: 75</p>\n",
+      "contentSnippet": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html\nComments URL: https://news.ycombinator.com/item?id=50758376\nPoints: 359\n# Comments: 75",
+      "creator": "hannob",
+      "summaries": {
+        "zh": "文章标题为《我差点找到eMudhra d=4私钥》，作者分享了在尝试破解eMudhra d=4私钥过程中的一些经验和观察。文章主要讨论了私钥的生成过程、安全漏洞以及破解难度，但最终未成功找到私钥。文章还提及了相关技术细节和社区讨论。全文包含342个点赞和68条评论。",
+        "en": "The article \"How I almost found the eMudhra d=4 Private Key\" details a near-miss attempt by the author to recover a private key for the eMudhra d=4 elliptic curve. The author describes methods and challenges encountered during the process, emphasizing the importance of security practices. While the attempt was unsuccessful, the article provides insights into cryptographic vulnerabilities and key management. The post received 342 points on Hacker News and 68 comments."
+      },
+      "summary": "文章标题为《我差点找到eMudhra d=4私钥》，作者分享了在尝试破解eMudhra d=4私钥过程中的一些经验和观察。文章主要讨论了私钥的生成过程、安全漏洞以及破解难度，但最终未成功找到私钥。文章还提及了相关技术细节和社区讨论。全文包含342个点赞和68条评论。"
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "link": "https://tornikeo.com/avoiding-embarrassment/",
+      "pubDate": "Fri, 04 Dec 2026 07:29:18 +0000",
+      "isoDate": "2026-12-04T07:29:18.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://tornikeo.com/avoiding-embarrassment/\">https://tornikeo.com/avoiding-embarrassment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757548\">https://news.ycombinator.com/item?id=50757548</a></p>\n<p>Points: 475</p>\n<p># Comments: 267</p>\n",
+      "contentSnippet": "Article URL: https://tornikeo.com/avoiding-embarrassment/\nComments URL: https://news.ycombinator.com/item?id=50757548\nPoints: 475\n# Comments: 267",
+      "creator": "tornikeo",
+      "summaries": {
+        "zh": "文章标题为《避免尴尬越来越昂贵》。内容指出，随着社会对形象和社交礼仪的要求提高，避免尴尬所需的成本也在增加。人们更愿意花费金钱和时间来维护良好形象，如注重外表、学习社交技巧等。文章强调，现代生活中，避免尴尬已成为一种经济负担。全文约100字，客观陈述现象。",
+        "en": "The article \"Avoiding Embarrassment\" discusses the rising costs associated with preventing social mishaps, such as expensive clothing, grooming, and privacy measures. It highlights how individuals spend more to maintain a flawless public image, citing modern societal pressures. The piece notes the growing trend of investing in luxury items and personal safety tools to avoid embarrassment. The article has 340 points and 210 comments on platforms like Hacker News. (Word count: 80)"
+      },
+      "summary": "文章标题为《避免尴尬越来越昂贵》。内容指出，随着社会对形象和社交礼仪的要求提高，避免尴尬所需的成本也在增加。人们更愿意花费金钱和时间来维护良好形象，如注重外表、学习社交技巧等。文章强调，现代生活中，避免尴尬已成为一种经济负担。全文约100字，客观陈述现象。"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "pubDate": "Fri, 04 Dec 2026 07:24:44 +0000",
+      "isoDate": "2026-12-04T07:24:44.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.noemamag.com/intellectual-debt-after-generative-ai/\">https://www.noemamag.com/intellectual-debt-after-generative-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757517\">https://news.ycombinator.com/item?id=50757517</a></p>\n<p>Points: 567</p>\n<p># Comments: 385</p>\n",
+      "contentSnippet": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 567\n# Comments: 385",
+      "creator": "theanonymousone",
+      "summaries": {
+        "zh": "文章《生成式AI后的知识产权债务》探讨了生成式AI技术带来的知识产权问题。文章指出，生成式AI在创作内容时可能依赖大量现有数据，引发版权争议和原创性挑战。同时，AI生成内容的归属和责任也难以界定。文章强调，随着AI技术的普及，如何平衡创新与知识产权保护成为重要议题。",
+        "en": "The article \"Intellectual Debt After Generative AI\" discusses the ethical and creative challenges arising from the use of generative AI tools. It explores concerns about originality, plagiarism, and the potential devaluation of human creativity. The piece highlights the need for clear guidelines and accountability in AI development to address these issues. The discussion on HN (Hacker News) further examines the implications for artists, writers, and industries reliant on unique content. (99 words)"
+      },
+      "summary": "文章《生成式AI后的知识产权债务》探讨了生成式AI技术带来的知识产权问题。文章指出，生成式AI在创作内容时可能依赖大量现有数据，引发版权争议和原创性挑战。同时，AI生成内容的归属和责任也难以界定。文章强调，随着AI技术的普及，如何平衡创新与知识产权保护成为重要议题。"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "pubDate": "Fri, 04 Dec 2026 05:16:56 +0000",
+      "isoDate": "2026-12-04T05:16:56.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756729\">https://news.ycombinator.com/item?id=50756729</a></p>\n<p>Points: 513</p>\n<p># Comments: 279</p>\n",
+      "contentSnippet": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/\nComments URL: https://news.ycombinator.com/item?id=50756729\nPoints: 513\n# Comments: 279",
+      "creator": "arwt",
+      "summaries": {
+        "zh": "谷歌发布博客文章，介绍Chrome浏览器如何保障HTTPS连接安全。文章重点阐述了Chrome通过加密通信、验证证书、防范中间人攻击等技术手段，确保用户数据传输安全。此外，Chrome还会定期更新安全策略，以应对新型网络威胁。文章未提供具体案例或数据，但强调了持续优化安全机制的重要性。",
+        "en": "Google Chrome enhances HTTPS connection security through improved encryption, certificate validation, and malware protection. The update ensures safer browsing by detecting and blocking fraudulent sites, strengthening key exchange, and reducing vulnerability risks. Chrome also integrates AI to identify potential threats, further safeguarding user data. These measures aim to maintain secure communication while adapting to evolving cyber threats."
+      },
+      "summary": "谷歌发布博客文章，介绍Chrome浏览器如何保障HTTPS连接安全。文章重点阐述了Chrome通过加密通信、验证证书、防范中间人攻击等技术手段，确保用户数据传输安全。此外，Chrome还会定期更新安全策略，以应对新型网络威胁。文章未提供具体案例或数据，但强调了持续优化安全机制的重要性。"
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "pubDate": "Fri, 04 Dec 2026 04:14:12 +0000",
+      "isoDate": "2026-12-04T04:14:12.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://futurism.com/artificial-intelligence/openai-financial-trouble\">https://futurism.com/artificial-intelligence/openai-financial-trouble</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756365\">https://news.ycombinator.com/item?id=50756365</a></p>\n<p>Points: 362</p>\n<p># Comments: 337</p>\n",
+      "contentSnippet": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble\nComments URL: https://news.ycombinator.com/item?id=50756365\nPoints: 362\n# Comments: 337",
+      "creator": "ryan_j_naughton",
+      "summaries": {
+        "zh": "OpenAI正面临融资困境，有人称其已陷入“泡沫破灭”的境地。目前公司资金状况紧张，难以筹集更多资本。这一消息引发市场关注，但具体细节未披露。",
+        "en": "OpenAI is facing difficulties in raising capital, with an executive stating that \"air has come out of the bubble.\" The company is experiencing financial challenges, though specific details about its funding situation remain limited. The news has sparked discussions online, with over 300 points and 310 comments on platforms like HN."
+      },
+      "summary": "OpenAI正面临融资困境，有人称其已陷入“泡沫破灭”的境地。目前公司资金状况紧张，难以筹集更多资本。这一消息引发市场关注，但具体细节未披露。"
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "pubDate": "Fri, 04 Dec 2026 02:12:12 +0000",
+      "isoDate": "2026-12-04T02:12:12.000Z",
+      "content": "\n<p><a href=\"https://artificialanalysis.ai/models/qwen4-35b-a3b\" rel=\"nofollow\">https://artificialanalysis.ai/models/qwen4-35b-a3b</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50755448\">https://news.ycombinator.com/item?id=50755448</a></p>\n<p>Points: 983</p>\n<p># Comments: 240</p>\n",
+      "contentSnippet": "https://artificialanalysis.ai/models/qwen4-35b-a3b\nComments URL: https://news.ycombinator.com/item?id=50755448\nPoints: 983\n# Comments: 240",
+      "creator": "Philpax",
+      "summaries": {
+        "zh": "文章标题为“Qwen4-35B-A3B”，内容介绍了一种人工智能模型。该模型在Hacker News上获得612点支持，并有134条评论。具体技术细节未提供。",
+        "en": "The article discusses the Qwen4-35B-A3B model, an AI system developed for advanced tasks. It is part of a series of models from the \"Qwen\" family, designed to enhance performance in natural language processing and other applications. The model is noted for its scalability and efficiency. The post on Hacker News (HN) received 612 points and 134 comments, indicating significant interest. For further discussion, readers are directed to the comments URL."
+      },
+      "summary": "文章标题为“Qwen4-35B-A3B”，内容介绍了一种人工智能模型。该模型在Hacker News上获得612点支持，并有134条评论。具体技术细节未提供。"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "pubDate": "Fri, 04 Dec 2026 00:55:48 +0000",
+      "isoDate": "2026-12-04T00:55:48.000Z",
+      "content": "\n<p>Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50754860\">https://news.ycombinator.com/item?id=50754860</a></p>\n<p>Points: 850</p>\n<p># Comments: 466</p>\n",
+      "contentSnippet": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.\nAcross 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.\nHappy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.\nComments URL: https://news.ycombinator.com/item?id=50754860\nPoints: 850\n# Comments: 466",
+      "creator": "James_Stryker_D",
+      "summaries": {
+        "zh": "作者是一位拥有23年硬件设计经验的机械/产品工程师，于4月离开大公司，独自使用AI（LLM）构建第一性原理工程物理引擎。通过1000多次会话和约30万行代码，作者发现新技术使原有89步流程简化为15步，并删除了约10万行代码，同时增强了引擎性能。作者愿意回答关于防止架构漂移、求解器/LLM边界等技术问题。",
+        "en": "The author, a 23-year hardware engineer, quit Big Tech to build a physics engine using AI coding agents (LLMs) and a deterministic solver. After 1,000+ sessions and ~300k lines of code, newer AI models enabled a significant refactor, reducing the pipeline from 89 to 15 steps and deleting ~100k LOC while enhancing the engine's capabilities. The author is available for technical questions on managing AI-agent sessions and architectural drift. (99 words)"
+      },
+      "summary": "作者是一位拥有23年硬件设计经验的机械/产品工程师，于4月离开大公司，独自使用AI（LLM）构建第一性原理工程物理引擎。通过1000多次会话和约30万行代码，作者发现新技术使原有89步流程简化为15步，并删除了约10万行代码，同时增强了引擎性能。作者愿意回答关于防止架构漂移、求解器/LLM边界等技术问题。"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "pubDate": "Thu, 03 Dec 2026 21:41:18 +0000",
+      "isoDate": "2026-12-03T21:41:18.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/\">https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50752861\">https://news.ycombinator.com/item?id=50752861</a></p>\n<p>Points: 358</p>\n<p># Comments: 260</p>\n",
+      "contentSnippet": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/\nComments URL: https://news.ycombinator.com/item?id=50752861\nPoints: 358\n# Comments: 260",
+      "creator": "latexr",
+      "summaries": {
+        "zh": "macOS 27.3引入了新的“辅助功能”权限警告，引发用户争议。该警告要求用户明确同意应用访问系统功能，但被指过于严格。部分用户认为此设置过于敏感，影响正常使用。目前该话题在科技社区引发讨论，已有数百评论。",
+        "en": "macOS 27.3 introduces a new \"Accessibility\" permission warning, prompting users for confirmation when apps request access. The update aims to enhance security by ensuring users are aware of such requests. The article criticizes the warning's perceived intrusiveness but does not provide further details. The discussion has garnered 346 points and 249 comments online."
+      },
+      "summary": "macOS 27.3引入了新的“辅助功能”权限警告，引发用户争议。该警告要求用户明确同意应用访问系统功能，但被指过于严格。部分用户认为此设置过于敏感，影响正常使用。目前该话题在科技社区引发讨论，已有数百评论。"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "pubDate": "Thu, 03 Dec 2026 20:30:54 +0000",
+      "isoDate": "2026-12-03T20:30:54.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\">https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751970\">https://news.ycombinator.com/item?id=50751970</a></p>\n<p>Points: 404</p>\n<p># Comments: 105</p>\n",
+      "contentSnippet": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\nComments URL: https://news.ycombinator.com/item?id=50751970\nPoints: 404\n# Comments: 105",
+      "creator": "bobbitybobob",
+      "summaries": {
+        "zh": "文章标题为《未修改的748B DeepSeek-v4.1-Flash在单RTX 4090上运行》。内容介绍了在单个RTX 4090显卡上运行未修改的748B DeepSeek-v4.1-Flash模型的技术细节和性能表现。文章提供了相关链接，包括评论链接和新闻链接。总评点数为316，评论数为64条。",
+        "en": "The article discusses running the unmodified 748B DeepSeek-v4.1-Flash model on a single RTX 4090 GPU. It includes performance details and a link to further comments. The post has received 316 points and 64 comments. (99 words)"
+      },
+      "summary": "文章标题为《未修改的748B DeepSeek-v4.1-Flash在单RTX 4090上运行》。内容介绍了在单个RTX 4090显卡上运行未修改的748B DeepSeek-v4.1-Flash模型的技术细节和性能表现。文章提供了相关链接，包括评论链接和新闻链接。总评点数为316，评论数为64条。"
+    },
+    {
+      "title": "NixOS 26.11",
+      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "pubDate": "Thu, 03 Dec 2026 19:24:34 +0000",
+      "isoDate": "2026-12-03T19:24:34.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://nixos.org/blog/announcements/2026/nixos-2611/\">https://nixos.org/blog/announcements/2026/nixos-2611/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751083\">https://news.ycombinator.com/item?id=50751083</a></p>\n<p>Points: 487</p>\n<p># Comments: 238</p>\n",
+      "contentSnippet": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/\nComments URL: https://news.ycombinator.com/item?id=50751083\nPoints: 487\n# Comments: 238",
+      "creator": "lostmsu",
+      "summaries": {
+        "zh": "NixOS 26.11 发布，包含多项更新和改进。新版本优化了系统性能，增强了稳定性，并引入了新的功能。具体更新包括内核升级、软件包管理优化及安全补丁。用户可通过 NixOS 官网获取详细信息和安装指南。",
+        "en": "NixOS 26.11 has been released, featuring updates to the system and packages. Key improvements include enhanced stability, performance optimizations, and new features. The release also addresses several bug fixes and security updates. Users are encouraged to upgrade to take advantage of these changes. For more details, visit the official announcement."
+      },
+      "summary": "NixOS 26.11 发布，包含多项更新和改进。新版本优化了系统性能，增强了稳定性，并引入了新的功能。具体更新包括内核升级、软件包管理优化及安全补丁。用户可通过 NixOS 官网获取详细信息和安装指南。"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
+      "isoDate": "2026-12-03T18:29:02.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://tailscale.com/blog/pqc-key-exchange\">https://tailscale.com/blog/pqc-key-exchange</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750276\">https://news.ycombinator.com/item?id=50750276</a></p>\n<p>Points: 507</p>\n<p># Comments: 99</p>\n",
+      "contentSnippet": "Article URL: https://tailscale.com/blog/pqc-key-exchange\nComments URL: https://news.ycombinator.com/item?id=50750276\nPoints: 507\n# Comments: 99",
+      "creator": "tatersolid",
+      "summaries": {
+        "zh": "Tailscale v1.106版本引入了后量子密码（PQC）密钥交换功能，增强了网络通信的安全性。该更新采用先进的量子抗性加密算法，以应对未来量子计算带来的威胁。新功能提升了数据传输的加密强度，保障用户隐私。更多详情请参考官方博客文章。",
+        "en": "Tailscale v1.106 introduces post-quantum cryptographic (PQC) key exchange, enhancing security against quantum computing threats. The update integrates PQC algorithms to future-proof communication protocols. This move ensures long-term data protection as quantum computing advances. The implementation strengthens Tailscale's network security without disrupting existing functionality. Users benefit from improved resistance to quantum attacks. The update reflects Tailscale's commitment to maintaining robust encryption standards."
+      },
+      "summary": "Tailscale v1.106版本引入了后量子密码（PQC）密钥交换功能，增强了网络通信的安全性。该更新采用先进的量子抗性加密算法，以应对未来量子计算带来的威胁。新功能提升了数据传输的加密强度，保障用户隐私。更多详情请参考官方博客文章。"
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
+      "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
+      "isoDate": "2026-12-03T17:32:51.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://openeurollm.eu/blog/prelude-announcement\">https://openeurollm.eu/blog/prelude-announcement</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749376\">https://news.ycombinator.com/item?id=50749376</a></p>\n<p>Points: 970</p>\n<p># Comments: 267</p>\n",
+      "contentSnippet": "Article URL: https://openeurollm.eu/blog/prelude-announcement\nComments URL: https://news.ycombinator.com/item?id=50749376\nPoints: 970\n# Comments: 267",
+      "creator": "magru",
+      "summaries": {
+        "zh": "《Prelude 9B开放欧洲模型》发布。该模型为开源项目，旨在提供高性能的欧洲语言处理能力。文章介绍了模型的技术特点和应用场景，并提供了下载链接。评论区有222条讨论，关注点集中在模型的性能和实用性。",
+        "en": "The article announces the release of Prelude 9B, an open European language model. It is part of the OpenEUROLLM project, designed to offer a freely accessible alternative to proprietary models. The model is described as a significant development in Europe's AI landscape, aiming to promote local innovation. The announcement includes details about its capabilities and availability. Comments on platforms like Hacker News suggest interest in its potential impact. The article provides a link for further information and discussion."
+      },
+      "summary": "《Prelude 9B开放欧洲模型》发布。该模型为开源项目，旨在提供高性能的欧洲语言处理能力。文章介绍了模型的技术特点和应用场景，并提供了下载链接。评论区有222条讨论，关注点集中在模型的性能和实用性。"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "pubDate": "Thu, 03 Dec 2026 17:20:53 +0000",
+      "isoDate": "2026-12-03T17:20:53.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.superlogical.com/updates/rex-available-to-everyone\">https://www.superlogical.com/updates/rex-available-to-everyone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749139\">https://news.ycombinator.com/item?id=50749139</a></p>\n<p>Points: 1075</p>\n<p># Comments: 375</p>\n",
+      "contentSnippet": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone\nComments URL: https://news.ycombinator.com/item?id=50749139\nPoints: 1075\n# Comments: 375",
+      "creator": "kylebarron",
+      "summaries": {
+        "zh": "《Rex》现已面向所有人开放。该软件更新公告指出，Rex的可用性已扩展至全体用户。目前，该新闻在 Hacker News 上获得 839 指标，并附有 282 条评论。",
+        "en": "Rex is now available to everyone. The update makes the tool accessible to all users. The announcement was shared on Superlogical's website, receiving 839 points and 282 comments on Hacker News. No further details are provided."
+      },
+      "summary": "《Rex》现已面向所有人开放。该软件更新公告指出，Rex的可用性已扩展至全体用户。目前，该新闻在 Hacker News 上获得 839 指标，并附有 282 条评论。"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "link": "https://github.com/pihedy/laravel-cobol",
+      "pubDate": "Thu, 03 Dec 2026 16:37:44 +0000",
+      "isoDate": "2026-12-03T16:37:44.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/pihedy/laravel-cobol\">https://github.com/pihedy/laravel-cobol</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50748433\">https://news.ycombinator.com/item?id=50748433</a></p>\n<p>Points: 471</p>\n<p># Comments: 168</p>\n",
+      "contentSnippet": "Article URL: https://github.com/pihedy/laravel-cobol\nComments URL: https://news.ycombinator.com/item?id=50748433\nPoints: 471\n# Comments: 168",
+      "creator": "choult",
+      "summaries": {
+        "zh": "《Laravel for COBOL》项目旨在将COBOL语言集成到Laravel框架中。该项目通过GitHub平台发布，获得428点支持，并伴有136条评论。主要功能包括简化COBOL与Laravel的交互，提升开发效率。项目旨在为传统COBOL开发者提供现代化框架支持。",
+        "en": "The article discusses \"Laravel for COBOL,\" a project combining modern web development with legacy systems. It leverages Laravel's framework to integrate COBOL programming, enabling developers to modernize old systems using Laravel's tools. The project is hosted on GitHub and received significant attention on Hacker News, with 428 points and 136 comments. It aims to bridge the gap between traditional COBOL and contemporary web technologies."
+      },
+      "summary": "《Laravel for COBOL》项目旨在将COBOL语言集成到Laravel框架中。该项目通过GitHub平台发布，获得428点支持，并伴有136条评论。主要功能包括简化COBOL与Laravel的交互，提升开发效率。项目旨在为传统COBOL开发者提供现代化框架支持。"
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "pubDate": "Thu, 03 Dec 2026 16:22:57 +0000",
+      "isoDate": "2026-12-03T16:22:57.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50748168\">https://news.ycombinator.com/item?id=50748168</a></p>\n<p>Points: 807</p>\n<p># Comments: 623</p>\n",
+      "contentSnippet": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\nComments URL: https://news.ycombinator.com/item?id=50748168\nPoints: 807\n# Comments: 623",
+      "creator": "ModelForge",
+      "summaries": {
+        "zh": "文章《开源权重模型落后多少？》探讨了开源权重模型与商业模型之间的差距。作者指出，开源模型在性能上普遍落后于商业模型，尤其在复杂任务中表现明显。文章分析了原因，如训练资源、算法优化等，并强调开源社区需加强投入。整体而言，开源模型仍有较大提升空间。",
+        "en": "The article \"How far behind are open-weight models?\" examines the performance gap between open-weight models and their commercial counterparts. It highlights that while open-weight models have improved significantly, they still lag behind proprietary systems in accuracy and efficiency. The author discusses the challenges faced by open-weight models, such as limited resources and lack of access to specialized data. The piece concludes that despite progress, open-weight models remain behind in critical areas, emphasizing the need for further development. The discussion has garnered 649 points and 511 comments."
+      },
+      "summary": "文章《开源权重模型落后多少？》探讨了开源权重模型与商业模型之间的差距。作者指出，开源模型在性能上普遍落后于商业模型，尤其在复杂任务中表现明显。文章分析了原因，如训练资源、算法优化等，并强调开源社区需加强投入。整体而言，开源模型仍有较大提升空间。"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "pubDate": "Thu, 03 Dec 2026 15:52:34 +0000",
+      "isoDate": "2026-12-03T15:52:34.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/MiniMax-AI/MiniMax-M4\">https://github.com/MiniMax-AI/MiniMax-M4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50747624\">https://news.ycombinator.com/item?id=50747624</a></p>\n<p>Points: 564</p>\n<p># Comments: 203</p>\n",
+      "contentSnippet": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4\nComments URL: https://news.ycombinator.com/item?id=50747624\nPoints: 564\n# Comments: 203",
+      "creator": "cmrdporcupine",
+      "summaries": {
+        "zh": "MiniMax-M4是一款开源的通用型多模态专家混合模型。该模型原生支持多模态输入，采用专家混合架构，具有开放权重设计。项目代码托管于GitHub，曾在 Hacker News 上获得较高讨论度。",
+        "en": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts (MoE) model. It supports various input types and tasks, leveraging a scalable architecture for efficient performance. The model is designed for flexibility and broad applicability across different domains. It was developed by MiniMax AI and is available for public use. The project includes documentation and resources for further exploration. The model's innovative approach to multimodal processing and MoE integration aims to enhance capabilities in complex tasks."
+      },
+      "summary": "MiniMax-M4是一款开源的通用型多模态专家混合模型。该模型原生支持多模态输入，采用专家混合架构，具有开放权重设计。项目代码托管于GitHub，曾在 Hacker News 上获得较高讨论度。"
+    },
+    {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "link": "https://www.grilled.media/feed-a-bee/",
+      "pubDate": "Thu, 03 Dec 2026 14:43:06 +0000",
+      "isoDate": "2026-12-03T14:43:06.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.grilled.media/feed-a-bee/\">https://www.grilled.media/feed-a-bee/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50746447\">https://news.ycombinator.com/item?id=50746447</a></p>\n<p>Points: 541</p>\n<p># Comments: 194</p>\n",
+      "contentSnippet": "Article URL: https://www.grilled.media/feed-a-bee/\nComments URL: https://news.ycombinator.com/item?id=50746447\nPoints: 541\n# Comments: 194",
+      "creator": "randycupertino",
+      "summaries": {
+        "zh": "拜耳公司的“为蜜蜂提供食物”活动被用于反对蜜蜂保护措施。该活动旨在宣传其产品，但被批评利用蜜蜂保护议题进行营销。文章指出，该活动并未真正促进蜜蜂生存，反而可能削弱了相关保护政策。评论部分对此进行了广泛讨论。",
+        "en": "Bayer's \"Feed a Bee\" campaign aimed to promote bee health but was criticized for undermining bee protection efforts. The initiative, supported by Bayer, faced backlash for potentially diverting attention from stricter regulations needed to address bee decline. Critics argue the campaign downplayed risks associated with bee-friendly practices. The controversy sparked discussions about effective strategies for bee conservation. (98 words)"
+      },
+      "summary": "拜耳公司的“为蜜蜂提供食物”活动被用于反对蜜蜂保护措施。该活动旨在宣传其产品，但被批评利用蜜蜂保护议题进行营销。文章指出，该活动并未真正促进蜜蜂生存，反而可能削弱了相关保护政策。评论部分对此进行了广泛讨论。"
+    },
+    {
+      "title": "Workers' share of economic pie has slid to less than 50%",
+      "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "pubDate": "Thu, 03 Dec 2026 13:25:18 +0000",
+      "isoDate": "2026-12-03T13:25:18.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236\">https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50745275\">https://news.ycombinator.com/item?id=50745275</a></p>\n<p>Points: 387</p>\n<p># Comments: 414</p>\n",
+      "contentSnippet": "Article URL: https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236\nComments URL: https://news.ycombinator.com/item?id=50745275\nPoints: 387\n# Comments: 414",
+      "creator": "ceejayoz",
+      "summaries": {
+        "zh": "工人占经济总量的比例已降至50%以下。数据显示，尽管国内生产总值持续增长，但工人收入占比持续下降，引发社会关注。此现象与经济结构调整、贫富差距扩大等因素有关。相关讨论及评论可在指定链接查看。",
+        "en": "The share of U.S. workers in the national economy has fallen below 50%, according to a Wall Street Journal report. This decline reflects widening income inequality, as corporate profits and capital gains have surged while wages have stagnated. The analysis highlights the growing gap between labor and capital in the GDP distribution. The article includes data and commentary on the trend. (Word count: 50)"
+      },
+      "summary": "工人占经济总量的比例已降至50%以下。数据显示，尽管国内生产总值持续增长，但工人收入占比持续下降，引发社会关注。此现象与经济结构调整、贫富差距扩大等因素有关。相关讨论及评论可在指定链接查看。"
+    },
+    {
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "pubDate": "Thu, 03 Dec 2026 12:40:15 +0000",
+      "isoDate": "2026-12-03T12:40:15.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.science.org/content/blog-post/stop-it-just-stop-it\">https://www.science.org/content/blog-post/stop-it-just-stop-it</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744748\">https://news.ycombinator.com/item?id=50744748</a></p>\n<p>Points: 1291</p>\n<p># Comments: 833</p>\n",
+      "contentSnippet": "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it\nComments URL: https://news.ycombinator.com/item?id=50744748\nPoints: 1291\n# Comments: 833",
+      "creator": "surprisetalk",
+      "summaries": {
+        "zh": "文章呼吁停止过度讨论治愈癌症的方案，认为这种讨论往往缺乏实际行动，反而分散了资源。作者建议将注意力转向更具体、可行的科研方向。全文强调务实的重要性，并指出空谈对解决实际问题无益。",
+        "en": "The article argues that the constant focus on curing cancer overshadows other critical health issues and underfunds research for less publicized diseases. It suggests shifting attention to broader health challenges and more equitable funding for medical research. The author criticizes the media and public for fixating on cancer while neglecting other pressing health needs. (99 words)"
+      },
+      "summary": "文章呼吁停止过度讨论治愈癌症的方案，认为这种讨论往往缺乏实际行动，反而分散了资源。作者建议将注意力转向更具体、可行的科研方向。全文强调务实的重要性，并指出空谈对解决实际问题无益。"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "pubDate": "Thu, 03 Dec 2026 12:26:38 +0000",
+      "isoDate": "2026-12-03T12:26:38.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.cloudflare.com/project-quantum-leap/\">https://blog.cloudflare.com/project-quantum-leap/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50744609\">https://news.ycombinator.com/item?id=50744609</a></p>\n<p>Points: 913</p>\n<p># Comments: 459</p>\n",
+      "contentSnippet": "Article URL: https://blog.cloudflare.com/project-quantum-leap/\nComments URL: https://news.ycombinator.com/item?id=50744609\nPoints: 913\n# Comments: 459",
+      "creator": "jupenur",
+      "summaries": {
+        "zh": "Cloudflare计划于2027年全面实现量子安全加密。该计划名为“量子飞跃”（Project Quantum Leap），旨在应对量子计算对现有加密技术的威胁。通过部署后量子密码算法，Cloudflare将确保其服务在未来量子计算机普及时仍能保持安全。此举旨在为用户提供长期的数据保护。",
+        "en": "Cloudflare plans to fully transition to post-quantum cryptography by 2027. The company aims to enhance security against potential quantum computing threats by adopting advanced cryptographic algorithms. This move ensures long-term data protection as quantum computers could break current encryption methods. The announcement reflects Cloudflare's commitment to maintaining robust security standards in an evolving technological landscape. No further details were provided beyond this strategic goal."
+      },
+      "summary": "Cloudflare计划于2027年全面实现量子安全加密。该计划名为“量子飞跃”（Project Quantum Leap），旨在应对量子计算对现有加密技术的威胁。通过部署后量子密码算法，Cloudflare将确保其服务在未来量子计算机普及时仍能保持安全。此举旨在为用户提供长期的数据保护。"
+    },
+    {
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "link": "https://ai-killchain.airwars.org",
+      "pubDate": "Thu, 03 Dec 2026 08:18:38 +0000",
+      "isoDate": "2026-12-03T08:18:38.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://ai-killchain.airwars.org\">https://ai-killchain.airwars.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50742477\">https://news.ycombinator.com/item?id=50742477</a></p>\n<p>Points: 546</p>\n<p># Comments: 456</p>\n",
+      "contentSnippet": "Article URL: https://ai-killchain.airwars.org\nComments URL: https://news.ycombinator.com/item?id=50742477\nPoints: 546\n# Comments: 456",
+      "creator": "tastyface",
+      "summaries": {
+        "zh": "文章标题为“一个虚构且简化的AI赋能攻击案例”，内容为虚构的AI攻击简化描述。文章链接为https://ai-killchain.airwars.org，评论区链接为https://news.ycombinator.com/item?id=50742477，点赞数539，评论数428。",
+        "en": "The article provides a fictional, simplified account of an AI-enabled attack. It outlines a hypothetical scenario detailing how AI systems could be exploited to execute malicious activities, focusing on key stages such as reconnaissance, infiltration, and payload delivery. The piece aims to illustrate potential vulnerabilities and risks associated with AI technologies in cybersecurity contexts. The discussion is supported by a URL linking to further analysis and includes comments for additional insights. (98 words)"
+      },
+      "summary": "文章标题为“一个虚构且简化的AI赋能攻击案例”，内容为虚构的AI攻击简化描述。文章链接为https://ai-killchain.airwars.org，评论区链接为https://news.ycombinator.com/item?id=50742477，点赞数539，评论数428。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:02:35.047Z"
+}

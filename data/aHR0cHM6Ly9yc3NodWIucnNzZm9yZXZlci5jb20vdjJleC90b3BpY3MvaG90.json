@@ -1,0 +1,149 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/v2ex/topics/hot",
+  "title": "V2EX-最热主题",
+  "description": "V2EX-最热主题 - Powered by RSSHub",
+  "link": "https://www.v2ex.com/",
+  "items": [
+    {
+      "title": "用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+      "link": "https://www.v2ex.com/t/1262387",
+      "pubDate": "Sat, 05 Dec 2026 06:54:55 GMT",
+      "isoDate": "2026-12-05T06:54:55.000Z",
+      "content": "lpk8848yahooo: <p>大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— <strong>纸上小屋（TinyNook）</strong>。</p>\n<p><img alt=\"\" class=\"embedded_image\" loading=\"lazy\" referrerpolicy=\"no-referrer\" rel=\"noreferrer\" src=\"https://luinn.github.io/MyStuff-Support/assets/day-night-zh.png\"></p>\n<h3>为什么要做这个 App？</h3>\n<p>平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。</p>\n<p>我更习惯靠<strong>空间记忆</strong>找东西（记住「书房斗柜上层」，而不是 <code>分类 &gt; 杂物 &gt; 子文件夹 4</code>），于是干脆自己写了一本 <strong>2.5D 绘本手帐</strong>：</p>\n<p><img alt=\"\" class=\"embedded_image\" loading=\"lazy\" referrerpolicy=\"no-referrer\" rel=\"noreferrer\" src=\"https://luinn.github.io/MyStuff-Support/assets/demo-zh.gif\"></p>\n<h3>核心体验与几个有意思的技术点（iOS 18+ / iPhone &amp; iPad）</h3>\n<ul>\n<li><strong>纯 SwiftUI <code>Canvas</code> 手写 2.5D 渲染（未引入 SceneKit / RealityKit）</strong>：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 <strong>WidgetKit 桌面小组件</strong>（仅 13.2 MB，零第三方运行时依赖）。</li>\n<li><strong>100% 端侧 Apple Vision 离线处理</strong>：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。</li>\n<li><strong>抽屉拖放 &amp; 手帐二维码箱贴</strong>：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。</li>\n<li><strong>多空间手帐</strong>：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。</li>\n<li><strong>极简隐私与 Core Data 双库隔离</strong>：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。</li>\n</ul>\n<h3>价格与下载</h3>\n<ul>\n<li><strong>免费额度</strong>：50 件物品内永久免费（内置的 3 件起步示例不占额度），<strong>且查看、整理与导出完整离线备份包永久免费</strong>。</li>\n<li><strong>一次性买断（零订阅）</strong>：首周早鸟 <strong>$2.99</strong>（原价 $6.99），支持 <strong>Apple 家人共享</strong>。</li>\n<li><strong>App Store 下载</strong>（目前已在美 / 港 / 台 / 日 / 新 / 英 / 加 / 澳等 147 个海外地区上架，国区个人 ICP 备案刚刚提交正在走审核）：<br>\n<a href=\"https://apps.apple.com/app/id6795382787\" rel=\"nofollow\">https://apps.apple.com/app/id6795382787</a></li>\n<li><strong>官网与隐私说明</strong>：<a href=\"https://luinn.github.io/MyStuff-Support/\" rel=\"nofollow\">https://luinn.github.io/MyStuff-Support/</a></li>\n</ul>\n<hr>\n<h3>🎁 给 V 友抽送 15 个永久买断免费兑换码</h3>\n<p>在评论区聊聊<strong>你家里最容易找不到的东西是什么</strong>（或者提任何交互/功能建议、吐槽都行！），<strong>24 小时内抽 15 位朋友私信送「永久解锁」Apple 官方免费兑换链接</strong>（点开直接兑换，不需要额外操作；如遇无外区 ID 的朋友也可以告诉我）。</p>\n<p>欢迎大家试用拍砖，每一条建议都会认真看、快速迭代进 1.0.1！</p>\n",
+      "contentSnippet": "lpk8848yahooo: \n大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— 纸上小屋（TinyNook）。\n\n为什么要做这个 App？\n平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。\n我更习惯靠空间记忆找东西（记住「书房斗柜上层」，而不是 分类 > 杂物 > 子文件夹 4），于是干脆自己写了一本 2.5D 绘本手帐：\n\n核心体验与几个有意思的技术点（iOS 18+ / iPhone & iPad）\n纯 SwiftUI Canvas 手写 2.5D 渲染（未引入 SceneKit / RealityKit）：纯 Swift 几何投影 + 拓扑画家排序 + 昼夜天光系统，白天有柔和日光影子，入夜亮起室内暖灯，搜东西时命中的房间会单独亮灯；同一套轻量渲染管线也直接复用于原生 WidgetKit 桌面小组件（仅 13.2 MB，零第三方运行时依赖）。\n100% 端侧 Apple Vision 离线处理：单拍或「一次拍一排」自动透明抠图成贴纸，端侧 OCR 识别包装字样与中英文保质期，条码本地复用，照片绝不离开你的设备。\n抽屉拖放 & 手帐二维码箱贴：把抠好的贴纸直接拖进自动拉开的抽屉/柜格/桌面；为任意收纳箱导出手帐风二维码箱贴 PDF，贴在外箱上用 iPhone 相机一扫直达该格清单。\n多空间手帐：除家里外，可单独建「我的工位」「汽车后备箱」「旅行行李箱」多本手帐。\n极简隐私与 Core Data 双库隔离：零账号、零广告、零统计 SDK（App Store 隐私标签为 Data Not Collected）。可选开启 Apple iCloud 同步与家庭手帐共享，在共享家手帐里标记「只有我能看到」的私人物品，底层会物理迁移到个人 Private Store，彻底不向家庭成员同步。\n价格与下载\n免费额度：50 件物品内永久免费（内置的 3 件起步示例不占额度），且查看、整理与导出完整离线备份包永久免费。\n一次性买断（零订阅）：首周早鸟 $2.99（原价 $6.99），支持 Apple 家人共享。\nApp Store 下载（目前已在美 / 港 / 台 / 日 / 新 / 英 / 加 / 澳等 147 个海外地区上架，国区个人 ICP 备案刚刚提交正在走审核）：\nhttps://apps.apple.com/app/id6795382787\n官网与隐私说明：https://luinn.github.io/MyStuff-Support/\n🎁 给 V 友抽送 15 个永久买断免费兑换码\n在评论区聊聊你家里最容易找不到的东西是什么（或者提任何交互/功能建议、吐槽都行！），24 小时内抽 15 位朋友私信送「永久解锁」Apple 官方免费兑换链接（点开直接兑换，不需要额外操作；如遇无外区 ID 的朋友也可以告诉我）。\n欢迎大家试用拍砖，每一条建议都会认真看、快速迭代进 1.0.1！",
+      "creator": "lpk8848yahooo",
+      "summaries": {
+        "zh": "《纸上小屋/TinyNook》是一款纯 SwiftUI Canvas 实现的离线 2.5D 收纳手帐 App，支持端侧 Vision 抠图和 OCR 识别，无需账号，首周售价 $2.99。App 通过几何投影和拓扑排序实现 2.5D 渲染，支持拖放贴纸、导出二维码箱贴等功能，并可选择 iCloud 共享。免费额度 50 件物品，支持 Apple 家人共享。目前已在 147 个海外地区上架。评论区互动可抽送 15 个永久解锁码。",
+        "en": "The app \"TinyNook\" is a 2.5D offline storage handbook built with SwiftUI Canvas, designed for organizing household items. Key features include pure SwiftUI Canvas rendering with 2.5D effects, offline Apple Vision-based image processing for extracting and labeling items, and drag-and-drop organization. It supports multiple spaces (home, office, etc.) and offers privacy with Core Data isolation, zero accounts, and no data collection. The app is priced at $2.99 (originally $6.99) with a 50-item free tier and is available in 147 regions. A contest offers 15 free permanent unlock codes."
+      },
+      "summary": "《纸上小屋/TinyNook》是一款纯 SwiftUI Canvas 实现的离线 2.5D 收纳手帐 App，支持端侧 Vision 抠图和 OCR 识别，无需账号，首周售价 $2.99。App 通过几何投影和拓扑排序实现 2.5D 渲染，支持拖放贴纸、导出二维码箱贴等功能，并可选择 iCloud 共享。免费额度 50 件物品，支持 Apple 家人共享。目前已在 147 个海外地区上架。评论区互动可抽送 15 个永久解锁码。"
+    },
+    {
+      "title": "现在的重置不与自然重置冲突了吗？ 我刚刚好像又重置了",
+      "link": "https://www.v2ex.com/t/1262356",
+      "pubDate": "Sat, 05 Dec 2026 03:31:29 GMT",
+      "isoDate": "2026-12-05T03:31:29.000Z",
+      "content": "Yum097: ",
+      "contentSnippet": "Yum097:",
+      "creator": "Yum097",
+      "summaries": {
+        "zh": "文章标题为《现在的重置不与自然重置冲突了吗？我刚刚好像又重置了》。内容主要讨论了重置机制与自然重置的关系，作者Yum097表示自己似乎刚刚经历了重置，并对此提出疑问。文章未提供具体细节，仅围绕重置现象展开讨论。",
+        "en": "The article discusses whether current resets conflict with natural resets, as the author recently experienced another reset. The content is brief and lacks detailed information."
+      },
+      "summary": "文章标题为《现在的重置不与自然重置冲突了吗？我刚刚好像又重置了》。内容主要讨论了重置机制与自然重置的关系，作者Yum097表示自己似乎刚刚经历了重置，并对此提出疑问。文章未提供具体细节，仅围绕重置现象展开讨论。"
+    },
+    {
+      "title": "大家在 PC 端的语音输入法用的哪个?",
+      "link": "https://www.v2ex.com/t/1262345",
+      "pubDate": "Sat, 05 Dec 2026 02:34:31 GMT",
+      "isoDate": "2026-12-05T02:34:31.000Z",
+      "content": "narmgalaxy: <p>之前尝试过 typeless 和 lazytyper.<br>\n我现在用的是微信聊天里面自带的语音输入</p>\n",
+      "contentSnippet": "narmgalaxy: \n之前尝试过 typeless 和 lazytyper.\n我现在用的是微信聊天里面自带的语音输入",
+      "creator": "narmgalaxy",
+      "summaries": {
+        "zh": "大家在PC端的语音输入法中，narmgalaxy曾尝试过typeless和lazytyper，目前主要使用微信聊天自带的语音输入功能。",
+        "en": "The discussion centers on preferred voice input methods on PC. narmgalaxy mentions trying Typeless and LazyTyper but currently uses the voice input feature in WeChat's chat function. The focus is on comparing these options for PC-based voice typing."
+      },
+      "summary": "大家在PC端的语音输入法中，narmgalaxy曾尝试过typeless和lazytyper，目前主要使用微信聊天自带的语音输入功能。"
+    },
+    {
+      "title": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+      "link": "https://www.v2ex.com/t/1262337",
+      "pubDate": "Sat, 05 Dec 2026 01:29:38 GMT",
+      "isoDate": "2026-12-05T01:29:38.000Z",
+      "content": "plasticee: <p>平板几乎都是厂商定制好的刷机包，可能夹带私货，<br>\n如果可以从 iso 装系统就好了，<br>\n有这样的触屏电脑么？</p>\n",
+      "contentSnippet": "plasticee: \n平板几乎都是厂商定制好的刷机包，可能夹带私货，\n如果可以从 iso 装系统就好了，\n有这样的触屏电脑么？",
+      "creator": "plasticee",
+      "summaries": {
+        "zh": "哪种 Windows 触屏电脑支持从 ISO 安装系统？用户反映平板电脑多为厂商定制刷机包，可能存在非官方内容，希望支持从 ISO 安装系统。目前市面上部分触屏电脑可能支持此功能，但需具体查看设备说明。",
+        "en": "Some Windows touch-enabled tablets use manufacturer-specific firmware updates, which may include unwanted software. Users seeking system installation from ISO files might face limitations, as many tablets rely on pre-packaged updates. While some devices may support ISO installation, it varies by manufacturer and model. Researching specific tablet models is recommended to determine compatibility with ISO-based system installation."
+      },
+      "summary": "哪种 Windows 触屏电脑支持从 ISO 安装系统？用户反映平板电脑多为厂商定制刷机包，可能存在非官方内容，希望支持从 ISO 安装系统。目前市面上部分触屏电脑可能支持此功能，但需具体查看设备说明。"
+    },
+    {
+      "title": "这是被封了吗？You can find the next step in the Anthropic Verification Portal:",
+      "link": "https://www.v2ex.com/t/1262332",
+      "pubDate": "Sat, 05 Dec 2026 01:03:36 GMT",
+      "isoDate": "2026-12-05T01:03:36.000Z",
+      "content": "hounychang: <p>iOS 订阅用了一个月昨天突然提示这个 API Error: Your account can't receive replies from Claude right now. You can find the next step in the Anthropic Verification Portal:<br>\n各位知道怎么办吗？</p>\n",
+      "contentSnippet": "hounychang: \niOS 订阅用了一个月昨天突然提示这个 API Error: Your account can't receive replies from Claude right now. You can find the next step in the Anthropic Verification Portal:\n各位知道怎么办吗？",
+      "creator": "hounychang",
+      "summaries": {
+        "zh": "用户hounychang反馈其iOS订阅账号突然出现API错误，无法接收Claude的回复。系统建议通过Anthropic验证门户查找后续处理步骤。目前用户寻求解决方案。",
+        "en": "The user hounychang reported an iOS subscription issue where they received an API error message stating their account couldn't receive replies from Claude. The error advised them to find further instructions in the Anthropic Verification Portal. The user asked for assistance on how to resolve the problem."
+      },
+      "summary": "用户hounychang反馈其iOS订阅账号突然出现API错误，无法接收Claude的回复。系统建议通过Anthropic验证门户查找后续处理步骤。目前用户寻求解决方案。"
+    },
+    {
+      "title": "一觉醒来，掉到 4.4+了。",
+      "link": "https://www.v2ex.com/t/1262327",
+      "pubDate": "Fri, 04 Dec 2026 23:17:51 GMT",
+      "isoDate": "2026-12-04T23:17:51.000Z",
+      "content": "rongwenqi: <p>感觉还不是底。</p>\n",
+      "contentSnippet": "rongwenqi: \n感觉还不是底。",
+      "creator": "rongwenqi",
+      "summaries": {
+        "zh": "文章标题：“一觉醒来，掉到 4.4+了。”\n\n内容摘要：用户rongwenqi表示，虽然感觉市场尚未触底，但当前情况有所下降。整体信息简洁，未提供更多具体细节。",
+        "en": "Upon waking, the stock has risen to 4.4+. The user believes it has not yet reached its bottom."
+      },
+      "summary": "文章标题：“一觉醒来，掉到 4.4+了。”\n\n内容摘要：用户rongwenqi表示，虽然感觉市场尚未触底，但当前情况有所下降。整体信息简洁，未提供更多具体细节。"
+    },
+    {
+      "title": "ai 编程这么牛了,感觉 ORM 可以不要了",
+      "link": "https://www.v2ex.com/t/1262305",
+      "pubDate": "Fri, 04 Dec 2026 14:53:51 GMT",
+      "isoDate": "2026-12-04T14:53:51.000Z",
+      "content": "dbit: <p>原生 sql 或 sqlbuilder 看起来更直观<br>\n如:drizzle,jooq 这种</p>\n",
+      "contentSnippet": "dbit: \n原生 sql 或 sqlbuilder 看起来更直观\n如:drizzle,jooq 这种",
+      "creator": "dbit",
+      "summaries": {
+        "zh": "文章标题为“AI 编程这么牛了，感觉 ORM 可以不要了”。作者认为原生 SQL 或 SQLBuilder 更直观，例如 Drizzle 和 Jooq 等工具。",
+        "en": "The article discusses the preference for native SQL or SQL builders like Drizzle and jOOQ over ORM tools. The author, dbit, finds these alternatives more intuitive. The discussion highlights a shift toward direct SQL manipulation, emphasizing its clarity and efficiency compared to traditional ORM frameworks."
+      },
+      "summary": "文章标题为“AI 编程这么牛了，感觉 ORM 可以不要了”。作者认为原生 SQL 或 SQLBuilder 更直观，例如 Drizzle 和 Jooq 等工具。"
+    },
+    {
+      "title": "大佬们，你们用的是什么信用卡来订阅 AI 的？",
+      "link": "https://www.v2ex.com/t/1262273",
+      "pubDate": "Fri, 04 Dec 2026 11:19:03 GMT",
+      "isoDate": "2026-12-04T11:19:03.000Z",
+      "content": "tiRolin: <p>我之前用的是民生的万事达卡，以前都可以正常订阅的，直到前几天我发现不能订阅了，只要订阅就报\"您的银行卡被拒绝了。 请尝试其他支付方式或卡片。\"</p>\n<p>我又换了我后面办的招行的 visa 卡，还是一样。</p>\n<p>我特别打电话问了信用卡的客服，客服说都没收到相关的信息，支付信息甚至没到银行这里</p>\n<p>我订阅 devin 和 kiro 都做不到，想薅点羊毛也不行，我真没招了。</p>\n<p>想来问问各位都是用什么信用卡支付的，哪家银行的信用卡订阅 AI 软件最不容易被拦截，我直接去办那家的信用卡吧，这样就一劳永逸了，求大佬解答</p>\n",
+      "contentSnippet": "tiRolin: \n我之前用的是民生的万事达卡，以前都可以正常订阅的，直到前几天我发现不能订阅了，只要订阅就报\"您的银行卡被拒绝了。 请尝试其他支付方式或卡片。\"\n我又换了我后面办的招行的 visa 卡，还是一样。\n我特别打电话问了信用卡的客服，客服说都没收到相关的信息，支付信息甚至没到银行这里\n我订阅 devin 和 kiro 都做不到，想薅点羊毛也不行，我真没招了。\n想来问问各位都是用什么信用卡支付的，哪家银行的信用卡订阅 AI 软件最不容易被拦截，我直接去办那家的信用卡吧，这样就一劳永逸了，求大佬解答",
+      "creator": "tiRolin",
+      "summaries": {
+        "zh": "用户反映其民生万事达卡和招行Visa卡无法订阅AI服务，客服未获相关通知。该用户询问其他用户常用的信用卡及银行，以便选择不易被拦截的卡种办理。",
+        "en": "The author reports issues with their previous民生万事达卡和招行Visa卡在订阅AI服务时被拒绝，客服未提供解决方案。 They seek advice on which bank's credit cards are least likely to be blocked for AI subscriptions, aiming to avoid future payment problems."
+      },
+      "summary": "用户反映其民生万事达卡和招行Visa卡无法订阅AI服务，客服未获相关通知。该用户询问其他用户常用的信用卡及银行，以便选择不易被拦截的卡种办理。"
+    },
+    {
+      "title": "Claude ultra 被封了，Codex 和反重力哪个更能平替啊",
+      "link": "https://www.v2ex.com/t/1262254",
+      "pubDate": "Fri, 04 Dec 2026 10:00:13 GMT",
+      "isoDate": "2026-12-04T10:00:13.000Z",
+      "content": "joey7orz: <p>用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。<br>\n听说最近谷歌硬起来了，所以问问大家用哪个可以平替啊，主要用于写代码和漏洞研究</p>\n",
+      "contentSnippet": "joey7orz: \n用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。\n听说最近谷歌硬起来了，所以问问大家用哪个可以平替啊，主要用于写代码和漏洞研究",
+      "creator": "joey7orz",
+      "summaries": {
+        "zh": "Claude用户joey7orz因使用Ultra版被封，而Max版一直稳定。鉴于谷歌加强监管，他询问Codex和反重力哪个更适合替代Claude，主要用于代码编写和漏洞研究。",
+        "en": "A user's Claude Ultra account was recently banned after using it heavily for six months, while their Max account remained unaffected. Due to increased scrutiny from Google, the user seeks alternatives for coding and vulnerability research, comparing Codex and Anti-gravity as potential replacements."
+      },
+      "summary": "Claude用户joey7orz因使用Ultra版被封，而Max版一直稳定。鉴于谷歌加强监管，他询问Codex和反重力哪个更适合替代Claude，主要用于代码编写和漏洞研究。"
+    },
+    {
+      "title": "Gemini 4 Neon 项目实战体验",
+      "link": "https://www.v2ex.com/t/1262249",
+      "pubDate": "Fri, 04 Dec 2026 09:46:22 GMT",
+      "isoDate": "2026-12-04T09:46:22.000Z",
+      "content": "jtjing: <p>首先我不是做大模型相关训练的同学，只作为模型调用方谈一下自己的感受。</p>\n<ol>\n<li>线上项目:</li>\n</ol>\n<p>我的场景有的时候需要长上下文的注入，在上下文这一方面，我的感受是碾压级别的存在。<br>\n比如大海捞针的场景，多跳约束的场景极其精准，注意力稀释控制的非常优秀，可以说是碾压，有的时候坐井观天真的容易感觉是常态。</p>\n<p>之前一直使用 xx 等一类(不多说，你懂的)，给我的感觉是工程需要不停的兜底，回测，还是有一定额外工程成本的，还是比较痛苦的，以为这就是常态，不试用不知道呀，一试吓一跳，还是有差距的，千万别小看谷歌的模型。<br>\n我感觉还是这种端到端全链路的公司有太大优势了，从底层芯片到模型全链路可控，全链路优化。</p>\n<ol>\n<li>AI 辅助编程场景</li>\n</ol>\n<p>方案指定一绝，沟通顺畅（这还挺关键的，毕竟如果一个 AI 返回的结果给你造成困惑，整个变成效率会降低非常多）， 我是 Ultra 订阅 20x ， 根本用不完 半个月了还剩 84% </p>\n<p>行了 言多必失，先吹到这吧， 都是最真实的实战体验。😄</p>\n",
+      "contentSnippet": "jtjing: \n首先我不是做大模型相关训练的同学，只作为模型调用方谈一下自己的感受。\n线上项目:\n我的场景有的时候需要长上下文的注入，在上下文这一方面，我的感受是碾压级别的存在。\n之前一直使用 xx 等一类(不多说，你懂的)，给我的感觉是工程需要不停的兜底，回测，还是有一定额外工程成本的，还是比较痛苦的，以为这就是常态，不试用不知道呀，一试吓一跳，还是有差距的，千万别小看谷歌的模型。\nAI 辅助编程场景\n方案指定一绝，沟通顺畅（这还挺关键的，毕竟如果一个 AI 返回的结果给你造成困惑，整个变成效率会降低非常多）， 我是 Ultra 订阅 20x ， 根本用不完 半个月了还剩 84% \n行了 言多必失，先吹到这吧， 都是最真实的实战体验。😄",
+      "creator": "jtjing",
+      "summaries": {
+        "zh": "Gemini 4 Neon 项目实战体验：用户反馈模型在长上下文处理（如大海捞针、多跳约束）方面表现优异，注意力控制出色，优于xx等同类模型，显著降低工程成本。AI辅助编程场景中，方案沟通顺畅，Ultra订阅使用率高。用户认为端到端全链路优化公司具有优势。",
+        "en": "The author, not specializing in large model training, shares their experience as a model user. They find Gemini 4 Neon excels in handling long contexts, particularly in scenarios requiring multiple jumps and precise constraints, outperforming previous tools that demanded extensive engineering effort for backup and testing. The model's seamless communication and efficiency are highlighted, especially in AI-assisted programming, where the Ultra subscription is heavily utilized. The author notes the advantage of end-to-end optimization from chip to model, attributing Gemini 4 Neon's performance to this integrated approach."
+      },
+      "summary": "Gemini 4 Neon 项目实战体验：用户反馈模型在长上下文处理（如大海捞针、多跳约束）方面表现优异，注意力控制出色，优于xx等同类模型，显著降低工程成本。AI辅助编程场景中，方案沟通顺畅，Ultra订阅使用率高。用户认为端到端全链路优化公司具有优势。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:09:06.821Z"
+}

@@ -1,0 +1,289 @@
+{
+  "sourceUrl": "https://feeds.bloomberg.com/technology/news.rss",
+  "title": "Bloomberg Technology",
+  "description": "Bloomberg Technology",
+  "link": "http://bloomberg.com/technology/",
+  "items": [
+    {
+      "title": "MI6 Chief Urges AI Crisis Hotlines for ‘Unprecedented Danger’",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+      "pubDate": "Sat, 05 Dec 2026 08:45:26 GMT",
+      "isoDate": "2026-12-05T08:45:26.000Z",
+      "content": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence.",
+      "contentSnippet": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence.",
+      "creator": "Alex Wickham",
+      "summaries": {
+        "zh": "英国秘密情报局（MI6）负责人呼吁建立西方与中国之间的危机热线，以应对人工智能快速发展带来的威胁。该负责人指出，人工智能的进步构成“前所未有的危险”，因此需要设立专门的热线机制来处理相关危机。",
+        "en": "The head of MI6 has urged the West to create crisis hotlines with China to manage threats from AI advancements. The intelligence chief highlighted the \"unprecedented danger\" posed by rapid AI progress, emphasizing the need for direct communication channels to mitigate potential conflicts."
+      },
+      "summary": "英国秘密情报局（MI6）负责人呼吁建立西方与中国之间的危机热线，以应对人工智能快速发展带来的威胁。该负责人指出，人工智能的进步构成“前所未有的危险”，因此需要设立专门的热线机制来处理相关危机。"
+    },
+    {
+      "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+      "pubDate": "Sat, 05 Dec 2026 08:06:08 GMT",
+      "isoDate": "2026-12-05T08:06:08.000Z",
+      "content": "Hon Hai Precision Industry Co.’s monthly sales rose 49% from a year earlier, signaling that demand from the global artificial intelligence infrastructure buildout remained strong.",
+      "contentSnippet": "Hon Hai Precision Industry Co.’s monthly sales rose 49% from a year earlier, signaling that demand from the global artificial intelligence infrastructure buildout remained strong.",
+      "creator": "Debby Wu",
+      "summaries": {
+        "zh": "鸿海精密工业公司月销售额同比增长49%，显示全球人工智能基础设施建设需求持续强劲。",
+        "en": "Hon Hai Precision Industry Co. reported a 49% year-on-year increase in monthly revenue, reflecting sustained strong demand for artificial intelligence infrastructure globally."
+      },
+      "summary": "鸿海精密工业公司月销售额同比增长49%，显示全球人工智能基础设施建设需求持续强劲。"
+    },
+    {
+      "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+      "pubDate": "Sat, 05 Dec 2026 07:25:30 GMT",
+      "isoDate": "2026-12-05T07:25:30.000Z",
+      "content": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions.",
+      "contentSnippet": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions.",
+      "creator": "Sohee Kim and Debby Wu",
+      "summaries": {
+        "zh": "英伟达公司表示，正重新评估部分台湾产品出货，以符合美国法规要求。此举源于该公司面临关于其最先进的人工智能芯片如何绕过美国出口限制进入中国的审查压力。",
+        "en": "Nvidia Corp. is reviewing some product shipments from Taiwan for US compliance, amid scrutiny over how its advanced AI chips reached China despite export restrictions. The company is reevaluating shipments to ensure adherence to US law."
+      },
+      "summary": "英伟达公司表示，正重新评估部分台湾产品出货，以符合美国法规要求。此举源于该公司面临关于其最先进的人工智能芯片如何绕过美国出口限制进入中国的审查压力。"
+    },
+    {
+      "title": "Key Takeaways From Jensen Huang’s 11-Hour Hearing Transcript",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
+      "pubDate": "Sat, 05 Dec 2026 03:47:11 GMT",
+      "isoDate": "2026-12-05T03:47:11.000Z",
+      "content": "The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.",
+      "contentSnippet": "The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.",
+      "creator": "Lynn Doan",
+      "summaries": {
+        "zh": "内华达科技公司首席执行官黄仁勋与美国众议院四位议员闭门11小时听证会的记录已公开。记录内容涉及黄仁勋与议员们的对话，但具体细节未在摘要中展开。",
+        "en": "The transcript of Jensen Huang's 11-hour closed-door hearing with US House lawmakers has been released. The session involved the CEO of Nvidia Corp. discussing issues with lawmakers. The content is now publicly available."
+      },
+      "summary": "内华达科技公司首席执行官黄仁勋与美国众议院四位议员闭门11小时听证会的记录已公开。记录内容涉及黄仁勋与议员们的对话，但具体细节未在摘要中展开。"
+    },
+    {
+      "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+      "pubDate": "Sat, 05 Dec 2026 03:17:33 GMT",
+      "isoDate": "2026-12-05T03:17:33.000Z",
+      "content": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony signaling that the company’s crisis is far from over.",
+      "contentSnippet": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony signaling that the company’s crisis is far from over.",
+      "creator": "Nick Turner",
+      "summaries": {
+        "zh": "英伟达本周遭遇严峻挑战，周五财务报告问题、董事会调查及国会证词均显示其危机远未结束。",
+        "en": "Nvidia's challenging week included issues with financial reporting, board investigations, and negative congressional testimony, indicating a prolonged crisis. The company faced significant scrutiny, suggesting its difficulties are far from resolved."
+      },
+      "summary": "英伟达本周遭遇严峻挑战，周五财务报告问题、董事会调查及国会证词均显示其危机远未结束。"
+    },
+    {
+      "title": "Nvidia Chief Offers New Details of Affair in Closed Hearing",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+      "pubDate": "Fri, 04 Dec 2026 20:56:21 GMT",
+      "isoDate": "2026-12-04T20:56:21.000Z",
+      "content": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged in closed-door congressional testimony that he had an active security clearance when he was engaged in an affair with a woman suspected of links to Chinese intelligence, but never reported it.",
+      "contentSnippet": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged in closed-door congressional testimony that he had an active security clearance when he was engaged in an affair with a woman suspected of links to Chinese intelligence, but never reported it.",
+      "creator": "Emily Birnbaum, Natalia Drozdiak and Courtney Subramanian",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
+      "pubDate": "Sat, 05 Dec 2026 01:49:45 GMT",
+      "isoDate": "2026-12-05T01:49:45.000Z",
+      "content": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often personally involved in the process.",
+      "contentSnippet": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often personally involved in the process.",
+      "creator": "Brody Ford and Ed Ludlow",
+      "summaries": {
+        "zh": "英伟达CEO黄仁勋在国会访谈中透露，公司每年评估50至100项投资，并常亲自参与交易过程。",
+        "en": "Nvidia Corp. CEO Jensen Huang revealed in a congressional interview that the company evaluates 50 to 100 potential investments annually. He noted his personal involvement in the dealmaking process. The statement provides insight into Nvidia's strategic approach to investments."
+      },
+      "summary": "英伟达CEO黄仁勋在国会访谈中透露，公司每年评估50至100项投资，并常亲自参与交易过程。"
+    },
+    {
+      "title": "Houthi Missile Debris Injures 4 in Riyadh, Eisenkot Faces Sunday Deadline",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-05/houthi-missile-debris-injures-4-in-riyadh-eisenkot-faces-sunday-deadline",
+      "pubDate": "Sat, 05 Dec 2026 00:21:58 GMT",
+      "isoDate": "2026-12-05T00:21:58.000Z",
+      "content": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in the Gulf, pause for lunch in Hong Kong, or start your day in London or Johannesburg.  (Source: Bloomberg)",
+      "contentSnippet": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in the Gulf, pause for lunch in Hong Kong, or start your day in London or Johannesburg.  (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video",
+      "pubDate": "Fri, 04 Dec 2026 23:11:14 GMT",
+      "isoDate": "2026-12-04T23:11:14.000Z",
+      "content": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Laffer Tengler Investments CEO & CIO Nancy Tengler, BNP Paribas Head of US Rates Strategy Guneet Dhingra, Netskope CEO Sanjay Beri, Center for a New American Security Senior Fellow & Director Emily Kilcrease, Envestnet CIO, EVP of Wealth Solutions Dana D’Auria, Harvard Business School Professor of Management Practice Willy Shih, VSORA Chair Sandra Rivera, VaynerX Chairman Gary Vaynerchuk & CRWD Founder & CEO Ryan Chen, Bloomingdale’s CEO Olivier Bron, & StockX CEO & Co-Founder Greg Schwartz. (Source: Bloomberg)",
+      "contentSnippet": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Laffer Tengler Investments CEO & CIO Nancy Tengler, BNP Paribas Head of US Rates Strategy Guneet Dhingra, Netskope CEO Sanjay Beri, Center for a New American Security Senior Fellow & Director Emily Kilcrease, Envestnet CIO, EVP of Wealth Solutions Dana D’Auria, Harvard Business School Professor of Management Practice Willy Shih, VSORA Chair Sandra Rivera, VaynerX Chairman Gary Vaynerchuk & CRWD Founder & CEO Ryan Chen, Bloomingdale’s CEO Olivier Bron, & StockX CEO & Co-Founder Greg Schwartz. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+      "pubDate": "Fri, 04 Dec 2026 22:41:26 GMT",
+      "isoDate": "2026-12-04T22:41:26.000Z",
+      "content": "Nvidia Corp. Chief Executive Officer Jensen Huang has agreed to testify before the House Intelligence Committee, the panel’s chairman said, as US lawmakers intensify their pressure on the chipmaker over revelations that the billionaire CEO had an affair with a suspected Chinese spy.",
+      "contentSnippet": "Nvidia Corp. Chief Executive Officer Jensen Huang has agreed to testify before the House Intelligence Committee, the panel’s chairman said, as US lawmakers intensify their pressure on the chipmaker over revelations that the billionaire CEO had an affair with a suspected Chinese spy.",
+      "creator": "Maggie Eastland",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+      "pubDate": "Fri, 04 Dec 2026 22:25:20 GMT",
+      "isoDate": "2026-12-04T22:25:20.000Z",
+      "content": "Nvidia Corp. revealed that both Chief Executive Officer Jensen Huang and former sales chief Jay Puri are subjects of an independent investigation that began last month after Huang confessed to having an affair with a suspected Chinese spy.",
+      "contentSnippet": "Nvidia Corp. revealed that both Chief Executive Officer Jensen Huang and former sales chief Jay Puri are subjects of an independent investigation that began last month after Huang confessed to having an affair with a suspected Chinese spy.",
+      "creator": "Brody Ford",
+      "summaries": {
+        "zh": "英伟达公司披露，首席执行官黄仁勋和前销售主管Puri正接受独立调查。该调查始于上个月，起因是黄仁勋承认与一名涉嫌间谍的中国女性有婚外情。目前调查仍在进行中。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "英伟达公司披露，首席执行官黄仁勋和前销售主管Puri正接受独立调查。该调查始于上个月，起因是黄仁勋承认与一名涉嫌间谍的中国女性有婚外情。目前调查仍在进行中。"
+    },
+    {
+      "title": "Expecting Legislation Fighting Chip Smuggling: Kilcrease",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video",
+      "pubDate": "Fri, 04 Dec 2026 22:20:59 GMT",
+      "isoDate": "2026-12-04T22:20:59.000Z",
+      "content": "Emily Kilcrease, Senior Fellow and Director of the Energy, Economics, and Security Program at the Center for a New American Security, says it is no surprise that China is trying to access sensitive U.S. government systems, given its known cyber capabilities and the growing number of cybersecurity vulnerabilities. She says reported Chinese probing of U.S. systems adds another irritant to an already tense relationship, alongside technology disputes, tariffs, and the Nvidia scandal. Kilcrease speaks with Scarlet Fu & Jess Menton on \"The Close.\" (Source: Bloomberg)",
+      "contentSnippet": "Emily Kilcrease, Senior Fellow and Director of the Energy, Economics, and Security Program at the Center for a New American Security, says it is no surprise that China is trying to access sensitive U.S. government systems, given its known cyber capabilities and the growing number of cybersecurity vulnerabilities. She says reported Chinese probing of U.S. systems adds another irritant to an already tense relationship, alongside technology disputes, tariffs, and the Nvidia scandal. Kilcrease speaks with Scarlet Fu & Jess Menton on \"The Close.\" (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "凯斯里奇表示，鉴于中国已知的网络能力和日益增多的网络安全漏洞，其试图获取美国敏感政府系统并不令人意外。她称，中国对美系统的事先探测加剧了本已紧张的关系，并成为技术争端、关税和英伟达事件之外的又一摩擦点。凯斯里奇在“闭路”节目中与斯卡雷特·富和杰西·门顿交谈。（来源：彭博）",
+        "en": "Unable to generate summary."
+      },
+      "summary": "凯斯里奇表示，鉴于中国已知的网络能力和日益增多的网络安全漏洞，其试图获取美国敏感政府系统并不令人意外。她称，中国对美系统的事先探测加剧了本已紧张的关系，并成为技术争端、关税和英伟达事件之外的又一摩擦点。凯斯里奇在“闭路”节目中与斯卡雷特·富和杰西·门顿交谈。（来源：彭博）"
+    },
+    {
+      "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
+      "link": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
+      "pubDate": "Fri, 04 Dec 2026 22:04:10 GMT",
+      "isoDate": "2026-12-04T22:04:10.000Z",
+      "content": "<p>Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&amp;A on Tuesday, Dec. 8 at 3 p.m. EST</p>",
+      "contentSnippet": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&A on Tuesday, Dec. 8 at 3 p.m. EST",
+      "creator": "Edward Ludlow, Emily Chang and Lucas Shaw",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Join Bloomberg journalists for a Live Q&A on Dec. 8 at 3 p.m. EST to discuss their biggest tech and entertainment stories of 2026. The session will cover Anthropic, Netflix, and Nvidia."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-wall-street-video",
+      "pubDate": "Fri, 04 Dec 2026 21:58:56 GMT",
+      "isoDate": "2026-12-04T21:58:56.000Z",
+      "content": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped propel the entire asset class into the mainstream.\nLosses are mounting, and activity involving long-dormant coins is accelerating. Bitcoin on Friday fell for a third straight session, sinking below $50,000 and bringing its losses to around 18% over that span. The selloff has pushed the coin below its realized price, a measure of the average price at which coins last moved on the blockchain. By that gauge, paper losses across the market now outweigh paper profits. Alex Thorn, Alex Thorn, Galaxy Head of Firmwide Research, said it's \"prudent that we upgrade to post-quantum secure cryptography,\" to mitigate future risk.  (Source: Bloomberg)",
+      "contentSnippet": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped propel the entire asset class into the mainstream.\nLosses are mounting, and activity involving long-dormant coins is accelerating. Bitcoin on Friday fell for a third straight session, sinking below $50,000 and bringing its losses to around 18% over that span. The selloff has pushed the coin below its realized price, a measure of the average price at which coins last moved on the blockchain. By that gauge, paper losses across the market now outweigh paper profits. Alex Thorn, Alex Thorn, Galaxy Head of Firmwide Research, said it's \"prudent that we upgrade to post-quantum secure cryptography,\" to mitigate future risk.  (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "比特币近期持续下跌，跌破5万美元，累计跌幅约18%，引发市场关注。这一轮抛售使比特币价格低于其实现价格，导致整个市场的账面亏损超过账面盈利。长期持有者与新兴投资者均受影响，其中沉睡币的活跃度加速。分析师建议升级加密技术以降低未来风险。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "比特币近期持续下跌，跌破5万美元，累计跌幅约18%，引发市场关注。这一轮抛售使比特币价格低于其实现价格，导致整个市场的账面亏损超过账面盈利。长期持有者与新兴投资者均受影响，其中沉睡币的活跃度加速。分析师建议升级加密技术以降低未来风险。"
+    },
+    {
+      "title": "Emerging Assets End Week on Sour Note as Traders Brace for Fed",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+      "pubDate": "Fri, 04 Dec 2026 06:10:12 GMT",
+      "isoDate": "2026-12-04T06:10:12.000Z",
+      "content": "Emerging-market currencies fell Friday as a weaker-than-expected US jobs report did little to dent expectations for another Federal Reserve interest-rate hike next week. Stocks slumped as renewed concerns over the artificial intelligence trade rattled investors.",
+      "contentSnippet": "Emerging-market currencies fell Friday as a weaker-than-expected US jobs report did little to dent expectations for another Federal Reserve interest-rate hike next week. Stocks slumped as renewed concerns over the artificial intelligence trade rattled investors.",
+      "creator": "Vinícius Andrade, Peter Laca and Marcus Wong",
+      "summaries": {
+        "zh": "新兴市场股票下跌，因对人工智能贸易的疑虑加剧影响市场情绪，同时投资者等待美国就业数据，以判断美联储下一步的利率动向。",
+        "en": "Emerging market stocks declined due to rising uncertainty about AI trade impacts. Investors await US jobs data to assess the Federal Reserve's potential interest rate decisions."
+      },
+      "summary": "新兴市场股票下跌，因对人工智能贸易的疑虑加剧影响市场情绪，同时投资者等待美国就业数据，以判断美联储下一步的利率动向。"
+    },
+    {
+      "title": "Netskope CEO on AI’s Impact on the Cybersecurity Sector",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video",
+      "pubDate": "Fri, 04 Dec 2026 21:53:31 GMT",
+      "isoDate": "2026-12-04T21:53:31.000Z",
+      "content": "Netskope CEO Sanjay Beri said AI security is becoming a meaningful source of demand, noting that such products appeared in 20% of the company’s 100 largest deals last quarter. He expects that share to grow as organizations move from early AI adoption toward broader deployment. Beri speaks with Scarlet Fu & Jess Menton on \"The Close.\" (Source: Bloomberg)",
+      "contentSnippet": "Netskope CEO Sanjay Beri said AI security is becoming a meaningful source of demand, noting that such products appeared in 20% of the company’s 100 largest deals last quarter. He expects that share to grow as organizations move from early AI adoption toward broader deployment. Beri speaks with Scarlet Fu & Jess Menton on \"The Close.\" (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "AI Sex Dolls and the Future of Human Intimacy",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/ai-sex-dolls-and-the-future-of-human-intimacy-video",
+      "pubDate": "Fri, 04 Dec 2026 21:44:19 GMT",
+      "isoDate": "2026-12-04T21:44:19.000Z",
+      "content": "Description: AI-powered sex dolls are a growing, multi-billion dollar business. But what does it mean to love something built from algorithms and silicone? And what is the cost of choosing frictionless machines over partners of flesh and blood? Big Take Asia Host K. Oanh Ha dives into the world of artificial companionship in part one of The Companions, a new Bloomberg miniseries exploring how AI is seeping into the most intimate corners of our lives, transforming how we experience love, aging and death. (Source: Bloomberg)",
+      "contentSnippet": "Description: AI-powered sex dolls are a growing, multi-billion dollar business. But what does it mean to love something built from algorithms and silicone? And what is the cost of choosing frictionless machines over partners of flesh and blood? Big Take Asia Host K. Oanh Ha dives into the world of artificial companionship in part one of The Companions, a new Bloomberg miniseries exploring how AI is seeping into the most intimate corners of our lives, transforming how we experience love, aging and death. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "AI性爱娃娃产业规模达数百亿美元，引发对算法与硅胶之爱的思考。选择机器伴侣而非血肉之躯，其代价是什么？Bloomberg新系列《伴侣》探讨AI如何渗透人类最私密领域，重塑爱情、衰老与死亡体验。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "AI性爱娃娃产业规模达数百亿美元，引发对算法与硅胶之爱的思考。选择机器伴侣而非血肉之躯，其代价是什么？Bloomberg新系列《伴侣》探讨AI如何渗透人类最私密领域，重塑爱情、衰老与死亡体验。"
+    },
+    {
+      "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+      "pubDate": "Fri, 04 Dec 2026 21:40:39 GMT",
+      "isoDate": "2026-12-04T21:40:39.000Z",
+      "content": "Wall Street’s technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the security of the digital economy as computing technology advances.",
+      "contentSnippet": "Wall Street’s technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the security of the digital economy as computing technology advances.",
+      "creator": "Lu Wang and Vildana Hajric",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Wall Street's tech trade faced pressure as investors questioned AI's economics and digital economy security amid advancing computing tech. The downturn highlights concerns about the sector's future."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Gary Vaynerchuck on His Latest Investment",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/gary-vaynerchuck-on-his-latest-investment-video",
+      "pubDate": "Fri, 04 Dec 2026 21:39:43 GMT",
+      "isoDate": "2026-12-04T21:39:43.000Z",
+      "content": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg’s Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy. (Source: Bloomberg)",
+      "contentSnippet": "VaynerX Chairman Gary Vaynerchuck and CRWD CEO Ryan Chen join Bloomberg’s Romaine Bostick to discuss how the consumer incentive app is disrupting marketing and the creator economy. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Power On: Meta’s Design Chief on the New Muse Charm",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm",
+      "pubDate": "Fri, 04 Dec 2026 19:59:48 GMT",
+      "isoDate": "2026-12-04T19:59:48.000Z",
+      "content": "On this episode of the Power On podcast, Meta Chief Design Officer Alan Dye joins Mark Gurman to discuss the Muse Charm designed around a very personalized AI agent. (Source: Bloomberg)",
+      "contentSnippet": "On this episode of the Power On podcast, Meta Chief Design Officer Alan Dye joins Mark Gurman to discuss the Muse Charm designed around a very personalized AI agent. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:03:40.273Z"
+}

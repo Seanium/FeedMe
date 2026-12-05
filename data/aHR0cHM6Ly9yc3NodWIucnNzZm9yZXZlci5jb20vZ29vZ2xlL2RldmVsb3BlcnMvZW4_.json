@@ -1,0 +1,149 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/google/developers/en",
+  "title": "Google Developers Blog",
+  "description": "Google Developers Blog - Powered by RSSHub",
+  "link": "https://developers.googleblog.com",
+  "items": [
+    {
+      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+      "link": "https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
+      "contentSnippet": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "谷歌反重力（Google Antigravity）已在Eclipse Marketplace上线，将Gemini驱动的自主AI代理直接集成到企业Eclipse工作区。该扩展支持Java、C/C++和云后端工作流，与Eclipse原生功能（如比较编辑器和终端命令缓冲区）集成。开发者可利用智能代理编排和后台沙箱，同时保持严格的工区信任控制和保护未提交的更改。",
+        "en": "Google Antigravity, a Gemini-powered AI agent, is now available on the Eclipse Marketplace. The extension integrates with native Eclipse features, supporting Java, C/C++, and cloud workflows. It enables intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes."
+      },
+      "summary": "谷歌反重力（Google Antigravity）已在Eclipse Marketplace上线，将Gemini驱动的自主AI代理直接集成到企业Eclipse工作区。该扩展支持Java、C/C++和云后端工作流，与Eclipse原生功能（如比较编辑器和终端命令缓冲区）集成。开发者可利用智能代理编排和后台沙箱，同时保持严格的工区信任控制和保护未提交的更改。"
+    },
+    {
+      "title": "Catch token misuse with Agent Anomaly Detection",
+      "link": "https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+      "contentSnippet": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "本文介绍了“代理异常检测”中的“令牌滥用检测器”，旨在识别AI代理的过度令牌浪费，同时避免误报正常用户。该检测器针对三种常见滥用模式——令牌峰值、递归元摘要和无限循环——采用两阶段统计和LLM分析流程，区分意图与总令牌量。在模拟文档审查流量评估中，召回率从29%提升至76%，精确率达98%，且在大量诚实工作流程中无误报。",
+        "en": "The Token Misuse detector in Agent Anomaly Detection identifies AI agent token waste while avoiding legitimate users. It addresses three abuse patterns: token spikes, recursive meta-summaries, and infinite loops. A two-stage analysis pipeline—statistical and LLM-based—distinguishes intent from token volume. Evaluation on simulated document-review traffic showed recall improved from 29% to 76% and precision reached 98% with zero false positives in heavy, honest workflows."
+      },
+      "summary": "本文介绍了“代理异常检测”中的“令牌滥用检测器”，旨在识别AI代理的过度令牌浪费，同时避免误报正常用户。该检测器针对三种常见滥用模式——令牌峰值、递归元摘要和无限循环——采用两阶段统计和LLM分析流程，区分意图与总令牌量。在模拟文档审查流量评估中，召回率从29%提升至76%，精确率达98%，且在大量诚实工作流程中无误报。"
+    },
+    {
+      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+      "link": "https://developers.googleblog.com/en/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+      "pubDate": "Tue, 01 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-01T16:00:00.000Z",
+      "content": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files. Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.",
+      "contentSnippet": "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files. Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "PayerMax通过集成Google Pay动态按钮API，将结账转化率提升了6.3%，支付成功率提高了3.8%。该组件自动处理保存的卡预览、本地化和Material 3主题，无需手动维护静态图像和翻译文件。开发者可通过Jetpack Compose在Android端或通过开源包装器在Web端无缝实现该功能。",
+        "en": "PayerMax improved checkout conversion by 6.3% and Payment Success Rate by 3.8% using Google Pay's dynamic button API. The API automates saved card previews, localization, and Material 3 theming, reducing manual maintenance of static assets and translations. Developers can easily implement it on Android with Jetpack Compose or on the Web using open-source wrappers."
+      },
+      "summary": "PayerMax通过集成Google Pay动态按钮API，将结账转化率提升了6.3%，支付成功率提高了3.8%。该组件自动处理保存的卡预览、本地化和Material 3主题，无需手动维护静态图像和翻译文件。开发者可通过Jetpack Compose在Android端或通过开源包装器在Web端无缝实现该功能。"
+    },
+    {
+      "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+      "link": "https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+      "pubDate": "Tue, 01 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-01T16:00:00.000Z",
+      "content": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.",
+      "contentSnippet": "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "本文介绍了Google Cloud如何成功在8192块Ironwood（TPU7x）芯片上对DeepSeek-V3 671B进行预训练基准测试。文章重点阐述了通过批处理拆分调度隐藏通信、优化高带宽内存（HBM）容量和带宽、以及TensorCore效率等措施，以实现峰值性能。",
+        "en": "Google Cloud benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. The study introduced batch-split scheduling to reduce communication overhead and optimized high-bandwidth memory (HBM) capacity, bandwidth, and TensorCore efficiency. These adjustments aimed to achieve peak performance in large-scale training. The results demonstrate successful scaling and efficiency improvements for the model on the Ironwood infrastructure."
+      },
+      "summary": "本文介绍了Google Cloud如何成功在8192块Ironwood（TPU7x）芯片上对DeepSeek-V3 671B进行预训练基准测试。文章重点阐述了通过批处理拆分调度隐藏通信、优化高带宽内存（HBM）容量和带宽、以及TensorCore效率等措施，以实现峰值性能。"
+    },
+    {
+      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+      "link": "https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
+      "isoDate": "2026-11-29T16:00:00.000Z",
+      "content": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
+      "contentSnippet": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "本文介绍了如何使用MaxText和JAX将混合专家模型（MoE）如DeepSeek-V3扩展到8192块Ironwood芯片进行基准测试和扩展。文章重点介绍了开发者策略，包括结合重载的全局数据并行（FSDP）与专家并行（EP），集成FP8量化以大幅降低通信开销，以及应用GMM v2和splash attention等自定义内核优化，以最大化训练效率。",
+        "en": "This post explains benchmarking and scaling DeepSeek-V3, an MoE model, to 8,192 Ironwood chips using MaxText and JAX. It outlines developer strategies, including combining FSDP with Expert Parallelism, using FP8 quantization to reduce communication overhead, and applying GMM v2 and splash attention optimizations for improved training efficiency."
+      },
+      "summary": "本文介绍了如何使用MaxText和JAX将混合专家模型（MoE）如DeepSeek-V3扩展到8192块Ironwood芯片进行基准测试和扩展。文章重点介绍了开发者策略，包括结合重载的全局数据并行（FSDP）与专家并行（EP），集成FP8量化以大幅降低通信开销，以及应用GMM v2和splash attention等自定义内核优化，以最大化训练效率。"
+    },
+    {
+      "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
+      "link": "https://developers.googleblog.com/en/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+      "pubDate": "Mon, 23 Nov 2026 16:00:00 GMT",
+      "isoDate": "2026-11-23T16:00:00.000Z",
+      "content": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query them with a single API call for cited page numbers and timestamped results. The feature supports hybrid retrieval, metadata filtering, reranking, and multimodal video audio search.",
+      "contentSnippet": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query them with a single API call for cited page numbers and timestamped results. The feature supports hybrid retrieval, metadata filtering, reranking, and multimodal video audio search.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "Vertex AI的Agent Retrieval功能引入了管理式导入和SearchDocuments，以取代自定义的文本分块和嵌入流程。开发者可直接从Cloud Storage导入文档和视频文件，通过单次API调用查询并获取引用页码和时间戳结果。该功能支持混合检索、元数据过滤、重新排序以及多模态视频音频搜索。",
+        "en": "Agent Retrieval in Vertex AI now offers managed ingestion and SearchDocuments, replacing custom chunking and embedding pipelines. Developers can import documents and videos from Cloud Storage and query them via a single API call, receiving cited page numbers and timestamped results. The feature supports hybrid retrieval, metadata filtering, reranking, and multimodal search for video and audio content."
+      },
+      "summary": "Vertex AI的Agent Retrieval功能引入了管理式导入和SearchDocuments，以取代自定义的文本分块和嵌入流程。开发者可直接从Cloud Storage导入文档和视频文件，通过单次API调用查询并获取引用页码和时间戳结果。该功能支持混合检索、元数据过滤、重新排序以及多模态视频音频搜索。"
+    },
+    {
+      "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
+      "link": "https://developers.googleblog.com/en/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+      "pubDate": "Sun, 22 Nov 2026 16:00:00 GMT",
+      "isoDate": "2026-11-22T16:00:00.000Z",
+      "content": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As demonstrated on the AgentDojo benchmark using a Gemini 2.5 Flash agent, this mechanism reduced attack success rates from 48.7% to 0.9% while maintaining high task utility. Developers can leverage these policies in preview within the Gemini platform via Agent Gateway to secure tool-use workflows.",
+      "contentSnippet": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As demonstrated on the AgentDojo benchmark using a Gemini 2.5 Flash agent, this mechanism reduced attack success rates from 48.7% to 0.9% while maintaining high task utility. Developers can leverage these policies in preview within the Gemini platform via Agent Gateway to secure tool-use workflows.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "标题：如何防止AI代理被意图劫持？语义治理策略可验证工具调用，保障用户意图。Gemini平台测试显示，该机制将攻击成功率从48.7%降至0.9%，同时保持高任务效用。开发者可通过Agent Gateway在Gemini平台预览使用。",
+        "en": "Semantic governance policies secure AI agents against indirect prompt injection and intent hijacking by validating tool calls against user intent and natural language constraints. A test on the AgentDojo benchmark with a Gemini 2.5 Flash agent lowered attack success rates from 48.7% to 0.9%, preserving task utility. These policies are available for preview in the Gemini platform's Agent Gateway to enhance tool-use workflow security."
+      },
+      "summary": "标题：如何防止AI代理被意图劫持？语义治理策略可验证工具调用，保障用户意图。Gemini平台测试显示，该机制将攻击成功率从48.7%降至0.9%，同时保持高任务效用。开发者可通过Agent Gateway在Gemini平台预览使用。"
+    },
+    {
+      "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+      "link": "https://developers.googleblog.com/en/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+      "pubDate": "Thu, 19 Nov 2026 16:00:00 GMT",
+      "isoDate": "2026-11-19T16:00:00.000Z",
+      "content": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue behaviors, tool misuse, and resource exhaustion across multi-cloud environments.",
+      "contentSnippet": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue behaviors, tool misuse, and resource exhaustion across multi-cloud environments.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "代理异常检测服务现已监控运行在AWS、Azure或本地环境的ADK代理，通过分析其在Google Cloud项目中的跟踪和日志数据。该服务通过Telemetry API摄取OpenTelemetry格式数据，无需访问代理底层运行时，即可评估完整对话中的行为漂移，帮助安全团队跨多云环境检测异常行为、工具滥用和资源耗尽等风险。",
+        "en": "Agent Anomaly Detection monitors ADK agents across AWS, Azure, and on-premises by analyzing traces and logs in Google Cloud. It ingests OpenTelemetry-formatted data via the Telemetry API to evaluate conversations for behavioral drift, identifying risks like rogue behaviors, tool misuse, and resource exhaustion without accessing the agent's runtime. This safeguards agents in multi-cloud environments."
+      },
+      "summary": "代理异常检测服务现已监控运行在AWS、Azure或本地环境的ADK代理，通过分析其在Google Cloud项目中的跟踪和日志数据。该服务通过Telemetry API摄取OpenTelemetry格式数据，无需访问代理底层运行时，即可评估完整对话中的行为漂移，帮助安全团队跨多云环境检测异常行为、工具滥用和资源耗尽等风险。"
+    },
+    {
+      "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+      "link": "https://developers.googleblog.com/en/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "pubDate": "Thu, 19 Nov 2026 16:00:00 GMT",
+      "isoDate": "2026-11-19T16:00:00.000Z",
+      "content": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
+      "contentSnippet": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "本文介绍了如何通过Egress Agent Gateway、Private Service Connect、FQDN范围的Private Cloud DNS和双头OAuth 2.0认证，将Gemini Enterprise安全地连接到Cloud Run上的内部StreamableHTTP MCP服务器。这些方法确保了私网连接的稳定性和安全性。",
+        "en": "To securely connect Gemini Enterprise to internal Cloud Run MCP servers on Cloud Run, use the Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication. These methods ensure private and secure communication between the systems."
+      },
+      "summary": "本文介绍了如何通过Egress Agent Gateway、Private Service Connect、FQDN范围的Private Cloud DNS和双头OAuth 2.0认证，将Gemini Enterprise安全地连接到Cloud Run上的内部StreamableHTTP MCP服务器。这些方法确保了私网连接的稳定性和安全性。"
+    },
+    {
+      "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+      "link": "https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+      "pubDate": "Thu, 19 Nov 2026 16:00:00 GMT",
+      "isoDate": "2026-11-19T16:00:00.000Z",
+      "content": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt injection attacks. Developers can easily attach natural-language constraints to their agents and monitor auditable verdicts through Cloud Logging.",
+      "contentSnippet": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt injection attacks. Developers can easily attach natural-language constraints to their agents and monitor auditable verdicts through Cloud Logging.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "语义治理策略使开发者能够通过在执行前评估每个拟议的工具调用来管理AI代理。该策略通过代理网关运行，将每个操作与用户意图和纯语言规则进行比对，以防止未经授权的数据共享和提示注入攻击。开发者可以轻松地将自然语言约束附加到代理上，并通过云日志监控可审计的裁决结果。",
+        "en": "Semantic governance policies allow developers to control AI agents by reviewing every tool call before execution. The policy engine, integrated via Agent Gateway, checks actions against user intent and plain-language rules to stop unauthorized data sharing and prompt injection attacks. Developers can add natural-language constraints to agents and monitor decisions via Cloud Logging for transparency. This ensures AI actions align with predefined policies while maintaining security and auditability."
+      },
+      "summary": "语义治理策略使开发者能够通过在执行前评估每个拟议的工具调用来管理AI代理。该策略通过代理网关运行，将每个操作与用户意图和纯语言规则进行比对，以防止未经授权的数据共享和提示注入攻击。开发者可以轻松地将自然语言约束附加到代理上，并通过云日志监控可审计的裁决结果。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T00:57:54.662Z"
+}

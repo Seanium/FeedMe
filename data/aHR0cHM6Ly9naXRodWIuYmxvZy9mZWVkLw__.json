@@ -1,0 +1,149 @@
+{
+  "sourceUrl": "https://github.blog/feed/",
+  "title": "The GitHub Blog",
+  "description": "Updates, ideas, and inspiration from GitHub to help developers build and design software.",
+  "link": "https://blog.github.com/",
+  "items": [
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "pubDate": "Wed, 02 Dec 2026 18:30:34 +0000",
+      "isoDate": "2026-12-02T18:30:34.000Z",
+      "content": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "creator": "Pierre Tempel",
+      "summaries": {
+        "zh": "随着AI编写代码的增多，安全仍需人工判断。GitHub结合静态和AI安全分析，在工作区提供保障。",
+        "en": "As AI-generated code becomes more prevalent, secure development requires human judgment. GitHub integrates static and AI-powered security analysis directly into the workflow to enhance protection. The focus remains on combining automated tools with expert oversight to maintain robust security practices."
+      },
+      "summary": "随着AI编写代码的增多，安全仍需人工判断。GitHub结合静态和AI安全分析，在工作区提供保障。"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "pubDate": "Mon, 30 Nov 2026 17:30:00 +0000",
+      "isoDate": "2026-11-30T17:30:00.000Z",
+      "content": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/\">More agents, fewer blind spots: Inside GitHub Copilot code review</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "creator": "Alejandro Carderera de Diego",
+      "summaries": {
+        "zh": "GitHub Copilot代码审查通过结合多个独立AI审查者，更有效地发现更多错误，同时减少干扰。该技术旨在减少审查过程中的盲点，提高代码质量。详情请参考GitHub博客文章《More agents, fewer blind spots: Inside GitHub Copilot code review》。",
+        "en": "GitHub Copilot's code review uses multiple AI agents to identify more bugs while reducing noise. The system leverages independent AI reviewers to cover broader codebases with fewer blind spots. By combining their insights, the agents enhance accuracy and efficiency in identifying issues. This approach streamlines the review process, making it more reliable for developers. The method is detailed in the GitHub Blog post \"More agents, fewer blind spots: Inside GitHub Copilot code review.\""
+      },
+      "summary": "GitHub Copilot代码审查通过结合多个独立AI审查者，更有效地发现更多错误，同时减少干扰。该技术旨在减少审查过程中的盲点，提高代码质量。详情请参考GitHub博客文章《More agents, fewer blind spots: Inside GitHub Copilot code review》。"
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "pubDate": "Mon, 30 Nov 2026 16:00:00 +0000",
+      "isoDate": "2026-11-30T16:00:00.000Z",
+      "content": "<p>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.</p>\n<p>The post <a href=\"https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/\">Private vulnerability reporting is reshaping open source security on GitHub</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.\nThe post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
+      "creator": "Jonathan Evans",
+      "summaries": {
+        "zh": "GitHub上，越来越多的仓库开启私有漏洞报告渠道，研究人员参与规模创纪录。数据显示，采用率、响应时间、公告元数据等方面均发生显著变化。私有报告正重塑开源安全生态。",
+        "en": "Private vulnerability reporting on GitHub is growing, with more repositories offering confidential reporting channels. Researchers are utilizing these options extensively. Data shows increasing adoption, faster response times, and improved advisory metadata. The trend highlights a shift toward more secure open-source practices. The article explores these trends and future directions."
+      },
+      "summary": "GitHub上，越来越多的仓库开启私有漏洞报告渠道，研究人员参与规模创纪录。数据显示，采用率、响应时间、公告元数据等方面均发生显著变化。私有报告正重塑开源安全生态。"
+    },
+    {
+      "title": "Art of play in the age of AI",
+      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "pubDate": "Wed, 25 Nov 2026 16:00:00 +0000",
+      "isoDate": "2026-11-25T16:00:00.000Z",
+      "content": "<p>Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/\">Art of play in the age of AI</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.\nThe post Art of play in the age of AI appeared first on The GitHub Blog.",
+      "creator": "Polly Davidson",
+      "summaries": {
+        "zh": "在AI时代，代码开发速度加快，开发者有更多时间从事纯粹为乐趣的项目。这一过程让开发者能够从中学习。该文来自GitHub博客。",
+        "en": "In the age of AI, rapid coding allows developers more time for fun-driven projects. This \"art of play\" in development fosters creativity and learning. The GitHub Blog highlights how this shift encourages exploration and enjoyment in coding."
+      },
+      "summary": "在AI时代，代码开发速度加快，开发者有更多时间从事纯粹为乐趣的项目。这一过程让开发者能够从中学习。该文来自GitHub博客。"
+    },
+    {
+      "title": "How to choose the next safe step in application modernization",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "pubDate": "Wed, 25 Nov 2026 15:00:00 +0000",
+      "isoDate": "2026-11-25T15:00:00.000Z",
+      "content": "<p>Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/\">How to choose the next safe step in application modernization</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.\nThe post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
+      "creator": "Sam Quakenbush",
+      "summaries": {
+        "zh": "本文介绍了如何评估遗留应用程序，选择有边界的现代化步骤，并利用GitHub Copilot代理技能重复该方法。内容主要围绕应用现代化中的安全步骤选择展开，提供了具体操作指导。",
+        "en": "The article provides guidance on modernizing legacy applications by assessing them and selecting a bounded, safe modernization step. It suggests reusing this method with a GitHub Copilot agent skill for efficiency. The focus is on strategic, incremental updates to minimize risk while advancing modernization goals. The information is presented on The GitHub Blog."
+      },
+      "summary": "本文介绍了如何评估遗留应用程序，选择有边界的现代化步骤，并利用GitHub Copilot代理技能重复该方法。内容主要围绕应用现代化中的安全步骤选择展开，提供了具体操作指导。"
+    },
+    {
+      "title": "These are the gifts developers will actually want",
+      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "pubDate": "Tue, 24 Nov 2026 16:00:00 +0000",
+      "isoDate": "2026-11-24T16:00:00.000Z",
+      "content": "<p>The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/\">These are the gifts developers will actually want</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.\nThe post These are the gifts developers will actually want appeared first on The GitHub Blog.",
+      "creator": "Lavinia Sfetcu",
+      "summaries": {
+        "zh": "开发者实用的节日礼物指南，推荐了开发者心仪的礼物。同时，GitHub宣布本周提供黑色星期五折扣优惠。本文来自GitHub博客。",
+        "en": "The article suggests gifts developers may appreciate, though it doesn’t specify the items. It also mentions a Black Friday discount offered that week. The content is from The GitHub Blog."
+      },
+      "summary": "开发者实用的节日礼物指南，推荐了开发者心仪的礼物。同时，GitHub宣布本周提供黑色星期五折扣优惠。本文来自GitHub博客。"
+    },
+    {
+      "title": "The best things in open source are built together",
+      "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "pubDate": "Thu, 19 Nov 2026 16:00:00 +0000",
+      "isoDate": "2026-11-19T16:00:00.000Z",
+      "content": "<p>Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/\">The best things in open source are built together</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.\nThe post The best things in open source are built together appeared first on The GitHub Blog.",
+      "creator": "Katie Liu",
+      "summaries": {
+        "zh": "开源项目“Replica”和“开源无障碍框架”旨在促进协作与包容。GitHub博客发文指出，开源的卓越成果源于共同建设。这两个新项目为开发者提供合作平台，推动开源生态的包容性发展。",
+        "en": "The GitHub Blog introduces Replica and the Open Source Accessibility Framework, two new open source projects designed to foster collaboration and inclusion. These initiatives highlight the value of community-driven development in open source."
+      },
+      "summary": "开源项目“Replica”和“开源无障碍框架”旨在促进协作与包容。GitHub博客发文指出，开源的卓越成果源于共同建设。这两个新项目为开发者提供合作平台，推动开源生态的包容性发展。"
+    },
+    {
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "pubDate": "Tue, 17 Nov 2026 18:29:29 +0000",
+      "isoDate": "2026-11-17T18:29:29.000Z",
+      "content": "<p>In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/\">Maintainers don’t need more AI bug reports. They need fixes.</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.\nThe post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog.",
+      "creator": "Ashley Wolf",
+      "summaries": {
+        "zh": "GitHub和Microsoft在Codename MDASH试点项目中，将数千份原始AI发现转化为99份经审核的私有报告，并为六个常用开源项目提供了修复建议。维护者已修复其中超过一半的问题。该总结源自GitHub博客文章《维护者不需要更多AI错误报告，他们需要修复》。",
+        "en": "GitHub and Microsoft converted thousands of raw AI findings into 99 checked, private reports with fixes for six open-source projects in the Codename MDASH pilot. Maintainers have fixed over half of these issues. The GitHub Blog highlights the need for actionable fixes rather than just bug reports."
+      },
+      "summary": "GitHub和Microsoft在Codename MDASH试点项目中，将数千份原始AI发现转化为99份经审核的私有报告，并为六个常用开源项目提供了修复建议。维护者已修复其中超过一半的问题。该总结源自GitHub博客文章《维护者不需要更多AI错误报告，他们需要修复》。"
+    },
+    {
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "pubDate": "Tue, 17 Nov 2026 18:20:40 +0000",
+      "isoDate": "2026-11-17T18:20:40.000Z",
+      "content": "<p>Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.</p>\n<p>The post <a href=\"https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/\">Building the Agent Host Protocol for sessions that continue across devices</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.\nThe post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
+      "creator": "Connor Peet",
+      "summaries": {
+        "zh": "本文介绍了GitHub开发的开源Agent Host协议，旨在实现跨设备（编辑器、应用、手机和云端）的会话持续连接。该协议确保用户在不同平台间无缝切换时，其Agent会话得以保持和延续。该技术为用户提供了更便捷的跨设备协作体验。",
+        "en": "The Agent Host Protocol is an open standard designed to enable seamless continuation of agent sessions across various devices and platforms, including editors, apps, phones, and cloud services. The protocol ensures accessibility and continuity of user sessions, enhancing interoperability. Developed by GitHub, this initiative aims to provide a unified framework for managing agent sessions across different environments. The post outlines the creation of this protocol to facilitate smooth transitions and data synchronization."
+      },
+      "summary": "本文介绍了GitHub开发的开源Agent Host协议，旨在实现跨设备（编辑器、应用、手机和云端）的会话持续连接。该协议确保用户在不同平台间无缝切换时，其Agent会话得以保持和延续。该技术为用户提供了更便捷的跨设备协作体验。"
+    },
+    {
+      "title": "GitHub availability report: October 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "pubDate": "Fri, 13 Nov 2026 00:20:16 +0000",
+      "isoDate": "2026-11-13T00:20:16.000Z",
+      "content": "<p>In October, we experienced eight incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/\">GitHub availability report: October 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
+      "creator": "Jakub Oleksy",
+      "summaries": {
+        "zh": "2026年10月GitHub可用性报告显示，该月发生八起事件，导致GitHub服务性能下降。",
+        "en": "GitHub's October 2026 availability report highlights eight incidents that caused degraded performance in its services. The report, published on The GitHub Blog, details the service disruptions and their impact during the month."
+      },
+      "summary": "2026年10月GitHub可用性报告显示，该月发生八起事件，导致GitHub服务性能下降。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T09:05:44.889Z"
+}
