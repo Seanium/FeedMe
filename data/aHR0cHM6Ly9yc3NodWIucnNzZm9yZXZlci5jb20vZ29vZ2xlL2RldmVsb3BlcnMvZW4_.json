@@ -1,0 +1,149 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/google/developers/en",
+  "title": "Google Developers Blog",
+  "description": "Google Developers Blog - Powered by RSSHub",
+  "link": "https://developers.googleblog.com",
+  "items": [
+    {
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "link": "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-09T16:00:00.000Z",
+      "content": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+      "contentSnippet": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "本文介绍了如何通过AX工具一次性声明AI代理工作负载，并在本地笔记本电脑和Kubernetes集群上运行。由于在笔记本电脑和Kubernetes上运行AI代理需要不同的沙盒、文件、网络规则、密钥和机器大小设置，AX提供了一种解决方案：将编码代理声明为三个AX清单（工作区、网关和任务），先在本地Kubernetes集群上运行并验证，再复制清单到GKE。该方案基于\"代理是会话而非请求\"的理念，读者可直接使用示例配置编码代理。",
+        "en": "The article introduces AX, a tool for managing AI agent workloads. It enables running an AI agent on a laptop and Kubernetes by declaring the agent as three AX manifests: Workspace, Gateway, and Task. This setup simplifies deployment by ensuring consistent configurations for sandbox, files, network rules, keys, and machine sizes. The process involves running the agent locally, verifying its sandbox visibility, and then copying the manifests to Google Kubernetes Engine (GKE). The approach builds on the concept that agents are sessions, not requests, and provides a reusable example for coding agents."
+      },
+      "summary": "本文介绍了如何通过AX工具一次性声明AI代理工作负载，并在本地笔记本电脑和Kubernetes集群上运行。由于在笔记本电脑和Kubernetes上运行AI代理需要不同的沙盒、文件、网络规则、密钥和机器大小设置，AX提供了一种解决方案：将编码代理声明为三个AX清单（工作区、网关和任务），先在本地Kubernetes集群上运行并验证，再复制清单到GKE。该方案基于\"代理是会话而非请求\"的理念，读者可直接使用示例配置编码代理。"
+    },
+    {
+      "title": "What's new in TensorFlow 2.22",
+      "link": "https://developers.googleblog.com/en/whats-new-in-tensorflow-222/",
+      "pubDate": "Tue, 08 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-08T16:00:00.000Z",
+      "content": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "contentSnippet": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "creator": "Google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "link": "https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "pubDate": "Tue, 08 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-08T16:00:00.000Z",
+      "content": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.",
+      "contentSnippet": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Bringing Health AI to the Edge with MedGemma 2",
+      "link": "https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "pubDate": "Mon, 07 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-07T16:00:00.000Z",
+      "content": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+      "contentSnippet": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "link": "https://developers.googleblog.com/en/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "pubDate": "Mon, 07 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-07T16:00:00.000Z",
+      "content": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+      "contentSnippet": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "link": "https://developers.googleblog.com/en/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "pubDate": "Mon, 07 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-07T16:00:00.000Z",
+      "content": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.",
+      "contentSnippet": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "On-device structured decisions in Google AI Edge Gallery",
+      "link": "https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "pubDate": "Mon, 07 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-07T16:00:00.000Z",
+      "content": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.",
+      "contentSnippet": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "link": "https://developers.googleblog.com/en/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "pubDate": "Sun, 06 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-06T16:00:00.000Z",
+      "content": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+      "contentSnippet": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "本文探讨了用于评估个人AI健康代理的评价框架。该框架通过虚拟时钟和状态化模拟用户，在模拟数周和数月内运行未经修改的生产代码。开发者可利用代码盲态代理法官，依据产品指南审计多周代理行为，发现复杂回归问题，并将结果直接关联到保存的时间线快照。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "本文探讨了用于评估个人AI健康代理的评价框架。该框架通过虚拟时钟和状态化模拟用户，在模拟数周和数月内运行未经修改的生产代码。开发者可利用代码盲态代理法官，依据产品指南审计多周代理行为，发现复杂回归问题，并将结果直接关联到保存的时间线快照。"
+    },
+    {
+      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+      "link": "https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
+      "contentSnippet": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "谷歌反重力（Google Antigravity）已在Eclipse Marketplace上线，将Gemini驱动的自主AI代理直接集成到企业Eclipse工作区。该扩展支持Java、C/C++和云后端工作流，与Eclipse原生功能（如比较编辑器和终端命令缓冲区）集成。开发者可利用智能代理编排和后台沙箱，同时保持严格的工区信任控制和保护未提交的更改。",
+        "en": "Google Antigravity, a Gemini-powered AI agent, is now available on the Eclipse Marketplace. The extension integrates with native Eclipse features, supporting Java, C/C++, and cloud workflows. It enables intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes."
+      },
+      "summary": "谷歌反重力（Google Antigravity）已在Eclipse Marketplace上线，将Gemini驱动的自主AI代理直接集成到企业Eclipse工作区。该扩展支持Java、C/C++和云后端工作流，与Eclipse原生功能（如比较编辑器和终端命令缓冲区）集成。开发者可利用智能代理编排和后台沙箱，同时保持严格的工区信任控制和保护未提交的更改。"
+    },
+    {
+      "title": "Catch token misuse with Agent Anomaly Detection",
+      "link": "https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-02T16:00:00.000Z",
+      "content": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+      "contentSnippet": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+      "creator": "Google",
+      "summaries": {
+        "zh": "本文介绍了“代理异常检测”中的“令牌滥用检测器”，旨在识别AI代理的过度令牌浪费，同时避免误报正常用户。该检测器针对三种常见滥用模式——令牌峰值、递归元摘要和无限循环——采用两阶段统计和LLM分析流程，区分意图与总令牌量。在模拟文档审查流量评估中，召回率从29%提升至76%，精确率达98%，且在大量诚实工作流程中无误报。",
+        "en": "The Token Misuse detector in Agent Anomaly Detection identifies AI agent token waste while avoiding legitimate users. It addresses three abuse patterns: token spikes, recursive meta-summaries, and infinite loops. A two-stage analysis pipeline—statistical and LLM-based—distinguishes intent from token volume. Evaluation on simulated document-review traffic showed recall improved from 29% to 76% and precision reached 98% with zero false positives in heavy, honest workflows."
+      },
+      "summary": "本文介绍了“代理异常检测”中的“令牌滥用检测器”，旨在识别AI代理的过度令牌浪费，同时避免误报正常用户。该检测器针对三种常见滥用模式——令牌峰值、递归元摘要和无限循环——采用两阶段统计和LLM分析流程，区分意图与总令牌量。在模拟文档审查流量评估中，召回率从29%提升至76%，精确率达98%，且在大量诚实工作流程中无误报。"
+    }
+  ],
+  "lastUpdated": "2026-12-11T20:51:48.194Z"
+}

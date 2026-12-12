@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://openai.com/news/rss.xml",
+  "title": "OpenAI News",
+  "description": "The OpenAI blog",
+  "link": "https://openai.com/news",
+  "items": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "isoDate": "2026-12-11T19:00:00.000Z",
+      "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "contentSnippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "content": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "contentSnippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "isoDate": "2026-12-10T15:00:00.000Z",
+      "content": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "contentSnippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "isoDate": "2026-12-10T14:00:00.000Z",
+      "content": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "contentSnippet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "pubDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "isoDate": "2026-12-10T12:00:00.000Z",
+      "content": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "contentSnippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-10T08:00:00.000Z",
+      "content": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "contentSnippet": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "isoDate": "2026-12-09T18:00:00.000Z",
+      "content": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "contentSnippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-09T16:00:00.000Z",
+      "content": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "contentSnippet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "pubDate": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "isoDate": "2026-12-09T09:00:00.000Z",
+      "content": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "contentSnippet": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "isoDate": "2026-12-08T18:00:00.000Z",
+      "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "contentSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "creator": "",
+      "summaries": {
+        "zh": "文章标题：协同应对关键漏洞的扩展方法  \n\n文章内容总结：  \nOpenAI利用Codex协同漏洞响应，评估软件产品的风险，并在补丁发布前测试防御措施。该方法有助于系统性地处理漏洞问题，提高软件安全性。",
+        "en": "OpenAI employs Codex to coordinate vulnerability responses, assess risks across software products, and test defenses prior to patch availability. The system enhances coordinated efforts in addressing critical vulnerabilities."
+      },
+      "summary": "文章标题：协同应对关键漏洞的扩展方法  \n\n文章内容总结：  \nOpenAI利用Codex协同漏洞响应，评估软件产品的风险，并在补丁发布前测试防御措施。该方法有助于系统性地处理漏洞问题，提高软件安全性。"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-08T08:00:00.000Z",
+      "content": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "contentSnippet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "isoDate": "2026-12-08T05:00:00.000Z",
+      "content": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "contentSnippet": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "isoDate": "2026-12-05T09:00:00.000Z",
+      "content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "contentSnippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-04T16:00:00.000Z",
+      "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "contentSnippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "contentSnippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "isoDate": "2026-12-03T12:00:00.000Z",
+      "content": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "contentSnippet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "creator": "",
+      "summaries": {
+        "zh": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。本文解释了每种方法能揭示什么以及其局限性。",
+        "en": "The article outlines methods for measuring alignment, including static evaluations, monitoring during training and deployment, and adversarial auditing. It details what each approach can reveal and its limitations. The focus is on objective assessment techniques for alignment measurement."
+      },
+      "summary": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。本文解释了每种方法能揭示什么以及其局限性。"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "isoDate": "2026-12-03T14:00:00.000Z",
+      "content": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "contentSnippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "creator": "",
+      "summaries": {
+        "zh": "速通（NightFalcon）是Intuit和OpenAI合作开发的系统，旨在结合Intuit的商业背景与OpenAI的网络安全能力，以自动化调查流程并指导修复措施。该系统专注于保障复杂工作流程的安全。",
+        "en": "Intuit and OpenAI have developed NightFalcon, a tool that integrates Intuit’s business context with OpenAI’s cybersecurity capabilities. The system is designed to automate investigations and guide remediation for complex workflows. NightFalcon aims to enhance security processes by leveraging advanced AI technology. The collaboration combines expertise in business operations and cyber defense to address sophisticated threats. The tool is intended to streamline and improve the efficiency of security management."
+      },
+      "summary": "速通（NightFalcon）是Intuit和OpenAI合作开发的系统，旨在结合Intuit的商业背景与OpenAI的网络安全能力，以自动化调查流程并指导修复措施。该系统专注于保障复杂工作流程的安全。"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-03T08:00:00.000Z",
+      "content": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "contentSnippet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "creator": "",
+      "summaries": {
+        "zh": "派克森正重新思考其集体法律知识的获取方式。首席AI官奥兹·本阿姆拉姆解释称，人工智能可以帮助律师参考公司过往案例，同时保留法律判断权。",
+        "en": "Pillsbury is exploring how AI can assist lawyers in accessing the firm's legal knowledge by drawing on past work. The initiative, led by Chief AI Officer Oz Benamram, aims to enhance efficiency while ensuring legal judgment remains with the lawyers. The approach leverages AI to streamline access to collective legal insights without replacing human decision-making."
+      },
+      "summary": "派克森正重新思考其集体法律知识的获取方式。首席AI官奥兹·本阿姆拉姆解释称，人工智能可以帮助律师参考公司过往案例，同时保留法律判断权。"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "isoDate": "2026-12-02T20:00:00.000Z",
+      "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "contentSnippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "creator": "",
+      "summaries": {
+        "zh": "OpenAI经济研究分析了前沿推理模型在企业中的使用增长情况，并探讨了不同角色和能力在应用上的差异。研究关注了商业领域对前沿智能的需求，揭示了模型使用现状及变化趋势。",
+        "en": "OpenAI Economic Research analyzes the increasing business use of frontier reasoning models and notes varying adoption across different roles and capabilities. The study highlights the growing demand for these advanced AI tools in various applications."
+      },
+      "summary": "OpenAI经济研究分析了前沿推理模型在企业中的使用增长情况，并探讨了不同角色和能力在应用上的差异。研究关注了商业领域对前沿智能的需求，揭示了模型使用现状及变化趋势。"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "isoDate": "2026-12-02T20:00:00.000Z",
+      "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "contentSnippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "creator": "",
+      "summaries": {
+        "zh": "利维爱 Nest 的首席信息官乔治·吉田（George Yoshida）在研讨会前一天通过“点”（dot）发现了一份过时的幻灯片。他分享了“点”如何帮助他处理 Slack 中的 IT 请求。",
+        "en": "George Yoshida, CIO of Leave a Nest, identified an outdated seminar slide the day before the event using his dot. He also utilizes his dot to manage IT requests in Slack, streamlining communication and task handling."
+      },
+      "summary": "利维爱 Nest 的首席信息官乔治·吉田（George Yoshida）在研讨会前一天通过“点”（dot）发现了一份过时的幻灯片。他分享了“点”如何帮助他处理 Slack 中的 IT 请求。"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "pubDate": "Wed, 02 Dec 2026 01:05:00 GMT",
+      "isoDate": "2026-12-02T01:05:00.000Z",
+      "content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "contentSnippet": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "creator": "",
+      "summaries": {
+        "zh": "OpenAI与Salesforce扩大合作，通过更新插件将销售、营销和收入运营流程引入ChatGPT和dots。此次合作旨在提升工作流程效率，增强用户交互体验。",
+        "en": "OpenAI and Salesforce have expanded their partnership to integrate Salesforce workflows, including sales, marketing, and revenue operations, into ChatGPT and dots via an updated plugin. This collaboration enhances the functionality of these platforms by incorporating Salesforce's business processes."
+      },
+      "summary": "OpenAI与Salesforce扩大合作，通过更新插件将销售、营销和收入运营流程引入ChatGPT和dots。此次合作旨在提升工作流程效率，增强用户交互体验。"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-02T08:00:00.000Z",
+      "content": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "contentSnippet": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "creator": "",
+      "summaries": {
+        "zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文支持美国加快采用NIST后量子密码标准。",
+        "en": "The companies Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle support the U.S. call for accelerating the adoption of NIST’s post-quantum cryptography standards. The statement emphasizes the need to transition to quantum-resistant encryption to safeguard data against future quantum computing threats. The collaboration aims to ensure secure communication in an era of evolving technological risks. The joint effort underscores the importance of standardized cryptographic practices for long-term data protection."
+      },
+      "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文支持美国加快采用NIST后量子密码标准。"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "content": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "contentSnippet": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "creator": "",
+      "summaries": {
+        "zh": "GoDaddy采用OpenAI Daybreak技术，加速代码审查和漏洞筛选，强化红队演练，并将安全测试融入产品开发流程，提升日常安全工作效率。",
+        "en": "GoDaddy integrates OpenAI Daybreak into its security processes to enhance code review and vulnerability triage, improve red teaming efforts, and embed security testing into product development workflows. This integration aims to streamline security tasks and improve efficiency."
+      },
+      "summary": "GoDaddy采用OpenAI Daybreak技术，加速代码审查和漏洞筛选，强化红队演练，并将安全测试融入产品开发流程，提升日常安全工作效率。"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "content": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "contentSnippet": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "creator": "",
+      "summaries": {
+        "zh": "ChatGPT Plus用户现可在全球范围内使用Dots功能。该功能提供主动式助手，可处理日常任务，跨应用协作，并支持工作和家庭场景。",
+        "en": "Dots is now available with ChatGPT Plus globally. It offers a proactive assistant for everyday tasks, works across apps, and supports both home and work activities."
+      },
+      "summary": "ChatGPT Plus用户现可在全球范围内使用Dots功能。该功能提供主动式助手，可处理日常任务，跨应用协作，并支持工作和家庭场景。"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "content": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "contentSnippet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "creator": "",
+      "summaries": {
+        "zh": "Momentic公司开发自适应软件测试工具，利用GPT-6.2 Sol和GPT-6 Luna技术，通过智能代理测试工作流程、进行应用漏洞测试、诊断故障等，从而解放工程师专注于开发工作。",
+        "en": "Momentic develops adaptive software testing tools using GPT-6.2 Sol and GPT-6 Luna. Its agents automate workflow testing, bug-bashing, and failure diagnosis, enabling engineers to focus on development. The technology helps teams adapt tests as products evolve, improving efficiency."
+      },
+      "summary": "Momentic公司开发自适应软件测试工具，利用GPT-6.2 Sol和GPT-6 Luna技术，通过智能代理测试工作流程、进行应用漏洞测试、诊断故障等，从而解放工程师专注于开发工作。"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "isoDate": "2026-12-01T16:30:00.000Z",
+      "content": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "contentSnippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "creator": "",
+      "summaries": {
+        "zh": "OpenAI与AWS在re:Invent大会上宣布扩大合作，旨在协助企业提升网络安全防护能力，并将人工智能技术投入实际生产应用。此次合作将推动AI在商业领域的落地，为企业提供更强大的技术支持。",
+        "en": "OpenAI and AWS are expanding their partnership to assist enterprises in enhancing cyber defenses and deploying AI into production environments."
+      },
+      "summary": "OpenAI与AWS在re:Invent大会上宣布扩大合作，旨在协助企业提升网络安全防护能力，并将人工智能技术投入实际生产应用。此次合作将推动AI在商业领域的落地，为企业提供更强大的技术支持。"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "isoDate": "2026-11-30T08:00:00.000Z",
+      "content": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "contentSnippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "creator": "",
+      "summaries": {
+        "zh": "Netomi的智能数字体验工作室利用OpenAI的前沿技术，为企业打造个性化的数字世界，根据每位客户的探索动态调整品牌呈现。该平台通过智能代理技术，实现与企业数字生态的无缝集成，提升客户交互体验。",
+        "en": "Netomi’s Agentic Digital Experience Studio leverages OpenAI’s frontier intelligence to create dynamic, customer-centric digital experiences. The platform adapts a brand’s digital world in real-time as each customer interacts, enhancing engagement and personalization."
+      },
+      "summary": "Netomi的智能数字体验工作室利用OpenAI的前沿技术，为企业打造个性化的数字世界，根据每位客户的探索动态调整品牌呈现。该平台通过智能代理技术，实现与企业数字生态的无缝集成，提升客户交互体验。"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "content": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "contentSnippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "creator": "",
+      "summaries": {
+        "zh": "OpenAI提议制定共享的AI安全标准，以帮助确保随着AI能力的提升，人类能够保持对未来的控制。",
+        "en": "OpenAI suggests initial AI safety standards to maintain human control as AI capabilities grow. The proposal aims to establish shared guidelines for responsible AI development."
+      },
+      "summary": "OpenAI提议制定共享的AI安全标准，以帮助确保随着AI能力的提升，人类能够保持对未来的控制。"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "isoDate": "2026-11-30T00:00:00.000Z",
+      "content": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "contentSnippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "creator": "",
+      "summaries": {
+        "zh": "智能商务iT为中小企业打造了网络教练系统。创始人肖恩·汤森通过该系统协调任务、跟进工作并发现潜在问题，帮助其小团队在服务客户的同时推进SecuriNav项目。该系统旨在提升效率，确保业务顺利进行。",
+        "en": "Smart Biz iT has developed a cyber coach for small businesses, created by founder Shawn Thornton. The tool uses \"dots\" to coordinate tasks, follow-ups, and identify issues, assisting the team in serving clients while also supporting the development of SecuriNav."
+      },
+      "summary": "智能商务iT为中小企业打造了网络教练系统。创始人肖恩·汤森通过该系统协调任务、跟进工作并发现潜在问题，帮助其小团队在服务客户的同时推进SecuriNav项目。该系统旨在提升效率，确保业务顺利进行。"
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "pubDate": "Tue, 24 Nov 2026 13:00:00 GMT",
+      "isoDate": "2026-11-24T13:00:00.000Z",
+      "content": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "contentSnippet": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "creator": "",
+      "summaries": {
+        "zh": "GPT-6模型通过推理和代码设计蛋白质结构和序列。实验测试显示，其在五个靶点上表现出结合能力，证明其具备内在的蛋白质设计能力。",
+        "en": "GPT-6 models demonstrate the ability to design protein structures and sequences through reasoning and coding. Laboratory tests confirmed evidence of binding across five different targets, indicating their intrinsic protein-design capabilities."
+      },
+      "summary": "GPT-6模型通过推理和代码设计蛋白质结构和序列。实验测试显示，其在五个靶点上表现出结合能力，证明其具备内在的蛋白质设计能力。"
+    }
+  ],
+  "lastUpdated": "2026-12-12T11:04:26.277Z"
+}

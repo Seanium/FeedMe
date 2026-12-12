@@ -1,0 +1,149 @@
+{
+  "sourceUrl": "https://github.blog/feed/",
+  "title": "The GitHub Blog",
+  "description": "Updates, ideas, and inspiration from GitHub to help developers build and design software.",
+  "link": "https://blog.github.com/",
+  "items": [
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "pubDate": "Thu, 10 Dec 2026 22:01:44 +0000",
+      "isoDate": "2026-12-10T22:01:44.000Z",
+      "content": "<p>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-may-2026-github-security-incident/\">Update on the May 2026 GitHub security incident</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.\nThe post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+      "creator": "Alexis Wales",
+      "summaries": {
+        "zh": "GitHub发布关于2026年5月安全事件的最新进展。公司已完成对该事件的调查，并分享了根本原因、影响及改进措施。此次更新旨在提高透明度，确保未来安全。",
+        "en": "GitHub has completed its review of the May 2026 security incident. The company is sharing the root cause, impact, and planned changes in a blog post. The update aims to provide transparency and detail on the matter."
+      },
+      "summary": "GitHub发布关于2026年5月安全事件的最新进展。公司已完成对该事件的调查，并分享了根本原因、影响及改进措施。此次更新旨在提高透明度，确保未来安全。"
+    },
+    {
+      "title": "GitHub availability report: November 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "pubDate": "Thu, 10 Dec 2026 01:36:41 +0000",
+      "isoDate": "2026-12-10T01:36:41.000Z",
+      "content": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/\">GitHub availability report: November 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "creator": "Jakub Oleksy",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Creative coding from algoraves to quantum computing",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "pubDate": "Wed, 09 Dec 2026 18:29:37 +0000",
+      "isoDate": "2026-12-09T18:29:37.000Z",
+      "content": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/\">Creative coding from algoraves to quantum computing</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.\nThe post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "creator": "GPS",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "pubDate": "Wed, 09 Dec 2026 17:01:50 +0000",
+      "isoDate": "2026-12-09T17:01:50.000Z",
+      "content": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.</p>\n<p>The post <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/\">12 years of the GitHub Security Bug Bounty program</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
+      "creator": "Shilpa Kumari",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Secure your repository in two minutes with gh secure",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "pubDate": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "isoDate": "2026-12-08T20:06:26.000Z",
+      "content": "<p>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</p>\n<p>The post <a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/\">Secure your repository in two minutes with gh secure</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.\nThe post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "creator": "Xavier René-Corail",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "pubDate": "Mon, 07 Dec 2026 16:54:29 +0000",
+      "isoDate": "2026-12-07T16:54:29.000Z",
+      "content": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\">Copilot Fusion: #1 among coding agents, at one-third the cost</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "creator": "GitHub Staff",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Copilot Fusion is a coding agent that selects models, workflows, and reasoning processes for each step of an agentic coding task. It ranked first on the Artificial Analysis Coding Agent Index and offers a cost-effective solution at one-third the expense of competitors. The article details its development and highlights its performance advantages. The post originated from The GitHub Blog."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "pubDate": "Wed, 02 Dec 2026 18:30:34 +0000",
+      "isoDate": "2026-12-02T18:30:34.000Z",
+      "content": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "creator": "Pierre Tempel",
+      "summaries": {
+        "zh": "随着AI编写代码的增多，安全仍需人工判断。GitHub结合静态和AI安全分析，在工作区提供保障。",
+        "en": "As AI-generated code becomes more prevalent, secure development requires human judgment. GitHub integrates static and AI-powered security analysis directly into the workflow to enhance protection. The focus remains on combining automated tools with expert oversight to maintain robust security practices."
+      },
+      "summary": "随着AI编写代码的增多，安全仍需人工判断。GitHub结合静态和AI安全分析，在工作区提供保障。"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "pubDate": "Mon, 30 Nov 2026 17:30:00 +0000",
+      "isoDate": "2026-11-30T17:30:00.000Z",
+      "content": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/\">More agents, fewer blind spots: Inside GitHub Copilot code review</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "creator": "Alejandro Carderera de Diego",
+      "summaries": {
+        "zh": "GitHub Copilot代码审查通过结合多个独立AI审查者，更有效地发现更多错误，同时减少干扰。该技术旨在减少审查过程中的盲点，提高代码质量。详情请参考GitHub博客文章《More agents, fewer blind spots: Inside GitHub Copilot code review》。",
+        "en": "GitHub Copilot's code review uses multiple AI agents to identify more bugs while reducing noise. The system leverages independent AI reviewers to cover broader codebases with fewer blind spots. By combining their insights, the agents enhance accuracy and efficiency in identifying issues. This approach streamlines the review process, making it more reliable for developers. The method is detailed in the GitHub Blog post \"More agents, fewer blind spots: Inside GitHub Copilot code review.\""
+      },
+      "summary": "GitHub Copilot代码审查通过结合多个独立AI审查者，更有效地发现更多错误，同时减少干扰。该技术旨在减少审查过程中的盲点，提高代码质量。详情请参考GitHub博客文章《More agents, fewer blind spots: Inside GitHub Copilot code review》。"
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "pubDate": "Mon, 30 Nov 2026 16:00:00 +0000",
+      "isoDate": "2026-11-30T16:00:00.000Z",
+      "content": "<p>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.</p>\n<p>The post <a href=\"https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/\">Private vulnerability reporting is reshaping open source security on GitHub</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.\nThe post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
+      "creator": "Jonathan Evans",
+      "summaries": {
+        "zh": "GitHub上，越来越多的仓库开启私有漏洞报告渠道，研究人员参与规模创纪录。数据显示，采用率、响应时间、公告元数据等方面均发生显著变化。私有报告正重塑开源安全生态。",
+        "en": "Private vulnerability reporting on GitHub is growing, with more repositories offering confidential reporting channels. Researchers are utilizing these options extensively. Data shows increasing adoption, faster response times, and improved advisory metadata. The trend highlights a shift toward more secure open-source practices. The article explores these trends and future directions."
+      },
+      "summary": "GitHub上，越来越多的仓库开启私有漏洞报告渠道，研究人员参与规模创纪录。数据显示，采用率、响应时间、公告元数据等方面均发生显著变化。私有报告正重塑开源安全生态。"
+    },
+    {
+      "title": "Art of play in the age of AI",
+      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "pubDate": "Wed, 25 Nov 2026 16:00:00 +0000",
+      "isoDate": "2026-11-25T16:00:00.000Z",
+      "content": "<p>Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/\">Art of play in the age of AI</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.\nThe post Art of play in the age of AI appeared first on The GitHub Blog.",
+      "creator": "Polly Davidson",
+      "summaries": {
+        "zh": "在AI时代，代码开发速度加快，开发者有更多时间从事纯粹为乐趣的项目。这一过程让开发者能够从中学习。该文来自GitHub博客。",
+        "en": "In the age of AI, rapid coding allows developers more time for fun-driven projects. This \"art of play\" in development fosters creativity and learning. The GitHub Blog highlights how this shift encourages exploration and enjoyment in coding."
+      },
+      "summary": "在AI时代，代码开发速度加快，开发者有更多时间从事纯粹为乐趣的项目。这一过程让开发者能够从中学习。该文来自GitHub博客。"
+    }
+  ],
+  "lastUpdated": "2026-12-12T11:06:28.921Z"
+}

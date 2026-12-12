@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://hnrss.org/best",
+  "title": "Hacker News: Best",
+  "description": "Hacker News RSS",
+  "link": "https://news.ycombinator.com/best",
+  "items": [
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "link": "https://portablemarkdown.com",
+      "pubDate": "Fri, 11 Dec 2026 21:32:56 +0000",
+      "isoDate": "2026-12-11T21:32:56.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://portablemarkdown.com\">https://portablemarkdown.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859578\">https://news.ycombinator.com/item?id=50859578</a></p>\n<p>Points: 412</p>\n<p># Comments: 181</p>\n",
+      "contentSnippet": "Article URL: https://portablemarkdown.com\nComments URL: https://news.ycombinator.com/item?id=50859578\nPoints: 412\n# Comments: 181",
+      "creator": "tilt",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "pubDate": "Fri, 11 Dec 2026 21:12:51 +0000",
+      "isoDate": "2026-12-11T21:12:51.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859326\">https://news.ycombinator.com/item?id=50859326</a></p>\n<p>Points: 415</p>\n<p># Comments: 185</p>\n",
+      "contentSnippet": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nComments URL: https://news.ycombinator.com/item?id=50859326\nPoints: 415\n# Comments: 185",
+      "creator": "waximabbax",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "pubDate": "Fri, 11 Dec 2026 20:17:24 +0000",
+      "isoDate": "2026-12-11T20:17:24.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131474363119800642\">https://twitter.com/GergelyOrosz/status/2131474363119800642</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50858627\">https://news.ycombinator.com/item?id=50858627</a></p>\n<p>Points: 415</p>\n<p># Comments: 107</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642\nComments URL: https://news.ycombinator.com/item?id=50858627\nPoints: 415\n# Comments: 107",
+      "creator": "rdl",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "pubDate": "Fri, 11 Dec 2026 18:57:48 +0000",
+      "isoDate": "2026-12-11T18:57:48.000Z",
+      "content": "\n<p><a href=\"https://x.com/ArtificialAnlys/status/2131467792155312418\" rel=\"nofollow\">https://x.com/ArtificialAnlys/status/2131467792155312418</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857431\">https://news.ycombinator.com/item?id=50857431</a></p>\n<p>Points: 1452</p>\n<p># Comments: 793</p>\n",
+      "contentSnippet": "https://x.com/ArtificialAnlys/status/2131467792155312418\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 1452\n# Comments: 793",
+      "creator": "sfkgtbor",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "pubDate": "Fri, 11 Dec 2026 18:09:45 +0000",
+      "isoDate": "2026-12-11T18:09:45.000Z",
+      "content": "\n<p><a href=\"https://x.com/0x0SojalSec/status/2131363096803586440\" rel=\"nofollow\">https://x.com/0x0SojalSec/status/2131363096803586440</a><p><a href=\"https://x.com/frenlick/status/2131201312100688370\" rel=\"nofollow\">https://x.com/frenlick/status/2131201312100688370</a><p><a href=\"https://cybernews.com/security/nightmare-eclipse-abdelhamid-naceri-microsoft-researcher/\" rel=\"nofollow\">https://cybernews.com/security/nightmare-eclipse-abdelhamid-...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50856761\">https://news.ycombinator.com/item?id=50856761</a></p>\n<p>Points: 583</p>\n<p># Comments: 345</p>\n",
+      "contentSnippet": "https://x.com/0x0SojalSec/status/2131363096803586440\nhttps://x.com/frenlick/status/2131201312100688370\nhttps://cybernews.com/security/nightmare-eclipse-abdelhamid-...\nComments URL: https://news.ycombinator.com/item?id=50856761\nPoints: 583\n# Comments: 345",
+      "creator": "g-b-r",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "pubDate": "Fri, 11 Dec 2026 16:36:22 +0000",
+      "isoDate": "2026-12-11T16:36:22.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/jcenters/status/2131159012800626885\">https://twitter.com/jcenters/status/2131159012800626885</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50855390\">https://news.ycombinator.com/item?id=50855390</a></p>\n<p>Points: 451</p>\n<p># Comments: 314</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/jcenters/status/2131159012800626885\nComments URL: https://news.ycombinator.com/item?id=50855390\nPoints: 451\n# Comments: 314",
+      "creator": "tosh",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Stop the STOP CSAM Act",
+      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "pubDate": "Fri, 11 Dec 2026 15:49:40 +0000",
+      "isoDate": "2026-12-11T15:49:40.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/\">https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50854703\">https://news.ycombinator.com/item?id=50854703</a></p>\n<p>Points: 782</p>\n<p># Comments: 252</p>\n",
+      "contentSnippet": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/\nComments URL: https://news.ycombinator.com/item?id=50854703\nPoints: 782\n# Comments: 252",
+      "creator": "matthewdgreen",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
+      "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "pubDate": "Fri, 11 Dec 2026 13:44:03 +0000",
+      "isoDate": "2026-12-11T13:44:03.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131369752366821563\">https://twitter.com/GergelyOrosz/status/2131369752366821563</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852885\">https://news.ycombinator.com/item?id=50852885</a></p>\n<p>Points: 394</p>\n<p># Comments: 135</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563\nComments URL: https://news.ycombinator.com/item?id=50852885\nPoints: 394\n# Comments: 135",
+      "creator": "frostbyte64",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "link": "https://cryptography-letter.ai",
+      "pubDate": "Fri, 11 Dec 2026 13:13:34 +0000",
+      "isoDate": "2026-12-11T13:13:34.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://cryptography-letter.ai\">https://cryptography-letter.ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852427\">https://news.ycombinator.com/item?id=50852427</a></p>\n<p>Points: 450</p>\n<p># Comments: 133</p>\n",
+      "contentSnippet": "Article URL: https://cryptography-letter.ai\nComments URL: https://news.ycombinator.com/item?id=50852427\nPoints: 450\n# Comments: 133",
+      "creator": "johnwards",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "pubDate": "Fri, 11 Dec 2026 12:28:05 +0000",
+      "isoDate": "2026-12-11T12:28:05.000Z",
+      "content": "\n<p>See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852005\">https://news.ycombinator.com/item?id=50852005</a></p>\n<p>Points: 1988</p>\n<p># Comments: 959</p>\n",
+      "contentSnippet": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856\nComments URL: https://news.ycombinator.com/item?id=50852005\nPoints: 1988\n# Comments: 959",
+      "creator": "theorchid",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "pubDate": "Fri, 11 Dec 2026 12:16:48 +0000",
+      "isoDate": "2026-12-11T12:16:48.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50851912\">https://news.ycombinator.com/item?id=50851912</a></p>\n<p>Points: 398</p>\n<p># Comments: 162</p>\n",
+      "contentSnippet": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\nComments URL: https://news.ycombinator.com/item?id=50851912\nPoints: 398\n# Comments: 162",
+      "creator": "notfried",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "link": "https://openface.co/",
+      "pubDate": "Fri, 11 Dec 2026 08:57:01 +0000",
+      "isoDate": "2026-12-11T08:57:01.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://openface.co/\">https://openface.co/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850418\">https://news.ycombinator.com/item?id=50850418</a></p>\n<p>Points: 956</p>\n<p># Comments: 184</p>\n",
+      "contentSnippet": "Article URL: https://openface.co/\nComments URL: https://news.ycombinator.com/item?id=50850418\nPoints: 956\n# Comments: 184",
+      "creator": "RachelF",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "pubDate": "Fri, 11 Dec 2026 08:17:03 +0000",
+      "isoDate": "2026-12-11T08:17:03.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://eaton-works.com/2026/12/10/god-mode-at-the-border/\">https://eaton-works.com/2026/12/10/god-mode-at-the-border/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850084\">https://news.ycombinator.com/item?id=50850084</a></p>\n<p>Points: 496</p>\n<p># Comments: 170</p>\n",
+      "contentSnippet": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/\nComments URL: https://news.ycombinator.com/item?id=50850084\nPoints: 496\n# Comments: 170",
+      "creator": "matteason",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "pubDate": "Fri, 11 Dec 2026 05:00:21 +0000",
+      "isoDate": "2026-12-11T05:00:21.000Z",
+      "content": "\n<p><a href=\"https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50848787\">https://news.ycombinator.com/item?id=50848787</a></p>\n<p>Points: 1120</p>\n<p># Comments: 196</p>\n",
+      "contentSnippet": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...\nComments URL: https://news.ycombinator.com/item?id=50848787\nPoints: 1120\n# Comments: 196",
+      "creator": "lxe",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "pubDate": "Fri, 11 Dec 2026 02:39:54 +0000",
+      "isoDate": "2026-12-11T02:39:54.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<p>Points: 950</p>\n<p># Comments: 484</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 950\n# Comments: 484",
+      "creator": "toss1",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "link": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "pubDate": "Fri, 11 Dec 2026 01:58:35 +0000",
+      "isoDate": "2026-12-11T01:58:35.000Z",
+      "content": "\n<p><a href=\"https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https://applescoop.org/story/anthropic-model-4-gaberil-secre...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847550\">https://news.ycombinator.com/item?id=50847550</a></p>\n<p>Points: 526</p>\n<p># Comments: 284</p>\n",
+      "contentSnippet": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 526\n# Comments: 284",
+      "creator": "hackthemack",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Bring back netbooks please",
+      "link": "https://jetgirl.art/bring-back-netbooks-please/",
+      "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
+      "isoDate": "2026-12-10T20:48:43.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://jetgirl.art/bring-back-netbooks-please/\">https://jetgirl.art/bring-back-netbooks-please/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844197\">https://news.ycombinator.com/item?id=50844197</a></p>\n<p>Points: 592</p>\n<p># Comments: 572</p>\n",
+      "contentSnippet": "Article URL: https://jetgirl.art/bring-back-netbooks-please/\nComments URL: https://news.ycombinator.com/item?id=50844197\nPoints: 592\n# Comments: 572",
+      "creator": "speckx",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "link": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+      "pubDate": "Thu, 10 Dec 2026 20:38:34 +0000",
+      "isoDate": "2026-12-10T20:38:34.000Z",
+      "content": "\n<p><a href=\"https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc\" rel=\"nofollow\">https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844068\">https://news.ycombinator.com/item?id=50844068</a></p>\n<p>Points: 448</p>\n<p># Comments: 439</p>\n",
+      "contentSnippet": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime...\nComments URL: https://news.ycombinator.com/item?id=50844068\nPoints: 448\n# Comments: 439",
+      "creator": "illidan1000",
+      "summaries": {
+        "zh": "内塔尼亚胡被罢免，埃辛科特成为以色列总理。这一变动发生在以色列政坛，具体细节未在提供的文本中展开。",
+        "en": "Gadi Eisenkot replaces Benjamin Netanyahu as prime minister of Israel following his ousting. The change marks a significant shift in Israeli politics, with Eisenkot taking over leadership. The transition reflects ongoing developments in the country's governance."
+      },
+      "summary": "内塔尼亚胡被罢免，埃辛科特成为以色列总理。这一变动发生在以色列政坛，具体细节未在提供的文本中展开。"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
+      "isoDate": "2026-12-10T20:13:06.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843712\">https://news.ycombinator.com/item?id=50843712</a></p>\n<p>Points: 775</p>\n<p># Comments: 405</p>\n",
+      "contentSnippet": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\nComments URL: https://news.ycombinator.com/item?id=50843712\nPoints: 775\n# Comments: 405",
+      "creator": "gwehrli",
+      "summaries": {
+        "zh": "GitLab在所有实例中推送了一个提示注入漏洞。该漏洞允许攻击者通过输入恶意提示代码，执行任意命令。该问题已修复，但影响广泛。目前已有相关讨论和修复措施。",
+        "en": "GitLab has pushed a prompt injection vulnerability to every instance, affecting all users. The issue allows attackers to execute arbitrary code by manipulating input prompts. The vulnerability has been addressed, but it highlights the risks of unsecured code execution. Users are advised to update their systems promptly. The news has generated discussion on platforms like Hacker News, with 435 points and 253 comments."
+      },
+      "summary": "GitLab在所有实例中推送了一个提示注入漏洞。该漏洞允许攻击者通过输入恶意提示代码，执行任意命令。该问题已修复，但影响广泛。目前已有相关讨论和修复措施。"
+    },
+    {
+      "title": "Attention really is all you need",
+      "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "pubDate": "Thu, 10 Dec 2026 20:01:47 +0000",
+      "isoDate": "2026-12-10T20:01:47.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://nickalexander.org/attention-really-is-all-you-need.html\">https://nickalexander.org/attention-really-is-all-you-need.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843521\">https://news.ycombinator.com/item?id=50843521</a></p>\n<p>Points: 814</p>\n<p># Comments: 285</p>\n",
+      "contentSnippet": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html\nComments URL: https://news.ycombinator.com/item?id=50843521\nPoints: 814\n# Comments: 285",
+      "creator": "nick007",
+      "summaries": {
+        "zh": "文章标题为《Attention really is all you need》，指出注意力是关键。内容强调专注力的重要性，并讨论其应用。评论区有145条讨论。",
+        "en": "The article \"Attention Really Is All You Need\" discusses the importance of focus in achieving success. It emphasizes that prioritizing attention over other resources is key to productivity and effectiveness. The piece likely explores how distractions hinder progress and how集中 effort leads to better outcomes. The article has received 369 points and 145 comments, indicating its relevance and engagement."
+      },
+      "summary": "文章标题为《Attention really is all you need》，指出注意力是关键。内容强调专注力的重要性，并讨论其应用。评论区有145条讨论。"
+    },
+    {
+      "title": "Worst Car Rental Ever",
+      "link": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "pubDate": "Thu, 10 Dec 2026 19:44:36 +0000",
+      "isoDate": "2026-12-10T19:44:36.000Z",
+      "content": "\n<p>Article URL: <a href=\"http://blog.rongarret.info/2026/12/worst-car-rental-ever.html\">http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843242\">https://news.ycombinator.com/item?id=50843242</a></p>\n<p>Points: 699</p>\n<p># Comments: 434</p>\n",
+      "contentSnippet": "Article URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html\nComments URL: https://news.ycombinator.com/item?id=50843242\nPoints: 699\n# Comments: 434",
+      "creator": "lisper",
+      "summaries": {
+        "zh": "文章标题为《最糟糕的租车经历》，作者分享了极其不愉快的租车体验，但具体细节未在摘要中展开。文章获得578点，评论数336条。内容主要围绕租车过程中的问题展开，引发读者讨论。",
+        "en": "The article \"Worst Car Rental Ever\" recounts a negative experience with a car rental service. The author details multiple issues, including poor vehicle condition, unresponsive customer service, and hidden fees. The rental process was described as frustrating, with delays and inadequate support. The article emphasizes the lack of resolution and the overall dissatisfaction with the service. Comments (336) and upvotes (578) suggest the story resonated with readers. The content highlights significant problems in the rental experience."
+      },
+      "summary": "文章标题为《最糟糕的租车经历》，作者分享了极其不愉快的租车体验，但具体细节未在摘要中展开。文章获得578点，评论数336条。内容主要围绕租车过程中的问题展开，引发读者讨论。"
+    },
+    {
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "link": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "pubDate": "Thu, 10 Dec 2026 19:17:07 +0000",
+      "isoDate": "2026-12-10T19:17:07.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf\">https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842801\">https://news.ycombinator.com/item?id=50842801</a></p>\n<p>Points: 386</p>\n<p># Comments: 239</p>\n",
+      "contentSnippet": "Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf\nComments URL: https://news.ycombinator.com/item?id=50842801\nPoints: 386\n# Comments: 239",
+      "creator": "u1hcw9nx",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Evangelion UI",
+      "link": "https://www.ff.bio/ui/evangelion",
+      "pubDate": "Thu, 10 Dec 2026 18:28:53 +0000",
+      "isoDate": "2026-12-10T18:28:53.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.ff.bio/ui/evangelion\">https://www.ff.bio/ui/evangelion</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842081\">https://news.ycombinator.com/item?id=50842081</a></p>\n<p>Points: 1060</p>\n<p># Comments: 190</p>\n",
+      "contentSnippet": "Article URL: https://www.ff.bio/ui/evangelion\nComments URL: https://news.ycombinator.com/item?id=50842081\nPoints: 1060\n# Comments: 190",
+      "creator": "frownyface",
+      "summaries": {
+        "zh": "文章标题为“Evangelion UI”，内容介绍了一种名为Evangelion的UI界面设计。该设计在技术论坛上获得331点支持，并引发73条评论讨论。文章提供了相关链接供读者进一步了解和参与讨论。",
+        "en": "The article \"Evangelion UI\" discusses a user interface inspired by the anime *Neon Genesis Evangelion*. It features a minimalist design with sleek, futuristic elements reminiscent of the show's aesthetic. The UI includes customizable panels, a command system, and visual cues aligned with the series' themes. The post, shared on Hacker News, received 331 points and 73 comments, indicating significant interest. The content focuses on design inspiration and implementation details without additional context."
+      },
+      "summary": "文章标题为“Evangelion UI”，内容介绍了一种名为Evangelion的UI界面设计。该设计在技术论坛上获得331点支持，并引发73条评论讨论。文章提供了相关链接供读者进一步了解和参与讨论。"
+    },
+    {
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "pubDate": "Thu, 10 Dec 2026 18:25:25 +0000",
+      "isoDate": "2026-12-10T18:25:25.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care\">https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842022\">https://news.ycombinator.com/item?id=50842022</a></p>\n<p>Points: 607</p>\n<p># Comments: 441</p>\n",
+      "contentSnippet": "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care\nComments URL: https://news.ycombinator.com/item?id=50842022\nPoints: 607\n# Comments: 441",
+      "creator": "anigbrowl",
+      "summaries": {
+        "zh": "私募股权正加剧宠物护理问题，兽医和宠物主表示。他们认为，私募股权公司的收购导致宠物护理服务质量下降、费用上涨，且缺乏监管。文章指出，私募股权公司更注重短期利润，而非长期服务改善。兽医和宠物主普遍不满现状，呼吁加强行业监管。",
+        "en": "Private equity firms are worsening pet care conditions, according to veterinarians and owners. The article highlights concerns over rising costs, reduced service quality, and neglect of animal welfare due to profit-driven practices. Critics argue that PE investments prioritize financial gains over ethical care, leading to overcrowded facilities and understaffing. The piece underscores the negative impact on both pets and veterinary professionals, with many expressing frustration over the trend. The discussion has sparked widespread debate online, with 315 comments reflecting shared concerns. (98 words)"
+      },
+      "summary": "私募股权正加剧宠物护理问题，兽医和宠物主表示。他们认为，私募股权公司的收购导致宠物护理服务质量下降、费用上涨，且缺乏监管。文章指出，私募股权公司更注重短期利润，而非长期服务改善。兽医和宠物主普遍不满现状，呼吁加强行业监管。"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "pubDate": "Thu, 10 Dec 2026 17:17:34 +0000",
+      "isoDate": "2026-12-10T17:17:34.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50841026\">https://news.ycombinator.com/item?id=50841026</a></p>\n<p>Points: 583</p>\n<p># Comments: 294</p>\n",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/\nComments URL: https://news.ycombinator.com/item?id=50841026\nPoints: 583\n# Comments: 294",
+      "creator": "acossta",
+      "summaries": {
+        "zh": "Gemini Transcribe 1是谷歌推出的一款AI模型，旨在提升语音转文字的准确性。该模型通过先进的算法优化了语音识别效果，适用于多种场景。文章还讨论了其技术细节和实际应用案例。整体而言，Gemini Transcribe 1在语音识别领域展现了显著进步，为用户提供了更高效的文本转录服务。",
+        "en": "Gemini Transcribe 1 is a new AI model by Google designed for real-time speech recognition. It improves accuracy in noisy environments and supports multiple languages. The model is optimized for live transcription, making it useful for meetings, events, and accessibility tools. Google emphasizes its efficiency and scalability. The release includes technical details and benchmarks, showcasing its performance compared to previous versions. The article also mentions community feedback and potential applications in various industries. No specific issues or limitations are highlighted."
+      },
+      "summary": "Gemini Transcribe 1是谷歌推出的一款AI模型，旨在提升语音转文字的准确性。该模型通过先进的算法优化了语音识别效果，适用于多种场景。文章还讨论了其技术细节和实际应用案例。整体而言，Gemini Transcribe 1在语音识别领域展现了显著进步，为用户提供了更高效的文本转录服务。"
+    },
+    {
+      "title": "Qwen-SVG",
+      "link": "https://github.com/QwenLM/Qwen-SVG",
+      "pubDate": "Thu, 10 Dec 2026 12:50:21 +0000",
+      "isoDate": "2026-12-10T12:50:21.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/QwenLM/Qwen-SVG\">https://github.com/QwenLM/Qwen-SVG</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50837516\">https://news.ycombinator.com/item?id=50837516</a></p>\n<p>Points: 752</p>\n<p># Comments: 108</p>\n",
+      "contentSnippet": "Article URL: https://github.com/QwenLM/Qwen-SVG\nComments URL: https://news.ycombinator.com/item?id=50837516\nPoints: 752\n# Comments: 108",
+      "creator": "theanonymousone",
+      "summaries": {
+        "zh": "Qwen-SVG是一个开源项目，托管在GitHub上。该项目在Hacker News上获得了666个点数和92条评论，显示出一定的关注度和讨论度。具体内容可通过提供的链接查看。",
+        "en": "Qwen-SVG is an open-source project hosted on GitHub, developed by QwenLM. The project has garnered significant attention, with 666 points and 92 comments on Hacker News. It appears to focus on creating or utilizing SVG (Scalable Vector Graphics) technology, though specific details about its functionality or purpose are not provided in the limited available information. The project is publicly accessible for review and contribution."
+      },
+      "summary": "Qwen-SVG是一个开源项目，托管在GitHub上。该项目在Hacker News上获得了666个点数和92条评论，显示出一定的关注度和讨论度。具体内容可通过提供的链接查看。"
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "pubDate": "Thu, 10 Dec 2026 12:11:35 +0000",
+      "isoDate": "2026-12-10T12:11:35.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://hyperknot.com/blog/github-sponsors-fee-bug/\">https://hyperknot.com/blog/github-sponsors-fee-bug/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50837118\">https://news.ycombinator.com/item?id=50837118</a></p>\n<p>Points: 3092</p>\n<p># Comments: 886</p>\n",
+      "contentSnippet": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/\nComments URL: https://news.ycombinator.com/item?id=50837118\nPoints: 3092\n# Comments: 886",
+      "creator": "hyperknot",
+      "summaries": {
+        "zh": "GitHub Sponsors 在一次1000美元的捐赠中收取了1000美元的手续费，引发争议。该事件涉及一个费用计算错误，导致捐赠金额全部被收取。GitHub随后修复了问题，但此事引发了用户对平台收费机制的质疑。目前，相关讨论在 Hacker News 上有813条评论，关注点集中在费用透明度和平台责任上。",
+        "en": "GitHub Sponsors charged a $1,000 fee on a $1,000 donation due to a bug in its fee calculation system. The issue was reported online, receiving 2,929 points and 813 comments. The incident highlighted a technical error in the platform's payment processing."
+      },
+      "summary": "GitHub Sponsors 在一次1000美元的捐赠中收取了1000美元的手续费，引发争议。该事件涉及一个费用计算错误，导致捐赠金额全部被收取。GitHub随后修复了问题，但此事引发了用户对平台收费机制的质疑。目前，相关讨论在 Hacker News 上有813条评论，关注点集中在费用透明度和平台责任上。"
+    },
+    {
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "pubDate": "Thu, 10 Dec 2026 11:40:19 +0000",
+      "isoDate": "2026-12-10T11:40:19.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/\">https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50836838\">https://news.ycombinator.com/item?id=50836838</a></p>\n<p>Points: 467</p>\n<p># Comments: 441</p>\n",
+      "contentSnippet": "Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/\nComments URL: https://news.ycombinator.com/item?id=50836838\nPoints: 467\n# Comments: 441",
+      "creator": "ftchd",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "New Danish social network Theta reaches 86k users in two days",
+      "link": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "pubDate": "Thu, 10 Dec 2026 11:14:54 +0000",
+      "isoDate": "2026-12-10T11:14:54.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/\">https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50836606\">https://news.ycombinator.com/item?id=50836606</a></p>\n<p>Points: 993</p>\n<p># Comments: 457</p>\n",
+      "contentSnippet": "Article URL: https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/\nComments URL: https://news.ycombinator.com/item?id=50836606\nPoints: 993\n# Comments: 457",
+      "creator": "qznc",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "pubDate": "Thu, 10 Dec 2026 10:10:33 +0000",
+      "isoDate": "2026-12-10T10:10:33.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.cloudflare.com/1111-withdrawal-from-belgium/\">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50836021\">https://news.ycombinator.com/item?id=50836021</a></p>\n<p>Points: 1197</p>\n<p># Comments: 727</p>\n",
+      "contentSnippet": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/\nComments URL: https://news.ycombinator.com/item?id=50836021\nPoints: 1197\n# Comments: 727",
+      "creator": "janee",
+      "summaries": {
+        "zh": "Cloudflare宣布退出比利时市场，停止提供1.1.1.1域名解析服务。此举因当地法律要求，导致服务无法继续运营。公司已停止在比利时提供服务，并建议用户更换其他地区可用服务。此次退出不影响其他地区用户。",
+        "en": "Cloudflare has withdrawn its 1.1.1.1 DNS service from Belgium following a court order. The decision was made to comply with Belgian law, which mandated the blocking of the service. Cloudflare stated that it respects legal requirements but did not provide further details. The withdrawal affects users in Belgium who relied on the service for secure DNS resolution. The company remains committed to adhering to applicable laws worldwide. No additional information was provided about future plans or potential impacts."
+      },
+      "summary": "Cloudflare宣布退出比利时市场，停止提供1.1.1.1域名解析服务。此举因当地法律要求，导致服务无法继续运营。公司已停止在比利时提供服务，并建议用户更换其他地区可用服务。此次退出不影响其他地区用户。"
+    }
+  ],
+  "lastUpdated": "2026-12-12T11:03:42.776Z"
+}

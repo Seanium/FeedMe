@@ -1,0 +1,289 @@
+{
+  "sourceUrl": "https://feeds.bloomberg.com/technology/news.rss",
+  "title": "Bloomberg Technology",
+  "description": "Bloomberg Technology",
+  "link": "http://bloomberg.com/technology/",
+  "items": [
+    {
+      "title": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data",
+      "pubDate": "Sat, 12 Dec 2026 10:32:11 GMT",
+      "isoDate": "2026-12-12T10:32:11.000Z",
+      "content": "Jet2 Plc said a data breach at a third-party payment service provider affected about 75,000 of its customers, a day after Ryanair Holdings Plc confirmed a similar incident involving the same platform.",
+      "contentSnippet": "Jet2 Plc said a data breach at a third-party payment service provider affected about 75,000 of its customers, a day after Ryanair Holdings Plc confirmed a similar incident involving the same platform.",
+      "creator": "'Tofe Ayeni",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "AXA Identifies Unauthorized Access to Some HK, Macau Client Data",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data",
+      "pubDate": "Sat, 12 Dec 2026 07:09:50 GMT",
+      "isoDate": "2026-12-12T07:09:50.000Z",
+      "content": "AXA SA’s Hong Kong and Macau unit discovered unauthorized access to personal information belonging to some clients and their financial consultants, it said in a notice on its website.",
+      "contentSnippet": "AXA SA’s Hong Kong and Macau unit discovered unauthorized access to personal information belonging to some clients and their financial consultants, it said in a notice on its website.",
+      "creator": "Bei Hu",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Huang’s Chip Controls Turn Nvidia Into World’s AI Gatekeeper",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+      "pubDate": "Thu, 10 Dec 2026 18:45:00 GMT",
+      "isoDate": "2026-12-10T18:45:00.000Z",
+      "content": "Nvidia Corp.’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence computing.",
+      "contentSnippet": "Nvidia Corp.’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence computing.",
+      "creator": "Ian King",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+      "pubDate": "Sat, 12 Dec 2026 04:21:39 GMT",
+      "isoDate": "2026-12-12T04:21:39.000Z",
+      "content": "Huawei Technologies Co.’s shipments of its Ascend AI computing products exceeded 1 million in 2026, beating expectations, and the Chinese technology company predicted continued growth in coming years.",
+      "contentSnippet": "Huawei Technologies Co.’s shipments of its Ascend AI computing products exceeded 1 million in 2026, beating expectations, and the Chinese technology company predicted continued growth in coming years.",
+      "creator": "Bloomberg News",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
+      "pubDate": "Sat, 12 Dec 2026 02:44:38 GMT",
+      "isoDate": "2026-12-12T02:44:38.000Z",
+      "content": "Woolworths Group Ltd. is facing shortfalls in its grocery supplies in some stores around Australia less than two weeks before Christmas, after cyberattacks over the last week disrupted operations.",
+      "contentSnippet": "Woolworths Group Ltd. is facing shortfalls in its grocery supplies in some stores around Australia less than two weeks before Christmas, after cyberattacks over the last week disrupted operations.",
+      "creator": "Carmeli Argana",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+      "pubDate": "Sat, 12 Dec 2026 01:43:33 GMT",
+      "isoDate": "2026-12-12T01:43:33.000Z",
+      "content": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution, the benchmark’s overseer said Friday.",
+      "contentSnippet": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution, the benchmark’s overseer said Friday.",
+      "creator": "Vildana Hajric",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Iconiq Raises $5.66 Billion for Its Next Flagship Venture Fund",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
+      "pubDate": "Sat, 12 Dec 2026 00:45:29 GMT",
+      "isoDate": "2026-12-12T00:45:29.000Z",
+      "content": "Iconiq, an investment firm with more than $100 billion in assets under management, has raised $5.66 billion in new funding for its next flagship venture capital fund, securities filings show.",
+      "contentSnippet": "Iconiq, an investment firm with more than $100 billion in assets under management, has raised $5.66 billion in new funding for its next flagship venture capital fund, securities filings show.",
+      "creator": "Natasha Mascarenhas",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "pubDate": "Fri, 11 Dec 2026 23:53:57 GMT",
+      "isoDate": "2026-12-11T23:53:57.000Z",
+      "content": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
+      "contentSnippet": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
+      "creator": "Samantha Oltman",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "For Texas Data Centers, Saving Water Means Using More Power",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
+      "pubDate": "Fri, 11 Dec 2026 21:49:18 GMT",
+      "isoDate": "2026-12-11T21:49:18.000Z",
+      "content": "Most Texas data center developers plan to use a fraction of the water typically used to cool servers, processors and other gear. The trade-off is that they’ll require more power.",
+      "contentSnippet": "Most Texas data center developers plan to use a fraction of the water typically used to cool servers, processors and other gear. The trade-off is that they’ll require more power.",
+      "creator": "Mark Chediak",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Texas Survey Identifies $167 Billion of On-Site Power Projects",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
+      "pubDate": "Fri, 11 Dec 2026 23:20:56 GMT",
+      "isoDate": "2026-12-11T23:20:56.000Z",
+      "content": "A survey conducted by the Texas electric grid identified at least $167 billion in planned on-site generation in the rush to line up electricity for data centers.",
+      "contentSnippet": "A survey conducted by the Texas electric grid identified at least $167 billion in planned on-site generation in the rush to line up electricity for data centers.",
+      "creator": "Julian Hast",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "AI Stocks Rebound as Oil Prices Retreat",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+      "pubDate": "Fri, 11 Dec 2026 23:06:34 GMT",
+      "isoDate": "2026-12-11T23:06:34.000Z",
+      "content": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are William Blair Investment Management Chief Investment Strategist Olga Bitel, Loop Capital Markets Consumer Sector Head, Senior Research Analyst Anthony Chukumba, Christie’s CEO Bonnie Brennan, Oklo Chairman, CEO, & Co-Founder Jacob DeWitte & Deep Isolation Nuclear President & CEO Rod Baltzer, Wells Fargo Investment Institute Global Asset Allocation Strategist Veronica Willis, Invesco International Equities Portfolio Manager Ananya Lodaya, NFL Hall of Famer & Hall of Fame Farms Founder & Rancher Joe Thomas, Nike Global Basketball GM & Vice President Karie Conner, Grammy Award-Winning Music Artist & Producer Diplo & Bison Music CEO Andrew Bergman, & Counter & Beecee Founder Gregg Renfrew.  (Source: Bloomberg)",
+      "contentSnippet": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are William Blair Investment Management Chief Investment Strategist Olga Bitel, Loop Capital Markets Consumer Sector Head, Senior Research Analyst Anthony Chukumba, Christie’s CEO Bonnie Brennan, Oklo Chairman, CEO, & Co-Founder Jacob DeWitte & Deep Isolation Nuclear President & CEO Rod Baltzer, Wells Fargo Investment Institute Global Asset Allocation Strategist Veronica Willis, Invesco International Equities Portfolio Manager Ananya Lodaya, NFL Hall of Famer & Hall of Fame Farms Founder & Rancher Joe Thomas, Nike Global Basketball GM & Vice President Karie Conner, Grammy Award-Winning Music Artist & Producer Diplo & Bison Music CEO Andrew Bergman, & Counter & Beecee Founder Gregg Renfrew.  (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Principal Cyberattack Causes 401(k) Blackout at Amex, Others",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick",
+      "pubDate": "Thu, 10 Dec 2026 23:13:04 GMT",
+      "isoDate": "2026-12-10T23:13:04.000Z",
+      "content": "Principal Financial Group Inc., an insurer with $785 billion of assets under management, took some of its systems offline last week after a security incident, leaving employees at companies including American Express Co., Fidelity National Financial Inc. and McCormick &amp; Co. unable to access their retirement plans.",
+      "contentSnippet": "Principal Financial Group Inc., an insurer with $785 billion of assets under management, took some of its systems offline last week after a security incident, leaving employees at companies including American Express Co., Fidelity National Financial Inc. and McCormick & Co. unable to access their retirement plans.",
+      "creator": "Paige Smith and Alex Rajbhandari",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/oklo-deep-isolation-ceo-s-on-nuclear-waste-partnership-video",
+      "pubDate": "Fri, 11 Dec 2026 22:23:04 GMT",
+      "isoDate": "2026-12-11T22:23:04.000Z",
+      "content": "Oklo Chairman, CEO & Co-Founder Jacob DeWitte and Deep Isolation Nuclear President & CEO Rod Baltzer discuss their companies’ partnership to advance nuclear fuel recycling and permanent underground waste disposal. They explore the safety, scalability and economic benefits of the technology, as well as the regulatory landscape and growing interest from US states in hosting nuclear waste facilities. They speak with Vonnie Quinn & Hema Parmar on \"The Close.\" (Source: Bloomberg)",
+      "contentSnippet": "Oklo Chairman, CEO & Co-Founder Jacob DeWitte and Deep Isolation Nuclear President & CEO Rod Baltzer discuss their companies’ partnership to advance nuclear fuel recycling and permanent underground waste disposal. They explore the safety, scalability and economic benefits of the technology, as well as the regulatory landscape and growing interest from US states in hosting nuclear waste facilities. They speak with Vonnie Quinn & Hema Parmar on \"The Close.\" (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Chanos Talks Nvidia, AI, & PE; Wealth Tax",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
+      "pubDate": "Fri, 11 Dec 2026 22:22:54 GMT",
+      "isoDate": "2026-12-11T22:22:54.000Z",
+      "content": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PwC US Partner & Chief Economist Alexis Crow and Chanos & Company President & Founder Jim Chanos. (Source: Bloomberg)",
+      "contentSnippet": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PwC US Partner & Chief Economist Alexis Crow and Chanos & Company President & Founder Jim Chanos. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Former Sec Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
+      "pubDate": "Fri, 11 Dec 2026 22:11:37 GMT",
+      "isoDate": "2026-12-11T22:11:37.000Z",
+      "content": "Barry speaks with  Gary Gensler, Professor of the Practice of Global Economics and Management & Finance at MIT, and former Chair of the Securities and Exchange Commission. They discuss his early career as a partner at Goldman Sachs, working with the Obama Administration during the 2008 financial crisis, concerns around the AI market, cryptocurrency and prediction markets.  (Source: Bloomberg)",
+      "contentSnippet": "Barry speaks with  Gary Gensler, Professor of the Practice of Global Economics and Management & Finance at MIT, and former Chair of the Securities and Exchange Commission. They discuss his early career as a partner at Goldman Sachs, working with the Obama Administration during the 2008 financial crisis, concerns around the AI market, cryptocurrency and prediction markets.  (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Christie’s CEO Brennan on $8.5B Haul in 2026",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/christie-s-ceo-brennan-on-8-5b-haul-in-2026-video",
+      "pubDate": "Fri, 11 Dec 2026 22:10:57 GMT",
+      "isoDate": "2026-12-11T22:10:57.000Z",
+      "content": "Bloomberg’s Romaine Bostick sat down with Christie’s CEO Bonnie Brennan to discuss the 160-year-old auction house’s record 2026 sales, its outlook for 2027, and how the auction industry is adapting to AI and a younger demographic. (Source: Bloomberg)",
+      "contentSnippet": "Bloomberg’s Romaine Bostick sat down with Christie’s CEO Bonnie Brennan to discuss the 160-year-old auction house’s record 2026 sales, its outlook for 2027, and how the auction industry is adapting to AI and a younger demographic. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+      "pubDate": "Fri, 11 Dec 2026 21:45:31 GMT",
+      "isoDate": "2026-12-11T21:45:31.000Z",
+      "content": "President Donald Trump signed a memorandum on Friday to strengthen US cybersecurity aiming to increase the use of AI in cyber defenses and obliging companies to share more information about hacking incidents, according to senior administration officials.",
+      "contentSnippet": "President Donald Trump signed a memorandum on Friday to strengthen US cybersecurity aiming to increase the use of AI in cyber defenses and obliging companies to share more information about hacking incidents, according to senior administration officials.",
+      "creator": "Katrina Manson, Maggie Eastland and Elena Eisenstadt",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Maryland Declares Emergency After Cyberattacks Hit States",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+      "pubDate": "Fri, 11 Dec 2026 20:15:29 GMT",
+      "isoDate": "2026-12-11T20:15:29.000Z",
+      "content": "Maryland Governor Wes Moore signed a state of emergency after his state and a number of others were hit with cyberattacks that targeted unemployment insurance systems.",
+      "contentSnippet": "Maryland Governor Wes Moore signed a state of emergency after his state and a number of others were hit with cyberattacks that targeted unemployment insurance systems.",
+      "creator": "Jeffrey Sparshott and Jeff Stone",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video",
+      "pubDate": "Fri, 11 Dec 2026 21:00:13 GMT",
+      "isoDate": "2026-12-11T21:00:13.000Z",
+      "content": "Global borrowing to fund the artificial intelligence boom is expected to total $1.9 trillion over the next three years, according to Kroll Bond Rating Agency. KBRA expects AI-related construction to remain strong in the coming years despite moratoriums on new data center development in some markets. Projects that have already secured permits are moving forward even as some localities restrict future development, the firm said in its 2027 outlook. We speak with Andrew Giudici, Senior Managing Director at KBRA, and Bloomberg's Emily Graffeo. (Source: Bloomberg)",
+      "contentSnippet": "Global borrowing to fund the artificial intelligence boom is expected to total $1.9 trillion over the next three years, according to Kroll Bond Rating Agency. KBRA expects AI-related construction to remain strong in the coming years despite moratoriums on new data center development in some markets. Projects that have already secured permits are moving forward even as some localities restrict future development, the firm said in its 2027 outlook. We speak with Andrew Giudici, Senior Managing Director at KBRA, and Bloomberg's Emily Graffeo. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Chanos Talks Nvidia, Tech, PE, Value of Short-Selling",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanos-talks-nvidia-tech-pe-value-of-short-selling-video",
+      "pubDate": "Fri, 11 Dec 2026 19:20:17 GMT",
+      "isoDate": "2026-12-11T19:20:17.000Z",
+      "content": "Jim Chanos, president and founder of Chanos & Company, joins Scarlet Fu and Tom Keene on \"Bloomberg Money.\" They discuss the current stress surrounding AI-related companies, private credit valuations, and his positions. Bloomberg News reached out to Freedom Holding for a response after short seller Jim Chanos disclosed on Bloomberg TV that his firm has a small short position in the company. Freedom Holding has responded but has not issued a statement. (Source: Bloomberg)",
+      "contentSnippet": "Jim Chanos, president and founder of Chanos & Company, joins Scarlet Fu and Tom Keene on \"Bloomberg Money.\" They discuss the current stress surrounding AI-related companies, private credit valuations, and his positions. Bloomberg News reached out to Freedom Holding for a response after short seller Jim Chanos disclosed on Bloomberg TV that his firm has a small short position in the company. Freedom Holding has responded but has not issued a statement. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-12T11:04:24.674Z"
+}
