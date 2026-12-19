@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://openai.com/blog/rss.xml",
+  "title": "OpenAI News",
+  "description": "The OpenAI blog",
+  "link": "https://openai.com/news",
+  "items": [
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "isoDate": "2026-12-18T11:30:00.000Z",
+      "content": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "contentSnippet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-18T08:00:00.000Z",
+      "content": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "contentSnippet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-18T08:00:00.000Z",
+      "content": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "contentSnippet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "content": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "contentSnippet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "content": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "contentSnippet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "content": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "contentSnippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "content": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "contentSnippet": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
+      "contentSnippet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+      "contentSnippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "content": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
+      "contentSnippet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "content": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
+      "contentSnippet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "isoDate": "2026-12-15T18:00:00.000Z",
+      "content": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+      "contentSnippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "isoDate": "2026-12-15T18:00:00.000Z",
+      "content": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+      "contentSnippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "pubDate": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "isoDate": "2026-12-15T06:00:00.000Z",
+      "content": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
+      "contentSnippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-15T08:00:00.000Z",
+      "content": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
+      "contentSnippet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "isoDate": "2026-12-14T20:00:00.000Z",
+      "content": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
+      "contentSnippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "isoDate": "2026-12-14T18:00:00.000Z",
+      "content": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
+      "contentSnippet": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "pubDate": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "isoDate": "2026-12-14T12:00:00.000Z",
+      "content": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
+      "contentSnippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "pubDate": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "isoDate": "2026-12-14T18:00:00.000Z",
+      "content": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
+      "contentSnippet": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "content": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
+      "contentSnippet": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "content": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
+      "contentSnippet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "content": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
+      "contentSnippet": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "isoDate": "2026-12-11T19:00:00.000Z",
+      "content": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
+      "contentSnippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "content": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>",
+      "contentSnippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "isoDate": "2026-12-10T15:00:00.000Z",
+      "content": "<p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p>",
+      "contentSnippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "isoDate": "2026-12-10T14:00:00.000Z",
+      "content": "<p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p>",
+      "contentSnippet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "pubDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "isoDate": "2026-12-10T12:00:00.000Z",
+      "content": "<p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p>",
+      "contentSnippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "isoDate": "2026-12-10T08:00:00.000Z",
+      "content": "<p>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</p>",
+      "contentSnippet": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "isoDate": "2026-12-09T18:00:00.000Z",
+      "content": "<p>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</p>",
+      "contentSnippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-09T16:00:00.000Z",
+      "content": "<p>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</p>",
+      "contentSnippet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T18:25:18.016Z"
+}

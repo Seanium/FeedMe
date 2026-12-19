@@ -1,0 +1,545 @@
+{
+  "sourceUrl": "https://blog.google/rss/",
+  "title": "News from Google",
+  "description": "News from Google",
+  "link": "https://blog.google/",
+  "items": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-18T16:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "contentSnippet": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "James Manyika"
+        ],
+        "title": [
+          "SVP, Research, Labs, Technology & Society, Google & Alphabet"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-18T16:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp\">Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "contentSnippet": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Koray Kavukcuoglu"
+        ],
+        "title": [
+          "SVP, Google DeepMind and Chief AI Architect, Google"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ASK_TRAFFIC_Thumb.max-600x600.format-webp.webp\">In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+      "contentSnippet": "In a new episode of our “Ask a Scientist” video series, Google Research software engineer Shai Ferster explains how our Green Light initiative helps cities time their tr…",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Google.org supports pediatric literacy in Georgia.",
+      "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-600x600.format-webp.webp\">Google.org is granting $2M to expand Wellstar's Small TALK pediatric literacy program across Georgia. See how this funding helps families.",
+      "contentSnippet": "Google.org is granting $2M to expand Wellstar's Small TALK pediatric literacy program across Georgia. See how this funding helps families.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Monique Picou"
+        ],
+        "title": [
+          "Chief Strategic Partnerships Officer"
+        ],
+        "department": [
+          "Google Cloud"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Inside our project to curb stop-and-go traffic",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/green-light-thumb-a-luminous-li.max-600x600.format-webp.webp\">Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+      "contentSnippet": "Google’s Green Light research project helps more than 100 cities reduce stop-and-go traffic and the emissions that come with it.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Hannah Hunt"
+        ],
+        "title": [
+          "Contributor"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
+      "link": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Notes_from_Google_Play_social_s.max-600x600.format-webp.webp\">Google Play grew in 2026 with features like Play Shorts, Ask Play, and new developer tools. Watch the recap video for key updates.",
+      "contentSnippet": "Google Play grew in 2026 with features like Play Shorts, Ask Play, and new developer tools. Watch the recap video for key updates.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Sam Bright"
+        ],
+        "title": [
+          "VP and GM"
+        ],
+        "department": [
+          "Google Play + Developer Ecosystem"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Research_activation_fund_header.max-600x600.format-webp.webp\">We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "contentSnippet": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Leslie Yeh"
+        ],
+        "title": [
+          "Director"
+        ],
+        "department": [
+          "Scientific Progress"
+        ],
+        "company": [
+          "Google.org"
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "contentSnippet": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Barine Tee"
+        ],
+        "title": [
+          "Principal Engineer"
+        ],
+        "department": [
+          "Search"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "contentSnippet": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Pranav Palleti"
+        ],
+        "title": [
+          "Research Product Manager"
+        ],
+        "department": [
+          "Google DeepMind"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "isoDate": "2026-12-17T14:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "contentSnippet": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Mira Lane"
+        ],
+        "title": [
+          "VP"
+        ],
+        "department": [
+          "Technology & Society"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00 +0000",
+      "isoDate": "2026-12-16T20:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp\">Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "contentSnippet": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Slav Petrov"
+        ],
+        "title": [
+          "Vice President"
+        ],
+        "department": [
+          "Research at Google DeepMind"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00 +0000",
+      "isoDate": "2026-12-16T20:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp\">In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+      "contentSnippet": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "isoDate": "2026-12-16T18:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp\">Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "contentSnippet": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "link": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-16T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp\">Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+      "contentSnippet": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "isoDate": "2026-12-16T17:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp\">Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+      "contentSnippet": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Kelly Lau-Kee"
+        ],
+        "title": [
+          "Group Product Manager"
+        ],
+        "department": [
+          "Gemini Notebook"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Providing schools and parents controls for AI products",
+      "link": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "pubDate": "Wed, 16 Dec 2026 16:16:00 +0000",
+      "isoDate": "2026-12-16T16:16:00.000Z",
+      "content": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "contentSnippet": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Chris Phillips"
+        ],
+        "title": [
+          "VP & General Manager, Education"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-16T16:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\">Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "contentSnippet": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Raluca Ada Popa"
+        ],
+        "title": [
+          "Distinguished Research Scientist, Google DeepMind"
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "link": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "isoDate": "2026-12-16T14:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp\">Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "contentSnippet": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Bill Reardon"
+        ],
+        "title": [
+          "General Manager"
+        ],
+        "department": [
+          "Enterprise Platforms"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "pubDate": "Tue, 15 Dec 2026 21:00:00 +0000",
+      "isoDate": "2026-12-15T21:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp\">Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "contentSnippet": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "Felix Yu"
+        ],
+        "title": [
+          "Principal Scientist"
+        ],
+        "department": [
+          "Google DeepMind"
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "pubDate": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "isoDate": "2026-12-15T18:00:00.000Z",
+      "content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp\">Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+      "contentSnippet": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+      "creator": {
+        "$": {
+          "xmlns:author": "http://www.w3.org/2005/Atom"
+        },
+        "name": [
+          "The Lyria Team"
+        ],
+        "title": [
+          ""
+        ],
+        "department": [
+          ""
+        ],
+        "company": [
+          ""
+        ]
+      },
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T18:25:18.601Z"
+}

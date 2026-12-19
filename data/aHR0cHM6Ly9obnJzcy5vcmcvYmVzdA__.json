@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://hnrss.org/best",
+  "title": "Hacker News: Best",
+  "description": "Hacker News RSS",
+  "link": "https://news.ycombinator.com/best",
+  "items": [
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "link": "https://github.com/the-shop/mitnc",
+      "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
+      "isoDate": "2026-12-19T16:14:51.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/the-shop/mitnc\">https://github.com/the-shop/mitnc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966598\">https://news.ycombinator.com/item?id=50966598</a></p>\n<p>Points: 537</p>\n<p># Comments: 179</p>\n",
+      "contentSnippet": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 537\n# Comments: 179",
+      "creator": "grej",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "isoDate": "2026-12-19T14:06:24.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/mark_k/status/2134189805395120497\">https://twitter.com/mark_k/status/2134189805395120497</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965083\">https://news.ycombinator.com/item?id=50965083</a></p>\n<p>Points: 896</p>\n<p># Comments: 359</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 896\n# Comments: 359",
+      "creator": "fauigerzigerk",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809",
+      "pubDate": "Sat, 19 Dec 2026 08:04:59 +0000",
+      "isoDate": "2026-12-19T08:04:59.000Z",
+      "content": "\n<p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962809\">https://news.ycombinator.com/item?id=50962809</a></p>\n<p>Points: 807</p>\n<p># Comments: 244</p>\n",
+      "contentSnippet": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.\n_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._\nHas anyone resolved a similar registrar lockout issue?\nComments URL: https://news.ycombinator.com/item?id=50962809\nPoints: 807\n# Comments: 244",
+      "creator": "0-day",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
+      "pubDate": "Sat, 19 Dec 2026 05:17:10 +0000",
+      "isoDate": "2026-12-19T05:17:10.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://opendingo.com/research/2026-11-popular-websites\">https://opendingo.com/research/2026-11-popular-websites</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961743\">https://news.ycombinator.com/item?id=50961743</a></p>\n<p>Points: 344</p>\n<p># Comments: 176</p>\n",
+      "contentSnippet": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 344\n# Comments: 176",
+      "creator": "ravipatib",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ask HN: How can one help improve open models?",
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "pubDate": "Sat, 19 Dec 2026 03:07:18 +0000",
+      "isoDate": "2026-12-19T03:07:18.000Z",
+      "content": "\n<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960937\">https://news.ycombinator.com/item?id=50960937</a></p>\n<p>Points: 379</p>\n<p># Comments: 139</p>\n",
+      "contentSnippet": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 379\n# Comments: 139",
+      "creator": "qwertyforce",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "pubDate": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "isoDate": "2026-12-19T01:45:19.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960304\">https://news.ycombinator.com/item?id=50960304</a></p>\n<p>Points: 645</p>\n<p># Comments: 683</p>\n",
+      "contentSnippet": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 645\n# Comments: 683",
+      "creator": "surprisetalk",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "pubDate": "Sat, 19 Dec 2026 01:31:44 +0000",
+      "isoDate": "2026-12-19T01:31:44.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://weirdware.io/aurora/cyberpunk-performance.html\">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960211\">https://news.ycombinator.com/item?id=50960211</a></p>\n<p>Points: 379</p>\n<p># Comments: 230</p>\n",
+      "contentSnippet": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 379\n# Comments: 230",
+      "creator": "cwaffles",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "isoDate": "2026-12-18T23:17:24.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://modulovalue.com/blog/bugs-in-a-verified-parser/\">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958822\">https://news.ycombinator.com/item?id=50958822</a></p>\n<p>Points: 542</p>\n<p># Comments: 141</p>\n",
+      "contentSnippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 542\n# Comments: 141",
+      "creator": "modulovalue",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "pubDate": "Fri, 18 Dec 2026 21:47:17 +0000",
+      "isoDate": "2026-12-18T21:47:17.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://portwatch-vi.xyz/\">https://portwatch-vi.xyz/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957790\">https://news.ycombinator.com/item?id=50957790</a></p>\n<p>Points: 647</p>\n<p># Comments: 598</p>\n",
+      "contentSnippet": "Article URL: https://portwatch-vi.xyz/\nComments URL: https://news.ycombinator.com/item?id=50957790\nPoints: 647\n# Comments: 598",
+      "creator": "notfried",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "link": "https://dev.meta.ai/models/muse-glimmer",
+      "pubDate": "Fri, 18 Dec 2026 21:24:54 +0000",
+      "isoDate": "2026-12-18T21:24:54.000Z",
+      "content": "\n<p><a href=\"https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957517\">https://news.ycombinator.com/item?id=50957517</a></p>\n<p>Points: 693</p>\n<p># Comments: 203</p>\n",
+      "contentSnippet": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\nComments URL: https://news.ycombinator.com/item?id=50957517\nPoints: 693\n# Comments: 203",
+      "creator": "giancarlostoro",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "pubDate": "Fri, 18 Dec 2026 20:50:26 +0000",
+      "isoDate": "2026-12-18T20:50:26.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.cockroachlabs.com/blog/source-code-protection/\">https://www.cockroachlabs.com/blog/source-code-protection/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957123\">https://news.ycombinator.com/item?id=50957123</a></p>\n<p>Points: 436</p>\n<p># Comments: 263</p>\n",
+      "contentSnippet": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/\nComments URL: https://news.ycombinator.com/item?id=50957123\nPoints: 436\n# Comments: 263",
+      "creator": "aghuang",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Bongo Cat",
+      "link": "https://bongo.cat/",
+      "pubDate": "Fri, 18 Dec 2026 20:06:49 +0000",
+      "isoDate": "2026-12-18T20:06:49.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://bongo.cat/\">https://bongo.cat/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50956647\">https://news.ycombinator.com/item?id=50956647</a></p>\n<p>Points: 383</p>\n<p># Comments: 72</p>\n",
+      "contentSnippet": "Article URL: https://bongo.cat/\nComments URL: https://news.ycombinator.com/item?id=50956647\nPoints: 383\n# Comments: 72",
+      "creator": "colejohnson66",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "pubDate": "Fri, 18 Dec 2026 19:57:18 +0000",
+      "isoDate": "2026-12-18T19:57:18.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/V3sr/chonk.cpp\">https://github.com/V3sr/chonk.cpp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50956530\">https://news.ycombinator.com/item?id=50956530</a></p>\n<p>Points: 392</p>\n<p># Comments: 112</p>\n",
+      "contentSnippet": "Article URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 392\n# Comments: 112",
+      "creator": "V3sr",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
+      "isoDate": "2026-12-18T18:20:59.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://therecord.media/british-tax-agency-hacked-and-never-told-victims\">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955223\">https://news.ycombinator.com/item?id=50955223</a></p>\n<p>Points: 503</p>\n<p># Comments: 95</p>\n",
+      "contentSnippet": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims\nComments URL: https://news.ycombinator.com/item?id=50955223\nPoints: 503\n# Comments: 95",
+      "creator": "dp-hackernews",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
+      "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
+      "isoDate": "2026-12-18T18:06:01.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://project-elyx.github.io/ATor/\">https://project-elyx.github.io/ATor/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955002\">https://news.ycombinator.com/item?id=50955002</a></p>\n<p>Points: 1393</p>\n<p># Comments: 365</p>\n",
+      "contentSnippet": "Article URL: https://project-elyx.github.io/ATor/\nComments URL: https://news.ycombinator.com/item?id=50955002\nPoints: 1393\n# Comments: 365",
+      "creator": "rendx",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "isoDate": "2026-12-18T16:33:12.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953587\">https://news.ycombinator.com/item?id=50953587</a></p>\n<p>Points: 790</p>\n<p># Comments: 637</p>\n",
+      "contentSnippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 790\n# Comments: 637",
+      "creator": "_hmj",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "isoDate": "2026-12-18T16:15:01.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/anthropics/rattle\">https://github.com/anthropics/rattle</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953345\">https://news.ycombinator.com/item?id=50953345</a></p>\n<p>Points: 760</p>\n<p># Comments: 424</p>\n",
+      "contentSnippet": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 760\n# Comments: 424",
+      "creator": "guybedo",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "pubDate": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "isoDate": "2026-12-18T16:04:39.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">https://openai.com/index/introducing-gpt-live-1-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953208\">https://news.ycombinator.com/item?id=50953208</a></p>\n<p>Points: 463</p>\n<p># Comments: 204</p>\n",
+      "contentSnippet": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 463\n# Comments: 204",
+      "creator": "ilkkao",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "link": "https://murugappan.com/long-live-annas-archive/",
+      "pubDate": "Fri, 18 Dec 2026 13:33:32 +0000",
+      "isoDate": "2026-12-18T13:33:32.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://murugappan.com/long-live-annas-archive/\">https://murugappan.com/long-live-annas-archive/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951237\">https://news.ycombinator.com/item?id=50951237</a></p>\n<p>Points: 1259</p>\n<p># Comments: 331</p>\n",
+      "contentSnippet": "Article URL: https://murugappan.com/long-live-annas-archive/\nComments URL: https://news.ycombinator.com/item?id=50951237\nPoints: 1259\n# Comments: 331",
+      "creator": "illo",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "link": "https://news.ycombinator.com/item?id=50950472",
+      "pubDate": "Fri, 18 Dec 2026 12:25:18 +0000",
+      "isoDate": "2026-12-18T12:25:18.000Z",
+      "content": "\n<p>meet.hn creator here.<p>With meet.hn trending again (<a href=\"https://news.ycombinator.com/item?id=50947153\">https://news.ycombinator.com/item?id=50947153</a>), I'd like to discuss adding /meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\".<p>This was important to me then and it's even more important now imho.<p>With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.<p>I seriously think the world is missing out just because HN doesn't have /meet.<p>For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: <a href=\"https://news.ycombinator.com/item?id=41544105\">https://news.ycombinator.com/item?id=41544105</a><p>I'm not aware of every meetup but I'm sure there are plenty more examples.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950472\">https://news.ycombinator.com/item?id=50950472</a></p>\n<p>Points: 364</p>\n<p># Comments: 165</p>\n",
+      "contentSnippet": "meet.hn creator here.\nWith meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again.\nWhen I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\".\nThis was important to me then and it's even more important now imho.\nWith the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.\nI seriously think the world is missing out just because HN doesn't have /meet.\nFor example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105\nI'm not aware of every meetup but I'm sure there are plenty more examples.\nComments URL: https://news.ycombinator.com/item?id=50950472\nPoints: 364\n# Comments: 165",
+      "creator": "sirobg",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Everything Is Shit Now",
+      "link": "https://enshittification.peng.ly/",
+      "pubDate": "Fri, 18 Dec 2026 12:24:05 +0000",
+      "isoDate": "2026-12-18T12:24:05.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://enshittification.peng.ly/\">https://enshittification.peng.ly/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950460\">https://news.ycombinator.com/item?id=50950460</a></p>\n<p>Points: 823</p>\n<p># Comments: 492</p>\n",
+      "contentSnippet": "Article URL: https://enshittification.peng.ly/\nComments URL: https://news.ycombinator.com/item?id=50950460\nPoints: 823\n# Comments: 492",
+      "creator": "pengly",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "pubDate": "Fri, 18 Dec 2026 11:30:32 +0000",
+      "isoDate": "2026-12-18T11:30:32.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950000\">https://news.ycombinator.com/item?id=50950000</a></p>\n<p>Points: 479</p>\n<p># Comments: 380</p>\n",
+      "contentSnippet": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\nComments URL: https://news.ycombinator.com/item?id=50950000\nPoints: 479\n# Comments: 380",
+      "creator": "ratio53",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Lies, damned lies, and AI benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "pubDate": "Fri, 18 Dec 2026 08:44:07 +0000",
+      "isoDate": "2026-12-18T08:44:07.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://hamel.dev/blog/posts/benchmarks/\">https://hamel.dev/blog/posts/benchmarks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948647\">https://news.ycombinator.com/item?id=50948647</a></p>\n<p>Points: 538</p>\n<p># Comments: 189</p>\n",
+      "contentSnippet": "Article URL: https://hamel.dev/blog/posts/benchmarks/\nComments URL: https://news.ycombinator.com/item?id=50948647\nPoints: 538\n# Comments: 189",
+      "creator": "matt_d",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "pubDate": "Fri, 18 Dec 2026 05:40:48 +0000",
+      "isoDate": "2026-12-18T05:40:48.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/jonathanmuller/NoModem\">https://github.com/jonathanmuller/NoModem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947421\">https://news.ycombinator.com/item?id=50947421</a></p>\n<p>Points: 706</p>\n<p># Comments: 186</p>\n",
+      "contentSnippet": "Article URL: https://github.com/jonathanmuller/NoModem\nComments URL: https://news.ycombinator.com/item?id=50947421\nPoints: 706\n# Comments: 186",
+      "creator": "goodburb",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "pubDate": "Fri, 18 Dec 2026 04:55:30 +0000",
+      "isoDate": "2026-12-18T04:55:30.000Z",
+      "content": "\n<p>Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https://news.ycombinator.com/item?id=41539125\">https://news.ycombinator.com/item?id=41539125</a> - Sept 2024 (372 comments)</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947153\">https://news.ycombinator.com/item?id=50947153</a></p>\n<p>Points: 856</p>\n<p># Comments: 292</p>\n",
+      "contentSnippet": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)\nComments URL: https://news.ycombinator.com/item?id=50947153\nPoints: 856\n# Comments: 292",
+      "creator": "so-cal-schemer",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "pubDate": "Fri, 18 Dec 2026 03:26:32 +0000",
+      "isoDate": "2026-12-18T03:26:32.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://livingmechanisms.com/blog/piaf-in-shenzhen/\">https://livingmechanisms.com/blog/piaf-in-shenzhen/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946561\">https://news.ycombinator.com/item?id=50946561</a></p>\n<p>Points: 357</p>\n<p># Comments: 147</p>\n",
+      "contentSnippet": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/\nComments URL: https://news.ycombinator.com/item?id=50946561\nPoints: 357\n# Comments: 147",
+      "creator": "meixg",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "pubDate": "Thu, 17 Dec 2026 20:44:55 +0000",
+      "isoDate": "2026-12-17T20:44:55.000Z",
+      "content": "\n<p><a href=\"https://cert.europa.eu/publications/security-advisories/2026-029\" rel=\"nofollow\">https://cert.europa.eu/publications/security-advisories/2026...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942394\">https://news.ycombinator.com/item?id=50942394</a></p>\n<p>Points: 473</p>\n<p># Comments: 151</p>\n",
+      "contentSnippet": "https://cert.europa.eu/publications/security-advisories/2026...\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 473\n# Comments: 151",
+      "creator": "mahmoudimus",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "pubDate": "Thu, 17 Dec 2026 20:30:57 +0000",
+      "isoDate": "2026-12-17T20:30:57.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.magnolia-ca.eu/hello/\">https://blog.magnolia-ca.eu/hello/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942178\">https://news.ycombinator.com/item?id=50942178</a></p>\n<p>Points: 543</p>\n<p># Comments: 80</p>\n",
+      "contentSnippet": "Article URL: https://blog.magnolia-ca.eu/hello/\nComments URL: https://news.ycombinator.com/item?id=50942178\nPoints: 543\n# Comments: 80",
+      "creator": "toomuchtodo",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "pubDate": "Thu, 17 Dec 2026 18:33:57 +0000",
+      "isoDate": "2026-12-17T18:33:57.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://mistral.ai/news/mistral-5/\">https://mistral.ai/news/mistral-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50940325\">https://news.ycombinator.com/item?id=50940325</a></p>\n<p>Points: 1669</p>\n<p># Comments: 392</p>\n",
+      "contentSnippet": "Article URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 1669\n# Comments: 392",
+      "creator": "terramex",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "pubDate": "Thu, 17 Dec 2026 17:43:42 +0000",
+      "isoDate": "2026-12-17T17:43:42.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.terra.security/blog/1leak-1password-autofill-leak\">https://www.terra.security/blog/1leak-1password-autofill-leak</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50939439\">https://news.ycombinator.com/item?id=50939439</a></p>\n<p>Points: 571</p>\n<p># Comments: 290</p>\n",
+      "contentSnippet": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 571\n# Comments: 290",
+      "creator": "mkmk",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T18:25:08.895Z"
+}

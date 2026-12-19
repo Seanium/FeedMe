@@ -1,0 +1,233 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/46e7729f06f4fcbad6335ed67466a45bea682a80c239d021ededa2de53c7cf75/BitterSecurity/Decepticon\" referrerpolicy=\"no-referrer\"><br>Autonomous Hacking Agent for Red Team<br><br>Language: Python<br>Stars: 20446<br>Forks: 3428",
+      "contentSnippet": "Autonomous Hacking Agent for Red Team\nLanguage: Python\nStars: 20446\nForks: 3428",
+      "creator": "BitterSecurity",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "twobirdsfly/Hentai-Park",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/0d694c373eba20a7d093da74c713f9d1f3ff5fe5a58119d8f9b43ea4b09d6cef/twobirdsfly/Hentai-Park\" referrerpolicy=\"no-referrer\"><br>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls<br><br>Language: TypeScript<br>Stars: 20386<br>Forks: 2065",
+      "contentSnippet": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\nLanguage: TypeScript\nStars: 20386\nForks: 2065",
+      "creator": "twobirdsfly",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "openai/plugins",
+      "link": "https://github.com/openai/plugins",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/abe6da0abe80f1263252ec254b5e2139b83573b15c78d01251472a70e5809cac/openai/plugins\" referrerpolicy=\"no-referrer\"><br>OpenAI Plugins<br><br>Language: JavaScript<br>Stars: 12243<br>Forks: 1440",
+      "contentSnippet": "OpenAI Plugins\nLanguage: JavaScript\nStars: 12243\nForks: 1440",
+      "creator": "openai",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/d43b90ae64a9dc15182224b968f9762596b3a4e5288a8873a307321ef9c324b8/mksglu/context-mode\" referrerpolicy=\"no-referrer\"><br>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.<br><br>Language: JavaScript<br>Stars: 42800<br>Forks: 2821",
+      "contentSnippet": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\nLanguage: JavaScript\nStars: 42800\nForks: 2821",
+      "creator": "mksglu",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59\" referrerpolicy=\"no-referrer\"><br>from vibe coding to agentic engineering - practice makes claude perfect<br><br>Language: HTML<br>Stars: 74022<br>Forks: 7174",
+      "contentSnippet": "from vibe coding to agentic engineering - practice makes claude perfect\nLanguage: HTML\nStars: 74022\nForks: 7174",
+      "creator": "shanraisshan",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ray-lea/Argus",
+      "link": "https://github.com/Ray-lea/Argus",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1415551131/a125a60a-a017-4ffe-92c7-a21cd426dc83\" referrerpolicy=\"no-referrer\"><br>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.<br><br>Language: Rust<br>Stars: 27402<br>Forks: 921",
+      "contentSnippet": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\nLanguage: Rust\nStars: 27402\nForks: 921",
+      "creator": "Ray-lea",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653\" referrerpolicy=\"no-referrer\"><br>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica<br><br>Language: Python<br>Stars: 26045<br>Forks: 2430",
+      "contentSnippet": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\nLanguage: Python\nStars: 26045\nForks: 2430",
+      "creator": "langbot-app",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/7950c21b8105e0eb77afc5fc23f402cb1c7533b8711c9f87e71170d14a85c4c3/magnitudedev/magnitude\" referrerpolicy=\"no-referrer\"><br>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.<br><br>Language: Rust<br>Stars: 22819<br>Forks: 1893",
+      "contentSnippet": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\nLanguage: Rust\nStars: 22819\nForks: 1893",
+      "creator": "magnitudedev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/0d067c8d9af887e2a91c2ecebb20b8b1cb7c9701ad14638d799ccb29f7c0a901/NousResearch/hermes-agent\" referrerpolicy=\"no-referrer\"><br>The agent that grows with you<br><br>Language: Python<br>Stars: 274510<br>Forks: 62710",
+      "contentSnippet": "The agent that grows with you\nLanguage: Python\nStars: 274510\nForks: 62710",
+      "creator": "NousResearch",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "shiyu-coder/Kronos",
+      "link": "https://github.com/shiyu-coder/Kronos",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3ade8249e55c78efa89eeb19f9c0a384457d0b696a6baba2e741174adf0ffd0e/shiyu-coder/Kronos\" referrerpolicy=\"no-referrer\"><br>Kronos: A Foundation Model for the Language of Financial Markets<br><br>Language: Python<br>Stars: 50272<br>Forks: 8257",
+      "contentSnippet": "Kronos: A Foundation Model for the Language of Financial Markets\nLanguage: Python\nStars: 50272\nForks: 8257",
+      "creator": "shiyu-coder",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "google-gemini/gemini-skills",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/bcbdf811903f0d638d5d1e6f7f1bab1f424ebd7b91b9ba6448193f33cbcf95bd/google-gemini/gemini-skills\" referrerpolicy=\"no-referrer\"><br>Skills for the Gemini API, SDK and model/agent interactions<br><br>Language: Python<br>Stars: 6973<br>Forks: 711",
+      "contentSnippet": "Skills for the Gemini API, SDK and model/agent interactions\nLanguage: Python\nStars: 6973\nForks: 711",
+      "creator": "google-gemini",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "zed-industries/gpui",
+      "link": "https://github.com/zed-industries/gpui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/30428cff766a9e81dba07bb9b0eccd44462e54c020512e436663073b7c4368a7/zed-industries/gpui\" referrerpolicy=\"no-referrer\"><br>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀<br><br>Language: Rust<br>Stars: 7955<br>Forks: 379",
+      "contentSnippet": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\nLanguage: Rust\nStars: 7955\nForks: 379",
+      "creator": "zed-industries",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "stablyai/orca",
+      "link": "https://github.com/stablyai/orca",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/df9a1365699f3720b40911c4dd46b4024b98ded3f7e93d50f8eedab51d31c1db/stablyai/orca\" referrerpolicy=\"no-referrer\"><br>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.<br><br>Language: TypeScript<br>Stars: 196342<br>Forks: 12714",
+      "contentSnippet": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\nLanguage: TypeScript\nStars: 196342\nForks: 12714",
+      "creator": "stablyai",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1266797999/b20d9cb8-11f0-4db8-965a-7e22ab2b6bb6\" referrerpolicy=\"no-referrer\"><br>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.<br><br>Language: JavaScript<br>Stars: 216494<br>Forks: 12735",
+      "contentSnippet": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\nLanguage: JavaScript\nStars: 216494\nForks: 12735",
+      "creator": "DietrichGebert",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "jesdga95/basalt",
+      "link": "https://github.com/jesdga95/basalt",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/36d31fb94c52d9b3015aacf06108c563a8d8b2d62ef5ca9b580cf67010600639/jesdga95/basalt\" referrerpolicy=\"no-referrer\"><br>Local inference engine optimized for NVIDIA Blackwell<br><br>Language: C++<br>Stars: 8562<br>Forks: 1397",
+      "contentSnippet": "Local inference engine optimized for NVIDIA Blackwell\nLanguage: C++\nStars: 8562\nForks: 1397",
+      "creator": "jesdga95",
+      "summaries": {
+        "zh": "本文介绍了名为jesdga95/basalt的本地推理引擎，专为NVIDIA Blackwell GPU优化，使用C++语言开发。该项目在GitHub上获得3973个星标和756次分叉，显示出较高的社区认可度。",
+        "en": "The project \"jesdga95/basalt\" is a local inference engine optimized for NVIDIA Blackwell processors. It is developed in C++ and has gained significant popularity, with 3,973 stars and 756 forks on its repository. The engine is designed to enhance performance on NVIDIA's Blackwell hardware, making it a valuable tool for developers working with advanced AI and machine learning applications."
+      },
+      "summary": "本文介绍了名为jesdga95/basalt的本地推理引擎，专为NVIDIA Blackwell GPU优化，使用C++语言开发。该项目在GitHub上获得3973个星标和756次分叉，显示出较高的社区认可度。"
+    },
+    {
+      "title": "koala73/worldmonitor",
+      "link": "https://github.com/koala73/worldmonitor",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417\" referrerpolicy=\"no-referrer\"><br>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.<br><br>Language: TypeScript<br>Stars: 95707<br>Forks: 14646",
+      "contentSnippet": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\nLanguage: TypeScript\nStars: 95707\nForks: 14646",
+      "creator": "koala73",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T18:25:50.929Z"
+}

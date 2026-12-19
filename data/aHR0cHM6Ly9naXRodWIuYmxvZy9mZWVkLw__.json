@@ -1,0 +1,149 @@
+{
+  "sourceUrl": "https://github.blog/feed/",
+  "title": "The GitHub Blog",
+  "description": "Updates, ideas, and inspiration from GitHub to help developers build and design software.",
+  "link": "https://blog.github.com/",
+  "items": [
+    {
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-18T16:00:00.000Z",
+      "content": "<p>Learn how to configure options in the advanced setup and add custom CodeQL queries.</p>\n<p>The post <a href=\"https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/\">Adding custom CodeQL queries to Code Scanning</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "creator": "Sylwia Budzynska",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "pubDate": "Thu, 17 Dec 2026 23:34:10 +0000",
+      "isoDate": "2026-12-17T23:34:10.000Z",
+      "content": "<p>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/\">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "creator": "Cami Williams",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "pubDate": "Wed, 16 Dec 2026 17:31:44 +0000",
+      "isoDate": "2026-12-16T17:31:44.000Z",
+      "content": "<p>This step-by-step guide will help you make and improve the skills you use every day.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/\">How to use evals to make GitHub Copilot more effective</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "creator": "Ronnie Geraghty",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "pubDate": "Tue, 15 Dec 2026 16:00:00 +0000",
+      "isoDate": "2026-12-15T16:00:00.000Z",
+      "content": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/\">How GitHub Copilot Fusion can save energy on coding agent tasks</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "creator": "Paull Young",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "pubDate": "Thu, 10 Dec 2026 22:01:44 +0000",
+      "isoDate": "2026-12-10T22:01:44.000Z",
+      "content": "<p>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-may-2026-github-security-incident/\">Update on the May 2026 GitHub security incident</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.\nThe post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+      "creator": "Alexis Wales",
+      "summaries": {
+        "zh": "GitHub发布关于2026年5月安全事件的最新进展。公司已完成对该事件的调查，并分享了根本原因、影响及改进措施。此次更新旨在提高透明度，确保未来安全。",
+        "en": "GitHub has completed its review of the May 2026 security incident. The company is sharing the root cause, impact, and planned changes in a blog post. The update aims to provide transparency and detail on the matter."
+      },
+      "summary": "GitHub发布关于2026年5月安全事件的最新进展。公司已完成对该事件的调查，并分享了根本原因、影响及改进措施。此次更新旨在提高透明度，确保未来安全。"
+    },
+    {
+      "title": "GitHub availability report: November 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "pubDate": "Thu, 10 Dec 2026 01:36:41 +0000",
+      "isoDate": "2026-12-10T01:36:41.000Z",
+      "content": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/\">GitHub availability report: November 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "creator": "Jakub Oleksy",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Creative coding from algoraves to quantum computing",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "pubDate": "Wed, 09 Dec 2026 18:29:37 +0000",
+      "isoDate": "2026-12-09T18:29:37.000Z",
+      "content": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/\">Creative coding from algoraves to quantum computing</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.\nThe post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "creator": "GPS",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "pubDate": "Wed, 09 Dec 2026 17:01:50 +0000",
+      "isoDate": "2026-12-09T17:01:50.000Z",
+      "content": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.</p>\n<p>The post <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/\">12 years of the GitHub Security Bug Bounty program</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
+      "creator": "Shilpa Kumari",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Secure your repository in two minutes with gh secure",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "pubDate": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "isoDate": "2026-12-08T20:06:26.000Z",
+      "content": "<p>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</p>\n<p>The post <a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/\">Secure your repository in two minutes with gh secure</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.\nThe post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "creator": "Xavier René-Corail",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "pubDate": "Mon, 07 Dec 2026 16:54:29 +0000",
+      "isoDate": "2026-12-07T16:54:29.000Z",
+      "content": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/\">Copilot Fusion: #1 among coding agents, at one-third the cost</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "contentSnippet": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "creator": "GitHub Staff",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Copilot Fusion is a coding agent that selects models, workflows, and reasoning processes for each step of an agentic coding task. It ranked first on the Artificial Analysis Coding Agent Index and offers a cost-effective solution at one-third the expense of competitors. The article details its development and highlights its performance advantages. The post originated from The GitHub Blog."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T18:25:30.575Z"
+}

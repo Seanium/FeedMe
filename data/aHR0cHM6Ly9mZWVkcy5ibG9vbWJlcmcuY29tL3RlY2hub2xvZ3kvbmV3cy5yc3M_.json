@@ -1,0 +1,289 @@
+{
+  "sourceUrl": "https://feeds.bloomberg.com/technology/news.rss",
+  "title": "Bloomberg Technology",
+  "description": "Bloomberg Technology",
+  "link": "http://bloomberg.com/technology/",
+  "items": [
+    {
+      "title": "US Chip Export Controls Face Mounting Scrutiny",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
+      "pubDate": "Sat, 19 Dec 2026 17:20:38 GMT",
+      "isoDate": "2026-12-19T17:20:38.000Z",
+      "content": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reaching China. (Source: Bloomberg)",
+      "contentSnippet": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, corporate accountability and multiple layers of security could help prevent advanced AI chips from reaching China. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Hackers Claim Data Theft From Italian Law Firm Chiomenti",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/hackers-claim-data-theft-from-italian-law-firm-chiomenti",
+      "pubDate": "Sat, 19 Dec 2026 13:55:16 GMT",
+      "isoDate": "2026-12-19T13:55:16.000Z",
+      "content": "A group of hackers claims to have stolen confidential documents from Chiomenti, a major Italian law firm that advises on some of the country’s biggest corporate deals.",
+      "contentSnippet": "A group of hackers claims to have stolen confidential documents from Chiomenti, a major Italian law firm that advises on some of the country’s biggest corporate deals.",
+      "creator": "Daniele Lepido",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+      "pubDate": "Sat, 19 Dec 2026 08:44:06 GMT",
+      "isoDate": "2026-12-19T08:44:06.000Z",
+      "content": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+      "contentSnippet": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+      "creator": "Debby Wu",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Trump’s Asia Policy Raises Risks for US Allies",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
+      "pubDate": "Sat, 19 Dec 2026 13:12:02 GMT",
+      "isoDate": "2026-12-19T13:12:02.000Z",
+      "content": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreign policy and American AI ambitions. Speaking with hosts David Gura and Christina Ruffini, they also examine tensions between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick amid the ongoing controversy surrounding Nvidia. (Source: Bloomberg)",
+      "contentSnippet": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreign policy and American AI ambitions. Speaking with hosts David Gura and Christina Ruffini, they also examine tensions between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick amid the ongoing controversy surrounding Nvidia. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+      "pubDate": "Sat, 19 Dec 2026 11:03:54 GMT",
+      "isoDate": "2026-12-19T11:03:54.000Z",
+      "content": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
+      "contentSnippet": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology.",
+      "creator": "Bloomberg News",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/aldi-says-australian-systems-impacted-by-security-incident",
+      "pubDate": "Sat, 19 Dec 2026 05:02:32 GMT",
+      "isoDate": "2026-12-19T05:02:32.000Z",
+      "content": "Aldi’s Australian business said a “security incident” has hit some of the supermarket chain’s applications and systems, as the country reels from a wave of cyberattacks.",
+      "contentSnippet": "Aldi’s Australian business said a “security incident” has hit some of the supermarket chain’s applications and systems, as the country reels from a wave of cyberattacks.",
+      "creator": "Angus Whitley",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+      "pubDate": "Sat, 19 Dec 2026 00:34:52 GMT",
+      "isoDate": "2026-12-19T00:34:52.000Z",
+      "content": "Amazon.com Inc. plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp.’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out and other operations.",
+      "contentSnippet": "Amazon.com Inc. plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp.’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out and other operations.",
+      "creator": "Naureen S. Malik",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+      "pubDate": "Sat, 19 Dec 2026 02:00:00 GMT",
+      "isoDate": "2026-12-19T02:00:00.000Z",
+      "content": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets.",
+      "contentSnippet": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets.",
+      "creator": "Julia Fioretti and Betty Hou",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/australian-discounter-kmart-joins-hacked-brands-blaming-yotpo",
+      "pubDate": "Sat, 19 Dec 2026 01:25:08 GMT",
+      "isoDate": "2026-12-19T01:25:08.000Z",
+      "content": "One of Australia’s biggest discount retailers, Kmart, joined the long list of businesses that have lost data because of a cyberhack at third-party service provider Yotpo Ltd.",
+      "contentSnippet": "One of Australia’s biggest discount retailers, Kmart, joined the long list of businesses that have lost data because of a cyberhack at third-party service provider Yotpo Ltd.",
+      "creator": "Angus Whitley",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
+      "pubDate": "Sat, 19 Dec 2026 01:13:03 GMT",
+      "isoDate": "2026-12-19T01:13:03.000Z",
+      "content": "Tesla Inc. suffered a setback in its bid to to overturn a finding by the California Department of Motor Vehicles that the company violated state law by misleading consumers about the automated-driving capabilities of its vehicles.",
+      "contentSnippet": "Tesla Inc. suffered a setback in its bid to to overturn a finding by the California Department of Motor Vehicles that the company violated state law by misleading consumers about the automated-driving capabilities of its vehicles.",
+      "creator": "Erik Larson",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Global Funds Bet on ‘New India’ in Search of Growth Beyond AI",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
+      "pubDate": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "isoDate": "2026-12-19T00:00:00.000Z",
+      "content": "For years, global investors bought into India’s growth story through software exporters, banks and consumer staples makers. Now, a different set of companies is gaining prominence in their portfolios.",
+      "contentSnippet": "For years, global investors bought into India’s growth story through software exporters, banks and consumer staples makers. Now, a different set of companies is gaining prominence in their portfolios.",
+      "creator": "Alex Gabriel Simon",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+      "pubDate": "Fri, 18 Dec 2026 23:46:10 GMT",
+      "isoDate": "2026-12-18T23:46:10.000Z",
+      "content": "Jensen Huang wasn’t the only Nvidia Corp. executive to make a dramatic appearance at the GTC conference in Washington in early December.",
+      "contentSnippet": "Jensen Huang wasn’t the only Nvidia Corp. executive to make a dramatic appearance at the GTC conference in Washington in early December.",
+      "creator": "Ian King and Brody Ford",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+      "pubDate": "Fri, 18 Dec 2026 23:05:53 GMT",
+      "isoDate": "2026-12-18T23:05:53.000Z",
+      "content": "The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico has been delayed by another three months.",
+      "contentSnippet": "The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico has been delayed by another three months.",
+      "creator": "Julian Hast",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Wall Street Rally Broadens as Consumer & Energy Stocks Lead",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-close-12-18-2026-video",
+      "pubDate": "Fri, 18 Dec 2026 23:00:45 GMT",
+      "isoDate": "2026-12-18T23:00:45.000Z",
+      "content": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are GenTrust Senior Client Advisor, Head of NY Office Mimi Duff, Guggenheim Senior Retail & E-Commerce Analyst Simeon Siegel, JD Sports CEO Régis Schultz, Gopuff Co-CEO & Co-Founder Yakir Gola, Global X Senior Investment Strategist Seana Smith, Bokeh Capital Partners Founder & CIO Kim Forrest, Center For a New American Security Senior Fellow & Director Emily Kilcrease, Michaels CEO David Boone, Magnolia Bakery CEO Nathan Louer, & Rentrak Marketplace Trends Head Paul Dergarabedian. (Source: Bloomberg)",
+      "contentSnippet": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are GenTrust Senior Client Advisor, Head of NY Office Mimi Duff, Guggenheim Senior Retail & E-Commerce Analyst Simeon Siegel, JD Sports CEO Régis Schultz, Gopuff Co-CEO & Co-Founder Yakir Gola, Global X Senior Investment Strategist Seana Smith, Bokeh Capital Partners Founder & CIO Kim Forrest, Center For a New American Security Senior Fellow & Director Emily Kilcrease, Michaels CEO David Boone, Magnolia Bakery CEO Nathan Louer, & Rentrak Marketplace Trends Head Paul Dergarabedian. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "JD Sports CEO on Shopping Trends, Retail Outlook",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-18/jd-sports-ceo-on-shopping-trends-retail-outlook-video",
+      "pubDate": "Fri, 18 Dec 2026 22:39:45 GMT",
+      "isoDate": "2026-12-18T22:39:45.000Z",
+      "content": "JD Sports CEO Régis Schultz sat down with Bloomberg’s Romaine Bostick to discuss the brands consumers are buying this holiday season, how they’re shopping and how the company is adjusting to the changing consumer. (Source: Bloomberg)",
+      "contentSnippet": "JD Sports CEO Régis Schultz sat down with Bloomberg’s Romaine Bostick to discuss the brands consumers are buying this holiday season, how they’re shopping and how the company is adjusting to the changing consumer. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Guggenheim’s Siegel on Nike Earnings, Turnaround Plans",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video",
+      "pubDate": "Fri, 18 Dec 2026 22:31:21 GMT",
+      "isoDate": "2026-12-18T22:31:21.000Z",
+      "content": "Simeon Siegel, Senior Retail and E-Commerce Analyst at Guggenheim Securities, discusses financial restructuring measures discussed at Nike’s Investor Day and earnings call, including whether they could improve the bottom line even if they do not lift sales. Siegel says compelling products are essential to fixing the brand, while also acknowledging the need to improve profitability. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+      "contentSnippet": "Simeon Siegel, Senior Retail and E-Commerce Analyst at Guggenheim Securities, discusses financial restructuring measures discussed at Nike’s Investor Day and earnings call, including whether they could improve the bottom line even if they do not lift sales. Siegel says compelling products are essential to fixing the brand, while also acknowledging the need to improve profitability. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+      "pubDate": "Fri, 18 Dec 2026 19:03:43 GMT",
+      "isoDate": "2026-12-18T19:03:43.000Z",
+      "content": "The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public at risk, a whistleblower alleges.",
+      "contentSnippet": "The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public at risk, a whistleblower alleges.",
+      "creator": "Allyson Versprille",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+      "pubDate": "Fri, 18 Dec 2026 21:42:09 GMT",
+      "isoDate": "2026-12-18T21:42:09.000Z",
+      "content": "Bitcoin investors are sitting on more than $400 billion in paper losses after AI security concerns and fresh industry woes pushed the cryptocurrency to a nearly three-year low earlier this month. Bitcoin’s market value has grown substantially since the last downturn, meaning the sheer dollar scale of unrealized losses doesn’t necessarily reflect a comparable increase in financial distress — even with aggregate value down around $1.6 trillion from its October 2025 peak. Bloomberg News crypto reporter Emma Haidar speaks with hosts Tim Stenovec and Alexis Christoforous. (Source: Bloomberg)",
+      "contentSnippet": "Bitcoin investors are sitting on more than $400 billion in paper losses after AI security concerns and fresh industry woes pushed the cryptocurrency to a nearly three-year low earlier this month. Bitcoin’s market value has grown substantially since the last downturn, meaning the sheer dollar scale of unrealized losses doesn’t necessarily reflect a comparable increase in financial distress — even with aggregate value down around $1.6 trillion from its October 2025 peak. Bloomberg News crypto reporter Emma Haidar speaks with hosts Tim Stenovec and Alexis Christoforous. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Bumble Taps $300 Million Private Credit Loan for Take-Private",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/bumble-taps-300-million-private-credit-loan-for-take-private",
+      "pubDate": "Fri, 18 Dec 2026 21:20:49 GMT",
+      "isoDate": "2026-12-18T21:20:49.000Z",
+      "content": "Bumble Inc., the dating app known for having women make the first move, has lined up a $300 million private credit loan to help newly formed Ithaca Holdings take it private.",
+      "contentSnippet": "Bumble Inc., the dating app known for having women make the first move, has lined up a $300 million private credit loan to help newly formed Ithaca Holdings take it private.",
+      "creator": "Olivia Fishlow and Jeannine Amodeo",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
+      "pubDate": "Thu, 17 Dec 2026 22:52:34 GMT",
+      "isoDate": "2026-12-17T22:52:34.000Z",
+      "content": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Yardeni Research President & Chief Investment Strategist Ed Yardeni, Northwestern Mutual Chief Portfolio Manager, Equities Matt Stucky, EY-Parthenon Global Geostrategy Insights Leader Courtney Rickert McCaffrey, Kroll CEO Jake Silverman, Glenmede Chief of Investment Strategy & Research Jason Pride, Janus Henderson Research Analyst Shaon Baqui, Oppenheimer Senior Analyst Brian Nagel, DoubleLine Head of Global Sovereign, Emerging Markets Bill Campbell, REVOLVE Group Chief Merchandising Officer, Fashion Director Divya Mathur, & New York or Nowhere Founder & CEO Quincy Moore. (Source: Bloomberg)",
+      "contentSnippet": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Yardeni Research President & Chief Investment Strategist Ed Yardeni, Northwestern Mutual Chief Portfolio Manager, Equities Matt Stucky, EY-Parthenon Global Geostrategy Insights Leader Courtney Rickert McCaffrey, Kroll CEO Jake Silverman, Glenmede Chief of Investment Strategy & Research Jason Pride, Janus Henderson Research Analyst Shaon Baqui, Oppenheimer Senior Analyst Brian Nagel, DoubleLine Head of Global Sovereign, Emerging Markets Bill Campbell, REVOLVE Group Chief Merchandising Officer, Fashion Director Divya Mathur, & New York or Nowhere Founder & CEO Quincy Moore. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T18:25:16.386Z"
+}

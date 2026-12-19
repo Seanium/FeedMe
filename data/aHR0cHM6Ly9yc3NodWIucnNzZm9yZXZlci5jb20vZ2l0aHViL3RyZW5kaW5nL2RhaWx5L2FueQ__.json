@@ -1,0 +1,205 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "google/GNM",
+      "link": "https://github.com/google/GNM",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/bf8383f33a8d386d228899e3323b98596d5f931c83a91656bc0e147c8e901ad3/google/GNM\" referrerpolicy=\"no-referrer\"><br>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.<br><br>Language: Python<br>Stars: 2703<br>Forks: 273",
+      "contentSnippet": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\nLanguage: Python\nStars: 2703\nForks: 273",
+      "creator": "google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Leonxlnx/cinetic",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/14f6898c4b27f0a68a754ab978f42f7773789063dc6b7f15c92d6997a3508af7/Leonxlnx/cinetic\" referrerpolicy=\"no-referrer\"><br>Cinematic launch films and motion design from code, directed by your coding agent.<br><br>Language: TypeScript<br>Stars: 5003<br>Forks: 324",
+      "contentSnippet": "Cinematic launch films and motion design from code, directed by your coding agent.\nLanguage: TypeScript\nStars: 5003\nForks: 324",
+      "creator": "Leonxlnx",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/730735a69100b45cc19d6d2065b9ab1875c8a4aebaac643bcc5ed2351122247e/sickn33/agentic-awesome-skills\" referrerpolicy=\"no-referrer\"><br>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.<br><br>Language: Python<br>Stars: 52016<br>Forks: 7587",
+      "contentSnippet": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\nLanguage: Python\nStars: 52016\nForks: 7587",
+      "creator": "sickn33",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "HiveForensics-AI/knolo-core",
+      "link": "https://github.com/HiveForensics-AI/knolo-core",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/51b158b1f427ff4283316dc940e80657269a45533f1123d2040972d822ce3771/HiveForensics-AI/knolo-core\" referrerpolicy=\"no-referrer\"><br>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.<br><br>Language: JavaScript<br>Stars: 378<br>Forks: 264",
+      "contentSnippet": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.\nLanguage: JavaScript\nStars: 378\nForks: 264",
+      "creator": "HiveForensics-AI",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/83d0e347914e0e908abb4cfac6fab3c0af829a103e67b240200fa70fd67f7b3c/mattpocock/skills\" referrerpolicy=\"no-referrer\"><br>Skills for Real Engineers. Straight from my .agents directory.<br><br>Language: Shell<br>Stars: 352870<br>Forks: 29923",
+      "contentSnippet": "Skills for Real Engineers. Straight from my .agents directory.\nLanguage: Shell\nStars: 352870\nForks: 29923",
+      "creator": "mattpocock",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "commaai/openpilot",
+      "link": "https://github.com/commaai/openpilot",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177\" referrerpolicy=\"no-referrer\"><br>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.<br><br>Language: Python<br>Stars: 66113<br>Forks: 11635",
+      "contentSnippet": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.\nLanguage: Python\nStars: 66113\nForks: 11635",
+      "creator": "commaai",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2\" referrerpolicy=\"no-referrer\"><br>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.<br><br>Language: Rust<br>Stars: 10976<br>Forks: 899",
+      "contentSnippet": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\nLanguage: Rust\nStars: 10976\nForks: 899",
+      "creator": "fastrepl",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "NVIDIA/physicsnemo",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/69d0ead643fb8c97a1be94a9371622652bb8740806bdedb84b6d5200213e5aac/NVIDIA/physicsnemo\" referrerpolicy=\"no-referrer\"><br>PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models<br><br>Language: Python<br>Stars: 4052<br>Forks: 906",
+      "contentSnippet": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\nLanguage: Python\nStars: 4052\nForks: 906",
+      "creator": "NVIDIA",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "antirez/ds4",
+      "link": "https://github.com/antirez/ds4",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/e2cfebd6919224e53aa5136ce8463505917e58b21e8fd424a42cf3741b4dad47/antirez/ds4\" referrerpolicy=\"no-referrer\"><br>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm<br><br>Language: C<br>Stars: 24809<br>Forks: 2447",
+      "contentSnippet": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm\nLanguage: C\nStars: 24809\nForks: 2447",
+      "creator": "antirez",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "0x4m4/hexstrike-ai",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/5e4b44cc30515a5781475698a1cc45b0b119888f46798796c8fa46794ed008c8/0x4m4/hexstrike-ai\" referrerpolicy=\"no-referrer\"><br>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.<br><br>Language: Python<br>Stars: 15595<br>Forks: 3254",
+      "contentSnippet": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.\nLanguage: Python\nStars: 15595\nForks: 3254",
+      "creator": "0x4m4",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "seemoo-lab/openhaystack",
+      "link": "https://github.com/seemoo-lab/openhaystack",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/c9c5768a50e9c54d6380764dd70ab617cb4045023101057883f872d24e9de490/seemoo-lab/openhaystack\" referrerpolicy=\"no-referrer\"><br>Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.<br><br>Language: Swift<br>Stars: 14858<br>Forks: 749",
+      "contentSnippet": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.\nLanguage: Swift\nStars: 14858\nForks: 749",
+      "creator": "seemoo-lab",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "immich-app/immich",
+      "link": "https://github.com/immich-app/immich",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd\" referrerpolicy=\"no-referrer\"><br>High performance self-hosted photo and video management solution.<br><br>Language: TypeScript<br>Stars: 122166<br>Forks: 7948",
+      "contentSnippet": "High performance self-hosted photo and video management solution.\nLanguage: TypeScript\nStars: 122166\nForks: 7948",
+      "creator": "immich-app",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "google-gemini/gemini-skills",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/bcbdf811903f0d638d5d1e6f7f1bab1f424ebd7b91b9ba6448193f33cbcf95bd/google-gemini/gemini-skills\" referrerpolicy=\"no-referrer\"><br>Skills for the Gemini API, SDK and model/agent interactions<br><br>Language: Python<br>Stars: 6973<br>Forks: 711",
+      "contentSnippet": "Skills for the Gemini API, SDK and model/agent interactions\nLanguage: Python\nStars: 6973\nForks: 711",
+      "creator": "google-gemini",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/a16c5ddc2ea2052563a5a68d57c921cf6b669c9da5e3a24cca38cc2e3424df49/HKUDS/Vibe-Trading\" referrerpolicy=\"no-referrer\"><br>\"Vibe-Trading: Your Personal Trading Agent\"<br><br>Language: Python<br>Stars: 40544<br>Forks: 6562",
+      "contentSnippet": "\"Vibe-Trading: Your Personal Trading Agent\"\nLanguage: Python\nStars: 40544\nForks: 6562",
+      "creator": "HKUDS",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T18:25:46.832Z"
+}
