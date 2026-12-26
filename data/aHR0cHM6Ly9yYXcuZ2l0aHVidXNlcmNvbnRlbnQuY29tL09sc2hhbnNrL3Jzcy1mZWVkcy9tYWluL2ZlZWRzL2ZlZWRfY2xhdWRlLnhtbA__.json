@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml",
+  "title": "Claude Blog",
+  "description": "Practical guidance, product updates, and best practices for building with Claude.",
+  "link": "https://claude.com/resources/articles",
+  "items": [
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "content": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "contentSnippet": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Getting the most out of Opus 5.6",
+      "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "content": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "contentSnippet": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "link": "https://claude.com/resources/articles/claude-3d-builds",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "content": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+      "contentSnippet": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Seven security projects for defenders to start now",
+      "link": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "content": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "contentSnippet": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "link": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "content": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "contentSnippet": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "link": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-18T00:00:00.000Z",
+      "content": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "contentSnippet": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "link": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "contentSnippet": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "link": "https://claude.com/resources/articles/talk-instead-of-type",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "contentSnippet": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "link": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "contentSnippet": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How to evaluate new models: four best practices from six teams",
+      "link": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "contentSnippet": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "link": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+      "contentSnippet": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Rethinking Claude Code best practices",
+      "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "content": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "contentSnippet": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How the Claude Code team uses Artifacts",
+      "link": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "content": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "contentSnippet": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "content": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "contentSnippet": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Advancing Claude for Microsoft 365",
+      "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "content": "Advancing Claude for Microsoft 365",
+      "contentSnippet": "Advancing Claude for Microsoft 365",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Bringing Salesforce into Claude",
+      "link": "https://claude.com/resources/articles/salesforce-in-claude",
+      "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "content": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
+      "contentSnippet": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Making Claude Science easier to use and share",
+      "link": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "content": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+      "contentSnippet": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Make your own phone widgets with Claude",
+      "link": "https://claude.com/resources/articles/make-widgets",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "content": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+      "contentSnippet": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "link": "https://claude.com/resources/articles/introducing-reseller-program",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "content": "Introducing the reseller program for the Claude Partner Network",
+      "contentSnippet": "Introducing the reseller program for the Claude Partner Network",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "link": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "content": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "contentSnippet": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing a model router for Claude Enterprise",
+      "link": "https://claude.com/resources/articles/auto-model-router",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "content": "Introducing a model router for Claude Enterprise",
+      "contentSnippet": "Introducing a model router for Claude Enterprise",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Giving defenders the advantage in the AI transition",
+      "link": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "content": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "contentSnippet": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Work has a new rhythm with Claude Duet",
+      "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-10T00:00:00.000Z",
+      "content": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "contentSnippet": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The political economy of multi-agent governance",
+      "link": "https://www.anthropic.com/research/multi-agent-governance",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "content": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "contentSnippet": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "link": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "content": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "contentSnippet": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Find and build on artifacts your coworkers share",
+      "link": "https://claude.com/resources/articles/explore-artifacts",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "content": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "contentSnippet": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Keep agents working while they wait for tools",
+      "link": "https://claude.com/resources/articles/async-tools",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "content": "Keep agents working while they wait for tools",
+      "contentSnippet": "Keep agents working while they wait for tools",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Unhobbling agent harnesses",
+      "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "content": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+      "contentSnippet": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "content": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+      "contentSnippet": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "link": "https://claude.com/resources/articles/workload-authorization-grant",
+      "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "content": "Workload Authorization Grant: an open standard for secure agent access",
+      "contentSnippet": "Workload Authorization Grant: an open standard for secure agent access",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T09:56:56.939Z"
+}

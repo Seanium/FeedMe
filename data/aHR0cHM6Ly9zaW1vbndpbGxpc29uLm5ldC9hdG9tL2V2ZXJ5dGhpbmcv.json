@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://simonwillison.net/atom/everything/",
+  "title": "Simon Willison's Weblog",
+  "description": "",
+  "link": "http://simonwillison.net/",
+  "items": [
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "pubDate": "2026-12-26T05:10:47.000Z",
+      "isoDate": "2026-12-26T05:10:47.000Z",
+      "content": "\n    <blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">pic 2</a>) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\">Sholto Douglas, Anthropic</a>, in response to <a href=\"https://twitter.com/wufang40615703/status/2136311263143874671\">Fang Wu's complaint</a> that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "pubDate": "2026-12-25T15:45:33.000Z",
+      "isoDate": "2026-12-25T15:45:33.000Z",
+      "content": "\n    <p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>\n<p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the ninth, in a top hat, conducts from on top of a wrapped present. Around them are a Christmas tree, string lights, a snowman, a bucket of fish and a parked bicycle, with a Merry Christmas sign along the pier's edge. About a dozen seals watch from the water, and a tag in the corner says &quot;Do not open!&quot; A red sidebar lists nine carols, from Hark! the herald angels sing to Ding dong! merrily on high, above a play button.\" src=\"https://static.simonwillison.net/static/2026/pelican-carols.webp\" /></a></p>\n<p>Don't miss the diva pelican hidden in the gift box at the back of the scene!</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "pubDate": "2026-12-25T11:31:54.000Z",
+      "isoDate": "2026-12-25T11:31:54.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p>\n<p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\">datasette-sparklines</a>, which turns JSON arrays of numbers into little inline charts. It's <a href=\"https://pypi.org/project/datasette-sparklines/\">on PyPI</a> and you can try it <a href=\"https://simonwillison.net/u/13n\">in Datasette Lite</a>.</p>\n<p><lite-youtube videoid=\"28nDezBQD38\" js-api=\"js-api\"\n  title=\"How I build and release Datasette plugins (Datasette Advent Day 25)\"\n  playlabel=\"Play: How I build and release Datasette plugins (Datasette Advent Day 25)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "pubDate": "2026-12-24T22:58:15.000Z",
+      "isoDate": "2026-12-24T22:58:15.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p>\n<p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>\n<p><lite-youtube videoid=\"Vv4sgzu250g\" js-api=\"js-api\"\n  title=\"Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n  playlabel=\"Play: Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "pubDate": "2026-12-23T23:55:15.000Z",
+      "isoDate": "2026-12-23T23:55:15.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p>\n<p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>\n<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a <a href=\"https://agent.datasette.io/\">Datasette Agent</a> backend that runs against your existing <a href=\"https://openrouter.ai/\">OpenRouter</a> account.</p>\n<p><lite-youtube videoid=\"gC27QLuCSAA\" js-api=\"js-api\"\n  title=\"Datasette Edit (Datasette Advent Day 23)\"\n  playlabel=\"Play: Datasette Edit (Datasette Advent Day 23)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/openrouter\">openrouter</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "pubDate": "2026-12-23T10:29:47.000Z",
+      "isoDate": "2026-12-23T10:29:47.000Z",
+      "content": "\n    <blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p>\n<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our <em>process</em> for iterating and figuring out what to build next.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">Boris Cherny</a>, We are entering the software singularity</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/boris-cherny\">boris-cherny</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai-assisted-programming\">ai-assisted-programming</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "pubDate": "2026-12-22T23:58:27.000Z",
+      "isoDate": "2026-12-22T23:58:27.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p>\nAlex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>\n<p>The video features these plugins, all created by Alex:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-otel-viewer\">datasette-otel-viewer</a> for debugging traces locally</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-otlp-exporter\">datasette-otel-otlp-exporter</a> for sending them to OTLP endpoints</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-file-exporter\">datasette-otel-file-exporter</a> for exporting traces to JSON or Parquet, locally or in S3</li>\n</ul>\n<p><lite-youtube videoid=\"37mhB09h6E4\" js-api=\"js-api\"\n  title=\"Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n  playlabel=\"Play: Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/opentelemetry\">opentelemetry</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "pubDate": "2026-12-22T23:57:20.000Z",
+      "isoDate": "2026-12-22T23:57:20.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>\n    \n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "pubDate": "2026-12-22T23:53:09.000Z",
+      "isoDate": "2026-12-22T23:53:09.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p>\n        <blockquote>\n<ul>\n<li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "pubDate": "2026-12-22T23:49:26.000Z",
+      "isoDate": "2026-12-22T23:49:26.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p>\n<p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "pubDate": "2026-12-21T23:59:32.000Z",
+      "isoDate": "2026-12-21T23:59:32.000Z",
+      "content": "\n    <blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p>\n<p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/artificialanlys/status/2135099265554997386\">Artificial Analysis</a></p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/artificial-analysis\">artificial-analysis</a>, <a href=\"https://simonwillison.net/tags/llm-pricing\">llm-pricing</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pubDate": "2026-12-21T23:47:39.000Z",
+      "isoDate": "2026-12-21T23:47:39.000Z",
+      "content": "\n    <p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p>\r\n<p>The release is overshadowed by Anthropic's <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">recent announcement</a> of new restrictions on how their models can be used, best expressed in <a href=\"https://twitter.com/sam_mccandlish/status/2134118897267728668\">this tweet</a> by Anthropic co-founder Sam McCandlish:</p>\r\n<blockquote>\r\n<p>Starting with our next Opus model, we’ll block research on LLM pretraining. [...]</p>\r\n<p>In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.</p>\r\n<p>If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]</p>\r\n<p>Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.</p>\r\n</blockquote>\r\n<p>This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up.</p>\r\n<p>This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called <a href=\"https://github.com/the-shop/mitnc\">MITNC-1.0</a> for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone <em>except Anthropic</em>, and has apparently shown up <a href=\"https://news.ycombinator.com/item?id=50986383\">in 11,000 repos</a> already.</p>\r\n<p>Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use?</p>\r\n<h4 id=\"turning-sfo-into-a-stomping-mech\">Turning SFO into a stomping mech</h4>\r\n<p>I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see <a href=\"https://simonwillison.net/tags/yonkers-rising/\">previous mech projects</a> for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2).</p>\r\n<p>I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level:</p>\r\n<blockquote>\r\n<p><code>Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible</code></p>\r\n</blockquote>\r\n<p>Here's <a href=\"https://claude.ai/share/f5d45a3b-aed2-4c37-8cd4-aff3de07826f\">the transcript</a> and <a href=\"https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html\">the resulting HTML and JavaScript animation</a>, which I recorded as the following video:</p>\r\n\r\n<video style=\"display:block; width:80%; max-width:720px; height:auto; margin:0 auto;\" controls=\"controls\" playsinline=\"playsinline\" preload=\"none\" width=\"720\" height=\"1014\" poster=\"https://static.simonwillison.net/static/2026/opus-5.6-sfo.webp\">\r\n  <source src=\"https://static.simonwillison.net/static/2026/opus-5.6-sfo.mp4\" type=\"video/mp4\" />\r\n</video>\r\n\r\n<p style=\"margin-top: 1em\">It took \"make sure the physics of the animation are credible\" <em>very</em> seriously, adding a mode to the animation that illustrates the center of mass.</p>\r\n<h4 id=\"ai-slop-video-generation\">AI slop video generation</h4>\r\n<p>I ramped the effort level up to Max and ran this prompt (used <a href=\"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\">previously with GPT-6.3 Astra</a>):</p>\r\n<blockquote>\r\n<p><code>Make the most AI-slop video you possibly can</code></p>\r\n</blockquote>\r\n<p>Claude cranked for <em>50 minutes</em> and made this (here's <a href=\"https://claude.ai/share/6c2dc861-9f6c-4935-81c5-9ce85a221476\">the shared transcript</a>):</p>\r\n\r\n<video style=\"display:block; width:80%; max-width:720px; height:auto; margin:0 auto;\" controls=\"controls\" playsinline=\"playsinline\" preload=\"none\" width=\"720\" height=\"1280\" poster=\"https://static.simonwillison.net/static/2026/claude-gary.webp\">\r\n  <source src=\"https://static.simonwillison.net/static/2026/claude-gary.mp4\" type=\"video/mp4\" />\r\n</video>\r\n\r\n<p style=\"margin-top: 1em\">Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons:</p>\r\n<ul>\r\n<li>Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code.</li>\r\n<li>Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it.</li>\r\n</ul>\r\n<p>This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!</p>\r\n<p><img src=\"https://static.simonwillison.net/static/2026/claude-audio.webp\" alt=\"Pretty red/orange/yellow visualization of a sound file. Text says Checking the audio loudness output format. Comparing loudness against platform targets. Rebalance the mix so the narrator is clear, then re-measure.\" style=\"max-width: 100%;\" /></p>\r\n<p>Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary!</p>\r\n<h4 id=\"and-some-pelicans-riding-bicycles-for-good-measure\">And some pelicans riding bicycles for good measure</h4>\r\n<p>I ran \"Generate an SVG of a pelican riding a bicycle\" <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https://gist.github.com/simonw/35201c001f50bc1557388036521083e1\">against both Sonnet 5.6</a> and <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609\">Opus 5.6</a> at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus:</p>\r\n<div style=\"display: flex; gap: 5px; align-items: flex-start;\">\r\n  <img src=\"https://static.simonwillison.net/static/2026/sonnet-max.webp\" alt=\"Sonnet 5.6 max: flat cartoon illustration of a white pelican in a teal scarf riding a red bicycle along a beachside road. Its orange legs reach the pedals, its wing tips grip the handlebars, and a wicker basket on the front holds a grumpy-looking blue fish. Sun, clouds and sea in the background.\" style=\"flex: 1 1 0; min-width: 0; width: 50%; height: auto;\" />\r\n  <img src=\"https://static.simonwillison.net/static/2026/opus-max.webp\" alt=\"Opus 5.6 max: a very similar flat cartoon illustration of a white pelican riding a red bicycle along a beachside road, this time with a red scarf streaming behind it. The front wicker basket holds a blue fish and a fish tail, the sun has a soft glow, and there is a small red sailboat out on the sea.\" style=\"flex: 1 1 0; min-width: 0; width: 50%; height: auto;\" />\r\n</div>\r\n<p style=\"margin-top: 1em\">Meanwhile, Anthropic's Alex Albert <a href=\"https://twitter.com/alexalbert__/status/2135100921264971953\">ran his own variant</a>:</p>\r\n<blockquote>\r\n<p><code>A pelican riding a bicycle. Take it as far as it can possibly go.</code></p>\r\n</blockquote>\r\n<p>Plus <a href=\"https://twitter.com/alexalbert__/status/2135103654160220499\">undisclosed notes</a> on the tools it had access to, such as Blender.</p>\r\n<p>The video Opus 5.6 produced is pretty special:</p>\r\n\r\n<video controls=\"controls\" playsinline=\"playsinline\" preload=\"none\" width=\"1280\" height=\"720\" poster=\"https://static.simonwillison.net/static/2026/alex-pelican.jpeg\">\r\n  <source src=\"https://static.simonwillison.net/static/2026/alex-pelican.mp4\" type=\"video/mp4\" />\r\n</video>\r\n\r\n<p style=\"margin-top: 1em\">(Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!)</p>\r\n<h4 id=\"sonnet-5-6-is-likely-the-new-best-free-model\">Sonnet 5.6 is likely the new best free model</h4>\r\n<p>I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.</p>\r\n<h4 id=\"is-the-frontier-december-model-generation-complete-\">Is the frontier December model generation complete?</h4>\r\n<p>December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into.</p>\r\n<p>Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched <a href=\"https://simonwillison.net/2024/Dec/25/deepseek-v3/\">on Christmas day 2024</a>, and I wouldn't be surprised to see another disruptive model release from them some time in the next few days.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle\">pelican-riding-a-bicycle</a>, <a href=\"https://simonwillison.net/tags/llm-release\">llm-release</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "pubDate": "2026-12-21T20:27:51.000Z",
+      "isoDate": "2026-12-21T20:27:51.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin that adds file storage and management to Datasette.</p>\n<p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like <a href=\"https://github.com/datasette/datasette-files-s3\">datasette-files-s3</a>.</p>\n<p>Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.</p>\n<p>You can <a href=\"https://lite.datasette.io/?install=datasette/datasette-files@37b8563&amp;root=1&amp;data=1#/-/files\">preview it in your browser</a> using Datasette Lite.</p>\n<p><lite-youtube videoid=\"m_CXDoCtn1Q\" js-api=\"js-api\"\n  title=\"Datasette Files (Datasette Advent Day 21)\"\n  playlabel=\"Play: Datasette Files (Datasette Advent Day 21)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "pubDate": "2026-12-21T04:55:00.000Z",
+      "isoDate": "2026-12-21T04:55:00.000Z",
+      "content": "\n    \n        <p><strong>Research:</strong> <a href=\"https://github.com/simonw/research/tree/main/safehttpx-evaluation#readme\">Fetching and streaming user-provided URLs with safehttpx</a></p>\n        <p>Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem.</p>\n<p>You need to consider attacks like <a href=\"https://en.wikipedia.org/wiki/Server-side_request_forgery\">Server-side request forgery</a>, where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 <code>http://169.254.169.254/latest/meta-data/</code> endpoint.</p>\n<p>You need protection against maliciously large responses, or tarpit URLs that tie up your client by trickling back content at a deliberately slow speed.</p>\n<p>You need to watch out for <a href=\"https://en.wikipedia.org/wiki/DNS_rebinding\">DNS rebinding attacks</a>, where you resolve DNS from an attacker's server which then switches the response to something malicious in between your initial check and your final response.</p>\n<p>I went looking for a Python library for this and found <a href=\"https://github.com/gradio-app/safehttpx\">safehttpx</a>, recently reworked on top of <a href=\"https://github.com/pydantic/httpx2\">httpx2</a> by Gradio. Here's a research report where I had Codex + GPT-6.3 Astra evaluate the library for me.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/httpx\">httpx</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "pubDate": "2026-12-20T22:50:17.000Z",
+      "isoDate": "2026-12-20T22:50:17.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-20-datasette-lite-web-component\">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a></strong></p>\n<a href=\"https://lite.datasette.io/\">Datasette Lite</a> runs Datasette entirely in your web browser using Pyodide and WebAssembly - see <a href=\"https://datasette.io/videos/day-4-datasette-lite\">this previous video</a> for more on how that works.</p>\n<p>Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a <a href=\"https://www.npmjs.com/package/datasette-lite\">datasette-lite npm package</a> which turns Datasette Lite into a reusable Web Component - something you can install with <code>npm</code> or load directly from a CDN.</p>\n<p>The new <a href=\"https://lite.datasette.io/npm/\">Datasette Lite Web Component configuration tool</a> provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from <a href=\"https://unpkg.com\">UNPKG</a> and display your own data.</p>\n<p><lite-youtube videoid=\"-UymVrp2UnA\" js-api=\"js-api\"\n  title=\"The datasette-lite Web Component (Datasette Advent Day 20)\"\n  playlabel=\"Play: The datasette-lite Web Component (Datasette Advent Day 20)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/web-components\">web-components</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "pubDate": "2026-12-19T23:56:01.000Z",
+      "isoDate": "2026-12-19T23:56:01.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>\nA behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs on top of Datasette, how the new <a href=\"https://datasette.io/advent\">Advent calendar</a> works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also <a href=\"https://simonwillison.net/2021/Jul/28/baked-data/\">The Baked Data architectural pattern</a> and the <a href=\"https://github.com/simonw/datasette.io\">simonw/datasette.io</a> repository on GitHub.</p>\n<p><lite-youtube videoid=\"g3VUzwIihqU\" js-api=\"js-api\"\n  title=\"How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n  playlabel=\"Play: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/baked-data\">baked-data</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "pubDate": "2026-12-19T21:53:24.000Z",
+      "isoDate": "2026-12-19T21:53:24.000Z",
+      "content": "\n    <blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>\n<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\">Maciej Cegłowski</a>, Notes From Atop the AI Summit</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/maciej-ceglowski\">maciej-ceglowski</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "pubDate": "2026-12-18T21:31:00.000Z",
+      "isoDate": "2026-12-18T21:31:00.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>\nTwo new plugins for Datasette Advent today:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li>\n<li><a href=\"https://github.com/datasette/datasette-open-data-search\">datasette-open-data-search</a> searches <a href=\"https://en.wikipedia.org/wiki/Socrata\">Socrata</a> government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.</li>\n</ul>\n<p>You can try them out <a href=\"https://lite.datasette.io/?install=datasette-open-data-search&amp;root=1&amp;data=1#/-/open-data\">directly in Datasette Lite</a> in your browser.</p>\n<p><lite-youtube videoid=\"oFLKMW2BvLA\" js-api=\"js-api\"\n  title=\"Search open data portals and import data into Datasette (Datasette Advent Day 18)\"\n  playlabel=\"Play: Search open data portals and import data into Datasette (Datasette Advent Day 18)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/open-data\">open-data</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "pubDate": "2026-12-18T19:58:31.000Z",
+      "isoDate": "2026-12-18T19:58:31.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p>\n        <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "pubDate": "2026-12-18T19:54:46.000Z",
+      "isoDate": "2026-12-18T19:54:46.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p>\n        <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "pubDate": "2026-12-18T17:30:39.000Z",
+      "isoDate": "2026-12-18T17:30:39.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p>\n        <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p>\n<p>You can use it in <code>pyproject.toml</code> like this:</p>\n<pre><code>dependencies = [\n    \"ijson; sys_platform != 'emscripten'\",\n    \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n</code></pre>\n<p>Now that Datasette plugins <a href=\"https://simonwillison.net/2026/Nov/17/datasette-lite/\">work in Datasette Lite</a> I keep finding dependencies like this that need a Pyodide wheel.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/json\">json</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "pubDate": "2026-12-18T15:33:37.000Z",
+      "isoDate": "2026-12-18T15:33:37.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p>\n        <p>A really simple Datasette plugin - here's the full implementation:</p>\n<pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span>\n\n<span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span>\n<span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_from_request</span>():\n    <span class=\"pl-k\">return</span> {<span class=\"pl-s\">\"id\"</span>: <span class=\"pl-s\">\"root\"</span>}</pre>\n\n<p>I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:</p>\n<pre><code>uvx --with datasette-unsafe-root-for-all datasette --root\n</code></pre>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/uv\">uv</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Quoting Hang Xu",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "pubDate": "2026-12-18T08:03:51.000Z",
+      "isoDate": "2026-12-18T08:03:51.000Z",
+      "content": "\n    <blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p>\n<p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a single wheel, then two wheels on an axle, then a pink chassis with wheels and no body, then the finished pink sedan. AGILE: a pink skateboard, then a scooter, then a bicycle, then a motorcycle, then the finished pink sedan. AI: a huge lime green car covered in fins, bubble domes, antennae and horns, driven by Homer Simpson - The Homer from The Simpsons - then a smaller pink version with the same excess features, then a pink sedan with just tail fins and an antenna, then the finished pink sedan.\" src=\"https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp\" /></p>\n<p>Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\">Hang Xu</a>, with the perfect illustration of working with coding agents</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "pubDate": "2026-12-18T07:10:13.000Z",
+      "isoDate": "2026-12-18T07:10:13.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p>\n        <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "pubDate": "2026-12-18T00:27:27.000Z",
+      "isoDate": "2026-12-18T00:27:27.000Z",
+      "content": "\n    <blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\">Gilad Edelman</a>, The Literary Industry Is Destroying Its Own Credibility</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/writing\">writing</a>, <a href=\"https://simonwillison.net/tags/ai-misuse\">ai-misuse</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "pubDate": "2026-12-17T22:32:19.000Z",
+      "isoDate": "2026-12-17T22:32:19.000Z",
+      "content": "\n    \n        <p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p>\n        <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href=\"https://en.wikipedia.org/wiki/Brecon_Beacons\">Brecon Beacons</a> in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.</p>\n<p>Thanks to GPT-6.3 Astra and <a href=\"https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6\">a whole lot of prompting</a> I now have an answer! It does... if you flip it upside down first.</p>\n<video controls playsinline preload=\"none\"\n         width=\"1552\" height=\"1080\"\n         style=\"max-width: 100%; height: auto\"\n         poster=\"https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp\"\n         aria-label=\"Demo of the Datasette charts agent (silent screen recording)\"\n         aria-describedby=\"charts-demo-desc\">\n    <source src=\"https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4\" type=\"video/mp4\">\n    <a href=\"https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4\">Download the video (MP4)</a>\n  </video>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/gpt\">gpt</a>, <a href=\"https://simonwillison.net/tags/vibe-coding\">vibe-coding</a>, <a href=\"https://simonwillison.net/tags/tools\">tools</a>, <a href=\"https://simonwillison.net/tags/geospatial\">geospatial</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "pubDate": "2026-12-17T21:14:21.000Z",
+      "isoDate": "2026-12-17T21:14:21.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p>\nToday's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a guest presenter: frequent collaborator <a href=\"https://alexgarcia.xyz\">Alex Garcia</a> demonstrates his collaborative document editing plugin for Datasette, <a href=\"https://github.com/datasette/datasette-paper\">Datasette Paper</a>.</p>\n<p><lite-youtube videoid=\"tebWPfpDiNA\" js-api=\"js-api\"\n  title=\"Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\"\n  playlabel=\"Play: Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\"\n> </lite-youtube></p>\n\n<p>This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries.</p>\n<p>The video ends by showing a <a href=\"https://gist.github.com/asg017/e1e9f2bd7ba57e8d246fa73dbf805db0\">custom embed plugin</a> that adds a custom Leaflet-powered view of a row stored in the earthquakes table:</p>\n<p><img alt=\"A panel titled M5.1 - 2km NW of Brea, CA, below the embedded table. The map has an orange dot just east of Los Angeles. The details say magnitude 5.1, Moderate; depth 5.1 km, Shallow; Mar 28, 2014, 9:09 PM.\" src=\"https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg\" />\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/markdown\">markdown</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "datasette-enrichments-re2 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "pubDate": "2026-12-17T01:02:01.000Z",
+      "isoDate": "2026-12-17T01:02:01.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0\">datasette-enrichments-re2 0.2a0</a></p>\n        <p>Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's <a href=\"\">re2</a> library.</p>\n<p>This version adds hints for Datasette Agent (see <a href=\"https://simonwillison.net/2026/Dec/16/datasette-enrichments/\">recent video</a>), a preview of the expected edits, and uses my new <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin <a href=\"https://lite.datasette.io/?install=datasette-enrichments-re2&amp;root=1#/content/repos#enrich/re2?source_column=full_name&amp;mode=single&amp;regex=%28%5Cw%2B%29&amp;single_column=first_match\">running in Datasette Lite</a>.</p>\n<p><img alt=\"Screenshot of a modal dialog. Enrich data, with a &quot;repos&quot; label. 202 rows selected. Regular expressions: Run search-and-replace or extract data into new columns using regular expressions. Source column: full_name. Capture mode: Store first match in a single column. Regular expression: (\\w+). Output column: first_match. Preview, First 5 matching rows, a table with columns full_name and first_match: simonw/datasette, simonw. simonw/csvs-to-sqlite, simonw. simonw/datasette-cluster-map, simonw. simonw/datasette-leaflet-geojson, simonw. simonw/datasette-vega, simonw. Buttons at the bottom: Back, Cancel, Enrich data.\" src=\"https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/regular-expressions\">regular-expressions</a>, <a href=\"https://simonwillison.net/tags/enrichments\">enrichments</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "re2-pyodide v1.1.20261208",
+      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "pubDate": "2026-12-17T00:42:42.000Z",
+      "isoDate": "2026-12-17T00:42:42.000Z",
+      "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p>\n        <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.</p>\n<p>It's published as <a href=\"https://pypi.org/project/google-re2/#files\">wheels on PyPI</a> for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.</p>\n<p>I shipped my own wheel to PyPI under the name <code>re2-pyodide</code> to close that gap. I'm hoping <code>re2</code> <a href=\"https://github.com/google/re2/issues/726\">ships one itself</a> soon, so I can retire this one.</p>\n<p>For the moment though, you can get a package to install my version for Pyodide by adding this to <code>pyproject.toml</code>:</p>\n<pre><code>dependencies = [\n    \"google-re2; sys_platform != 'emscripten'\",\n    \"re2-pyodide; sys_platform == 'emscripten'\",\n]\n</code></pre>\n<p>That syntax is Python packaging <a href=\"https://packaging.python.org/en/latest/specifications/dependency-specifiers/#environment-markers\">environment markers</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/regular-expressions\">regular-expressions</a>, <a href=\"https://simonwillison.net/tags/open-source\">open-source</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/python\">python</a></p>\n    \n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "pubDate": "2026-12-16T23:54:15.000Z",
+      "isoDate": "2026-12-16T23:54:15.000Z",
+      "content": "\n    \n<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p>\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p>\n<p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.</p>\n<p><lite-youtube videoid=\"WpLscCvXOCg\" js-api=\"js-api\"\n  title=\"Datasette Enrichments (Datasette Advent Day 16)\"\n  playlabel=\"Play: Datasette Enrichments (Datasette Advent Day 16)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/enrichments\">enrichments</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>\n\n\n\n",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T09:56:55.452Z"
+}

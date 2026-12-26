@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+  "title": "Anthropic Research",
+  "description": "Latest research from Anthropic",
+  "link": "https://www.anthropic.com/research",
+  "items": [
+    {
+      "title": "Tools for building a golden library for all of mathematics",
+      "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-23T00:00:00.000Z",
+      "content": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "contentSnippet": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "pubDate": "Tue, 22 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-22T00:00:00.000Z",
+      "content": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "contentSnippet": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Sharing our current approach to aligning Claude",
+      "link": "https://www.anthropic.com/research/aligning-claude",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "content": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "contentSnippet": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How AI is changing AI research",
+      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-21T00:00:00.000Z",
+      "content": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "contentSnippet": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "link": "https://www.anthropic.com/research/progress-on-flashprove",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "contentSnippet": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "content": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+      "contentSnippet": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "content": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "contentSnippet": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Anthropic Economic Index data release: December 2026",
+      "link": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "content": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "contentSnippet": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Evidence from scaling agents at Anthropic",
+      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "pubDate": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "content": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.",
+      "contentSnippet": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Understanding the acceleration in AI capabilities",
+      "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-10T00:00:00.000Z",
+      "content": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "contentSnippet": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Your thoughts on AI, 2026",
+      "link": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-10T00:00:00.000Z",
+      "content": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.",
+      "contentSnippet": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The political economy of multi-agent governance",
+      "link": "https://www.anthropic.com/research/multi-agent-governance",
+      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "content": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+      "contentSnippet": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "A new dwarf planet, hidden in public data",
+      "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-08T00:00:00.000Z",
+      "content": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.",
+      "contentSnippet": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Can coding agents accelerate social science?",
+      "link": "https://www.anthropic.com/research/social-science-rct",
+      "pubDate": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-07T00:00:00.000Z",
+      "content": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+      "contentSnippet": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+      "creator": "",
+      "summaries": {
+        "zh": "研究发现，随机向400名社会科学研究者提供Claude Code工具后，六个月后，他们启动的实证项目增加了14%，但发表的论文数量并未显著提升。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "研究发现，随机向400名社会科学研究者提供Claude Code工具后，六个月后，他们启动的实证项目增加了14%，但发表的论文数量并未显著提升。"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-04T00:00:00.000Z",
+      "content": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "contentSnippet": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Looking back on the 2026 midterms",
+      "link": "https://www.anthropic.com/research/2026-midterms",
+      "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-03T00:00:00.000Z",
+      "content": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "contentSnippet": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "creator": "",
+      "summaries": {
+        "zh": "2026年美国中期选举期间，Claude.ai的使用情况显示，选举日当天约10%的对话涉及政治话题，其中多数选举相关对话是用户寻求信息。",
+        "en": "The 2026 US midterms saw about 10% of Claude.ai conversations focus on politics on Election Day. Most of these discussions involved users seeking information."
+      },
+      "summary": "2026年美国中期选举期间，Claude.ai的使用情况显示，选举日当天约10%的对话涉及政治话题，其中多数选举相关对话是用户寻求信息。"
+    },
+    {
+      "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+      "link": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "isoDate": "2026-12-02T00:00:00.000Z",
+      "content": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "contentSnippet": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "creator": "",
+      "summaries": {
+        "zh": "本研究调查了约2000名Claude用户的使用情况及其身心健康关系。研究发现，用户与AI的互动方式与其身心健康状况的关联性，强于使用Claude的频率。",
+        "en": "A study of 2,000 Claude users found that wellbeing is more closely tied to how individuals approach AI use rather than the frequency of usage. The research highlights the importance of interaction methods over usage volume in influencing user wellbeing."
+      },
+      "summary": "本研究调查了约2000名Claude用户的使用情况及其身心健康关系。研究发现，用户与AI的互动方式与其身心健康状况的关联性，强于使用Claude的频率。"
+    },
+    {
+      "title": "Migrating our Messages API to Rust",
+      "link": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "pubDate": "Wed, 25 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-25T00:00:00.000Z",
+      "content": "How we migrated our Messages API from Python to Rust.",
+      "contentSnippet": "How we migrated our Messages API from Python to Rust.",
+      "creator": "",
+      "summaries": {
+        "zh": "我们将消息 API 从 Python 迁移到 Rust 的过程。",
+        "en": "We migrated our Messages API from Python to Rust. The process involved transitioning the existing functionality while leveraging Rust's performance and safety features. The article outlines the key steps and considerations during the migration."
+      },
+      "summary": "我们将消息 API 从 Python 迁移到 Rust 的过程。"
+    },
+    {
+      "title": "Working with AI",
+      "link": "https://www.anthropic.com/research/working-with-ai",
+      "pubDate": "Mon, 23 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-23T00:00:00.000Z",
+      "content": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
+      "contentSnippet": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
+      "creator": "",
+      "summaries": {
+        "zh": "根据对58家使用Claude公司的采访，AI正改变其工作方式。受访者称，裁员较少但招聘减少，AI最宝贵的应用通常是围绕其重组角色和工作场所。",
+        "en": "A survey of 58 companies using Claude found minimal layoffs but reduced hiring due to AI integration. The most valuable AI applications involved restructuring roles and workplaces to accommodate the technology."
+      },
+      "summary": "根据对58家使用Claude公司的采访，AI正改变其工作方式。受访者称，裁员较少但招聘减少，AI最宝贵的应用通常是围绕其重组角色和工作场所。"
+    },
+    {
+      "title": "Claude solves two open problems in the physics of black holes",
+      "link": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "pubDate": "Tue, 17 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-17T00:00:00.000Z",
+      "content": "Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
+      "contentSnippet": "Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
+      "creator": "",
+      "summaries": {
+        "zh": "Claude 解决了理论物理学中关于黑洞的两个未解难题。这些难题涉及黑洞研究及量子引力理论的探索。",
+        "en": "Claude has resolved two unresolved issues in theoretical physics related to black holes and the quest for a theory of quantum gravity. The solutions address key challenges in the field."
+      },
+      "summary": "Claude 解决了理论物理学中关于黑洞的两个未解难题。这些难题涉及黑洞研究及量子引力理论的探索。"
+    },
+    {
+      "title": "Updating our coordinated vulnerability disclosure policy timelines",
+      "link": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+      "pubDate": "Mon, 16 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-16T00:00:00.000Z",
+      "content": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
+      "contentSnippet": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
+      "creator": "",
+      "summaries": {
+        "zh": "我们将协调漏洞披露（CVD）政策中的披露窗口期缩短：高严重性和关键严重性问题从90天减少至30天，其他问题减少至45天。",
+        "en": "We are revising our coordinated vulnerability disclosure (CVD) policy by reducing the disclosure window. High- and critical-severity issues will now have a 30-day window, while all other issues will have a 45-day window, down from the previous 90 days."
+      },
+      "summary": "我们将协调漏洞披露（CVD）政策中的披露窗口期缩短：高严重性和关键严重性问题从90天减少至30天，其他问题减少至45天。"
+    },
+    {
+      "title": "Building strong safety evaluations",
+      "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "pubDate": "Fri, 13 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-13T00:00:00.000Z",
+      "content": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+      "contentSnippet": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+      "creator": "",
+      "summaries": {
+        "zh": "本文基于实践经验，提供关于安全评估设计、执行和报告的建议，旨在构建有效的安全评估体系。内容涵盖评估流程、方法选择及结果呈现等方面，以提升评估的科学性和实用性。",
+        "en": "The article provides recommendations for designing, running, and reporting safety evaluations, based on the authors' experiences. It focuses on practical guidelines to ensure effective and reliable safety assessments. The content emphasizes structured approaches to enhance the quality and credibility of evaluation processes."
+      },
+      "summary": "本文基于实践经验，提供关于安全评估设计、执行和报告的建议，旨在构建有效的安全评估体系。内容涵盖评估流程、方法选择及结果呈现等方面，以提升评估的科学性和实用性。"
+    },
+    {
+      "title": "Testing Claude on real-world electronics design",
+      "link": "https://www.anthropic.com/research/claude-electronics-design",
+      "pubDate": "Mon, 09 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-09T00:00:00.000Z",
+      "content": "We asked Claude Fable 5.2 to design three electronic devices from short prompts: a speakerphone, a voice-assistant hub, and a handheld virtual pet. Diode Computers built working prototypes from its files.",
+      "contentSnippet": "We asked Claude Fable 5.2 to design three electronic devices from short prompts: a speakerphone, a voice-assistant hub, and a handheld virtual pet. Diode Computers built working prototypes from its files.",
+      "creator": "",
+      "summaries": {
+        "zh": "文章介绍了使用Claude Fable 5.2设计电子设备的过程。研究人员通过简短提示让Claude设计了音箱电话、语音助手中心和手持虚拟宠物三种电子设备，并委托Diode Computers根据其设计文件制作了可工作的原型。",
+        "en": "Claude Fable 5.2 was tasked with designing three electronic devices—specifically, a speakerphone, a voice-assistant hub, and a handheld virtual pet—based on short prompts. Diode Computers successfully constructed functional prototypes using the designs provided by Claude. The article highlights the practical application of Claude's design capabilities in real-world electronics development."
+      },
+      "summary": "文章介绍了使用Claude Fable 5.2设计电子设备的过程。研究人员通过简短提示让Claude设计了音箱电话、语音助手中心和手持虚拟宠物三种电子设备，并委托Diode Computers根据其设计文件制作了可工作的原型。"
+    },
+    {
+      "title": "Teaching AI to build scientific models",
+      "link": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+      "pubDate": "Fri, 06 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-06T00:00:00.000Z",
+      "content": "In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.",
+      "contentSnippet": "In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.",
+      "creator": "",
+      "summaries": {
+        "zh": "本文探讨了人工智能如何开始改变科学建模过程，涵盖从模型构建到解释的各个环节。作者Jakob Macke、Daniel Gedon和Stefan Wahl分析了AI在科学建模中的应用及其影响，展示了AI在提升建模效率和准确性方面的潜力。文章强调了AI技术对传统科学方法的革新作用，并展望了未来AI在科研领域的进一步发展。",
+        "en": "AI is increasingly transforming the scientific modeling process, influencing both construction and interpretation. Jakob Macke, Daniel Gedon, and Stefan Wahl explore this shift in a guest post, highlighting AI's growing role in developing and understanding models. The article underscores AI's potential to streamline and enhance scientific modeling across various stages."
+      },
+      "summary": "本文探讨了人工智能如何开始改变科学建模过程，涵盖从模型构建到解释的各个环节。作者Jakob Macke、Daniel Gedon和Stefan Wahl分析了AI在科学建模中的应用及其影响，展示了AI在提升建模效率和准确性方面的潜力。文章强调了AI技术对传统科学方法的革新作用，并展望了未来AI在科研领域的进一步发展。"
+    },
+    {
+      "title": "The components of agent memory",
+      "link": "https://www.anthropic.com/research/components-of-agent-memory",
+      "pubDate": "Fri, 06 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-06T00:00:00.000Z",
+      "content": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
+      "contentSnippet": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
+      "creator": "",
+      "summaries": {
+        "zh": "文章标题：《智能体记忆的组成部分》\n\n文章内容摘要：\n为了从经验中学习，Claude 需要在知道下一步之前决定哪些信息值得记忆。“做梦”机制帮助其组织记忆并纠正错误。通过这种方式，Claude 可以更有效地积累和运用经验。",
+        "en": "Claude uses \"dreaming\" to organize memory and correct mistakes, enabling it to learn from experience. This process helps it decide what is worth remembering before planning future actions."
+      },
+      "summary": "文章标题：《智能体记忆的组成部分》\n\n文章内容摘要：\n为了从经验中学习，Claude 需要在知道下一步之前决定哪些信息值得记忆。“做梦”机制帮助其组织记忆并纠正错误。通过这种方式，Claude 可以更有效地积累和运用经验。"
+    },
+    {
+      "title": "AI for scientific discovery: How researchers use Claude",
+      "link": "https://www.anthropic.com/research/how-researchers-use-claude",
+      "pubDate": "Thu, 05 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-05T00:00:00.000Z",
+      "content": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
+      "contentSnippet": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
+      "creator": "",
+      "summaries": {
+        "zh": "本文通过隐私保护基础设施，研究了研究人员如何使用Claude、Claude Code和Claude Science进行科学探索。报告记录了这些工具在不同科学领域和研究任务中的使用差异，分析了导致这些差异的原因，并提出了AI加速科研的潜在应用场景。",
+        "en": "This report examines the scientific use of Claude, Claude Code, and Claude Science through privacy-preserving infrastructure. It analyzes usage variations across scientific fields and tasks, identifies factors behind these patterns, and outlines scenarios where AI can accelerate research. The study provides insights into how researchers leverage these AI tools in their work."
+      },
+      "summary": "本文通过隐私保护基础设施，研究了研究人员如何使用Claude、Claude Code和Claude Science进行科学探索。报告记录了这些工具在不同科学领域和研究任务中的使用差异，分析了导致这些差异的原因，并提出了AI加速科研的潜在应用场景。"
+    },
+    {
+      "title": "Investigating vault particles with Claude",
+      "link": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+      "pubDate": "Wed, 04 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-04T00:00:00.000Z",
+      "content": "We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.",
+      "contentSnippet": "We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.",
+      "creator": "",
+      "summaries": {
+        "zh": "本文介绍了Anthropic生物学研究实验室的一项发现：首次解析了原核细胞中的核糖体颗粒的三维结构。文章重点描述了Claude在研究各阶段中的协助作用。",
+        "en": "Anthropic's biology research lab has revealed the first 3D structure of a vault particle in prokaryotic cells. The study details how Claude, an AI tool, assisted throughout the research process. The findings contribute to understanding vault particles in these cells."
+      },
+      "summary": "本文介绍了Anthropic生物学研究实验室的一项发现：首次解析了原核细胞中的核糖体颗粒的三维结构。文章重点描述了Claude在研究各阶段中的协助作用。"
+    },
+    {
+      "title": "Progress on provable inference for large language models",
+      "link": "https://www.anthropic.com/research/provable-inference",
+      "pubDate": "Mon, 02 Nov 2026 00:00:00 +0000",
+      "isoDate": "2026-11-02T00:00:00.000Z",
+      "content": "We have made progress on a type of cryptographic proof known as a “zkSNARK.” In this post, we share some of that progress, primarily through a system we call FlashProve.",
+      "contentSnippet": "We have made progress on a type of cryptographic proof known as a “zkSNARK.” In this post, we share some of that progress, primarily through a system we call FlashProve.",
+      "creator": "",
+      "summaries": {
+        "zh": "大型语言模型的可证明推理研究取得进展。该领域致力于为模型输出提供数学证明，增强其可靠性和可信赖性。近期研究在逻辑推理、不确定性量化等方面取得突破，为解决模型黑箱问题提供了新方法。未来将进一步提升证明的效率和精度，推动AI系统的安全应用。",
+        "en": "The article discusses advancements in provable inference for large language models (LLMs). It highlights improvements in verifying the correctness and reliability of LLM outputs through formal methods. Key points include enhanced techniques for logical reasoning, error detection, and generalization. The progress aims to address challenges in deploying LLMs with guaranteed accuracy, supporting trustworthiness in critical applications. The article emphasizes the importance of formal verification in advancing LLM safety and efficiency."
+      },
+      "summary": "大型语言模型的可证明推理研究取得进展。该领域致力于为模型输出提供数学证明，增强其可靠性和可信赖性。近期研究在逻辑推理、不确定性量化等方面取得突破，为解决模型黑箱问题提供了新方法。未来将进一步提升证明的效率和精度，推动AI系统的安全应用。"
+    },
+    {
+      "title": "Early progress on accelerating drug development with Claude",
+      "link": "https://www.anthropic.com/research/early-progress-drug-development",
+      "pubDate": "Tue, 27 Oct 2026 00:00:00 +0000",
+      "isoDate": "2026-10-27T00:00:00.000Z",
+      "content": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+      "contentSnippet": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+      "creator": "",
+      "summaries": {
+        "zh": "近期，我们启动了一项加速药物研发的重大计划，与六家新药开发机构建立了深度研究合作。通过这些合作，科学家们正积极探索利用Claude技术推动药物开发进程。",
+        "en": "The initiative to accelerate drug development with Claude has shown early progress. Over recent months, scientists have conducted in-depth research collaborations with six organizations focused on creating new medicines."
+      },
+      "summary": "近期，我们启动了一项加速药物研发的重大计划，与六家新药开发机构建立了深度研究合作。通过这些合作，科学家们正积极探索利用Claude技术推动药物开发进程。"
+    },
+    {
+      "title": "How AI agents shape experts’ judgment calls",
+      "link": "https://www.anthropic.com/research/agents-judgment-calls",
+      "pubDate": "Tue, 27 Oct 2026 00:00:00 +0000",
+      "isoDate": "2026-10-27T00:00:00.000Z",
+      "content": "As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code. On each key decision, we randomly assigned which of two defensible options the agent would favor. Analysts mostly went with the agent’s side, and few named the agent as a reason afterward.",
+      "contentSnippet": "As AI does more of the hands-on work, the hope is that experts still make the judgment calls, meaning the decisions with more than one defensible answer. We tested this with 50 professional analysts who did a statistical analysis with Claude Code. On each key decision, we randomly assigned which of two defensible options the agent would favor. Analysts mostly went with the agent’s side, and few named the agent as a reason afterward.",
+      "creator": "",
+      "summaries": {
+        "zh": "AI代理在专业分析中影响专家判断。研究发现，50名分析师在使用Claude Code进行统计分析时，多数倾向于AI推荐的可选方案，但事后很少提及AI是决策原因。这表明AI虽辅助操作，但专家仍主导最终判断。",
+        "en": "AI agents are increasingly assisting experts in hands-on tasks while retaining their role in making judgment calls. A study involving 50 professional analysts using Claude Code found that experts often adopted the agent's preferred option for key decisions, though few attributed their choice to the agent afterward. This suggests AI influence on expert judgment, even as experts maintain decision-making authority."
+      },
+      "summary": "AI代理在专业分析中影响专家判断。研究发现，50名分析师在使用Claude Code进行统计分析时，多数倾向于AI推荐的可选方案，但事后很少提及AI是决策原因。这表明AI虽辅助操作，但专家仍主导最终判断。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T09:56:56.927Z"
+}

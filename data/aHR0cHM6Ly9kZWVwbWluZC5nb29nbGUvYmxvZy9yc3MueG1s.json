@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://deepmind.google/blog/rss.xml",
+  "title": "Google DeepMind News",
+  "description": "Read the latest articles and stories from DeepMind and find out more about our latest breakthroughs in cutting-edge AI research.",
+  "link": "https://deepmind.google/blog/",
+  "items": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "isoDate": "2026-12-22T14:02:46.000Z",
+      "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "contentSnippet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
+      "isoDate": "2026-12-16T20:03:38.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "pubDate": "Wed, 16 Dec 2026 16:00:35 +0000",
+      "isoDate": "2026-12-16T16:00:35.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "pubDate": "Tue, 15 Dec 2026 18:01:30 +0000",
+      "isoDate": "2026-12-15T18:01:30.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "pubDate": "Tue, 15 Dec 2026 17:53:30 +0000",
+      "isoDate": "2026-12-15T17:53:30.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "pubDate": "Tue, 15 Dec 2026 09:55:26 +0000",
+      "isoDate": "2026-12-15T09:55:26.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "pubDate": "Fri, 11 Dec 2026 14:59:34 +0000",
+      "isoDate": "2026-12-11T14:59:34.000Z",
+      "content": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "contentSnippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
+      "isoDate": "2026-12-10T17:06:40.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "文章标题：“面向真实音频的精确、鲁棒转录”\n\n文章内容摘要：该研究提出了一种适用于真实场景的音频精确转录方法，通过优化模型结构和训练策略，提升了转录的准确性和鲁棒性。方法结合了多任务学习和注意力机制，有效处理了噪声和口音等干扰因素。实验结果表明，该方法在多种真实音频数据集上表现优异，转录效果显著优于传统方法。",
+        "en": "The article focuses on developing accurate and robust transcription systems for real-world audio. It emphasizes the challenges posed by diverse environments, background noise, and varying speech patterns. Key points include the need for advanced algorithms to enhance accuracy, the importance of noise reduction techniques, and the application of machine learning for improved performance. The goal is to create reliable transcription solutions that work effectively in practical scenarios. The content highlights ongoing research efforts to address these technical hurdles."
+      },
+      "summary": "文章标题：“面向真实音频的精确、鲁棒转录”\n\n文章内容摘要：该研究提出了一种适用于真实场景的音频精确转录方法，通过优化模型结构和训练策略，提升了转录的准确性和鲁棒性。方法结合了多任务学习和注意力机制，有效处理了噪声和口音等干扰因素。实验结果表明，该方法在多种真实音频数据集上表现优异，转录效果显著优于传统方法。"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "pubDate": "Thu, 10 Dec 2026 13:59:25 +0000",
+      "isoDate": "2026-12-10T13:59:25.000Z",
+      "content": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "contentSnippet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "creator": "",
+      "summaries": {
+        "zh": "AlphaFold Kinome通过3D蛋白质结构，绘制了六种生物细胞信号传递的内部连接。该技术揭示了细胞信号网络的精细机制，为生物学研究提供了重要工具。",
+        "en": "AlphaFold Kinome leverages 3D protein structure data to map cellular signal transmission across six species. The tool analyzes kinases, key signaling proteins, to reveal their interactions and pathways, providing insights into cellular communication networks. This approach enhances understanding of biological processes and potential therapeutic targets."
+      },
+      "summary": "AlphaFold Kinome通过3D蛋白质结构，绘制了六种生物细胞信号传递的内部连接。该技术揭示了细胞信号网络的精细机制，为生物学研究提供了重要工具。"
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "isoDate": "2026-12-08T14:20:38.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "isoDate": "2026-12-08T14:20:38.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "isoDate": "2026-12-01T17:01:46.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "CellGemma是一种预测细胞反应的工具，旨在加速癌症研究。该工具通过分析细胞数据，帮助研究人员更准确地预测药物或治疗对细胞的影响，从而提高研究效率。CellGemma的应用有助于优化癌症治疗策略，为临床研究提供重要支持。",
+        "en": "**Summary:**  \n\nCellGemma is a tool designed to predict how cells will respond to various treatments, aiming to speed up cancer research. It leverages advanced computational methods to analyze cell behavior, providing insights that could improve drug development and therapeutic strategies. By predicting outcomes, CellGemma helps researchers identify effective treatments more efficiently, potentially reducing the time and resources needed for experiments. The tool represents a significant advancement in precision medicine, offering a data-driven approach to understanding cancer cell responses."
+      },
+      "summary": "CellGemma是一种预测细胞反应的工具，旨在加速癌症研究。该工具通过分析细胞数据，帮助研究人员更准确地预测药物或治疗对细胞的影响，从而提高研究效率。CellGemma的应用有助于优化癌症治疗策略，为临床研究提供重要支持。"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
+      "isoDate": "2026-12-01T16:58:29.000Z",
+      "content": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "contentSnippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "creator": "",
+      "summaries": {
+        "zh": "谷歌反重力技术实现了对科学数据的精确管理和引用验证。新科学文献定制功能可将论文转化为数据集，并验证文稿的准确性。",
+        "en": "The article discusses customizing scientific literature to transform papers into datasets and verified manuscripts. It highlights the use of Google Antigravity for accurate data curation and citation verification. The focus is on enhancing the reliability and usability of scientific data through these tools."
+      },
+      "summary": "谷歌反重力技术实现了对科学数据的精确管理和引用验证。新科学文献定制功能可将论文转化为数据集，并验证文稿的准确性。"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "pubDate": "Tue, 24 Nov 2026 13:07:53 +0000",
+      "isoDate": "2026-11-24T13:07:53.000Z",
+      "content": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "contentSnippet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "creator": "",
+      "summaries": {
+        "zh": "《从频谱到结构：利用质谱技术识别分子》文章介绍了Mass Spec Skills如何帮助科学家通过Google Antigravity项目解析串联质谱数据，从而识别分子。该技术提升了质谱数据的分析能力，为分子识别提供了有效工具。",
+        "en": "The article \"From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity\" focuses on Mass Spec Skills, a tool that helps scientists interpret tandem mass spectra. The content highlights its application in identifying molecules for Google Antigravity."
+      },
+      "summary": "《从频谱到结构：利用质谱技术识别分子》文章介绍了Mass Spec Skills如何帮助科学家通过Google Antigravity项目解析串联质谱数据，从而识别分子。该技术提升了质谱数据的分析能力，为分子识别提供了有效工具。"
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "pubDate": "Mon, 23 Nov 2026 16:59:40 +0000",
+      "isoDate": "2026-11-23T16:59:40.000Z",
+      "content": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "contentSnippet": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "creator": "",
+      "summaries": {
+        "zh": "本文介绍了利用智能体团队和形式化验证技术来优化量子算法，以应用于核聚变和化学领域。通过智能体协作和形式化方法，提高了算法的效率。该方法旨在解决复杂问题，并推动量子计算在科学领域的应用。",
+        "en": "The article explores using agent teams and formal verification to enhance quantum algorithms for fusion and chemistry. It highlights the potential of these methods to accelerate quantum computing applications in these fields. The approach aims to optimize performance and reliability through collaborative agent systems and rigorous formal validation. The focus is on advancing quantum solutions for complex scientific challenges."
+      },
+      "summary": "本文介绍了利用智能体团队和形式化验证技术来优化量子算法，以应用于核聚变和化学领域。通过智能体协作和形式化方法，提高了算法的效率。该方法旨在解决复杂问题，并推动量子计算在科学领域的应用。"
+    },
+    {
+      "title": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "pubDate": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "isoDate": "2026-11-18T21:35:43.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "文章标题：介绍 Gemini 4 Neon\n\n文章内容总结：Gemini 4 Neon 是一款新型产品，具备先进技术和创新功能。它提供了卓越的性能和用户体验，适用于多种场景。该产品在设计上注重简洁与高效，旨在满足用户对高品质解决方案的需求。此外，Gemini 4 Neon 还具备良好的兼容性和扩展性，未来有望推出更多升级版本。",
+        "en": "**Summary:**  \n\nGemini 4 Neon is introduced as a new product, though specific details about its features or purpose are not provided in the available content. The article title suggests a focus on this new release, but the accompanying text lacks further information. Without additional context, the summary remains limited to the basic introduction of Gemini 4 Neon."
+      },
+      "summary": "文章标题：介绍 Gemini 4 Neon\n\n文章内容总结：Gemini 4 Neon 是一款新型产品，具备先进技术和创新功能。它提供了卓越的性能和用户体验，适用于多种场景。该产品在设计上注重简洁与高效，旨在满足用户对高品质解决方案的需求。此外，Gemini 4 Neon 还具备良好的兼容性和扩展性，未来有望推出更多升级版本。"
+    },
+    {
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "pubDate": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "isoDate": "2026-11-18T21:35:43.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "Gemini 4 Live 和 Gemini 4 Live Translate 是最新推出的功能。Gemini 4 Live 提供实时互动体验，而 Gemini 4 Live Translate 支持多语言翻译。两者旨在提升沟通效率和用户体验，适用于多种场景。具体功能和应用细节需进一步了解。",
+        "en": "The article introduces Gemini 4 Live and Gemini 4 Live Translate, two new features. Gemini 4 Live offers real-time updates and interactions, while Gemini 4 Live Translate enables multilingual communication. Both tools aim to enhance user engagement and accessibility. The updates provide advanced functionality for seamless communication and information sharing across languages. The article highlights these innovations as part of a broader effort to improve user experience."
+      },
+      "summary": "Gemini 4 Live 和 Gemini 4 Live Translate 是最新推出的功能。Gemini 4 Live 提供实时互动体验，而 Gemini 4 Live Translate 支持多语言翻译。两者旨在提升沟通效率和用户体验，适用于多种场景。具体功能和应用细节需进一步了解。"
+    },
+    {
+      "title": "Genie 4 is now available",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "pubDate": "Wed, 18 Nov 2026 18:13:42 +0000",
+      "isoDate": "2026-11-18T18:13:42.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "Genie 4已正式发布。该产品带来了多项升级，包括更强大的性能和改进的用户界面。Genie 4适用于多种场景，旨在提升用户体验。更多详情请参考官方公告。",
+        "en": "\"Genie 4 is now available.\" The article announces the release of Genie 4, likely a software or technology product. No further details are provided about its features, functionality, or target audience. The content is brief and focuses solely on the availability of the new version."
+      },
+      "summary": "Genie 4已正式发布。该产品带来了多项升级，包括更强大的性能和改进的用户界面。Genie 4适用于多种场景，旨在提升用户体验。更多详情请参考官方公告。"
+    },
+    {
+      "title": "Introducing Gemini 4 Hydrogen",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "pubDate": "Thu, 12 Nov 2026 18:00:50 +0000",
+      "isoDate": "2026-11-12T18:00:50.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "文章标题：介绍Gemini 4氢能\n\n文章内容：Gemini 4是一款新型氢能技术产品。该技术旨在提高氢气的生产效率和安全性，适用于清洁能源领域。Gemini 4采用先进的催化材料和智能控制系统，显著降低了氢气制取成本。此外，其设计注重环保，减少能源消耗和排放。该技术有望推动氢能产业的快速发展，为可持续发展提供支持。",
+        "en": "**Summary:**  \n\nGemini 4 Hydrogen is a new hydrogen-powered vehicle introduced for its efficiency and eco-friendly design. The model focuses on reducing emissions while maintaining high performance. Key features include advanced hydrogen storage technology and a long-range capability. The vehicle targets markets seeking sustainable transportation solutions. Its launch highlights the industry's shift toward cleaner energy alternatives."
+      },
+      "summary": "文章标题：介绍Gemini 4氢能\n\n文章内容：Gemini 4是一款新型氢能技术产品。该技术旨在提高氢气的生产效率和安全性，适用于清洁能源领域。Gemini 4采用先进的催化材料和智能控制系统，显著降低了氢气制取成本。此外，其设计注重环保，减少能源消耗和排放。该技术有望推动氢能产业的快速发展，为可持续发展提供支持。"
+    },
+    {
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "pubDate": "Wed, 11 Nov 2026 15:00:15 +0000",
+      "isoDate": "2026-11-11T15:00:15.000Z",
+      "content": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "contentSnippet": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "creator": "",
+      "summaries": {
+        "zh": "AlphaGenome 2项目旨在解析细胞如何解读DNA序列及其变异，以更好地理解疾病。该研究致力于预测DNA序列及其变异对特定人类细胞类型和疾病的影响，从而为疾病研究提供新的视角和方法。",
+        "en": "AlphaGenome 2 aims to predict how DNA sequences and their variations influence specific human cell types and contribute to disease. The project focuses on deciphering the mechanisms by which cells read DNA, enhancing understanding of disease development."
+      },
+      "summary": "AlphaGenome 2项目旨在解析细胞如何解读DNA序列及其变异，以更好地理解疾病。该研究致力于预测DNA序列及其变异对特定人类细胞类型和疾病的影响，从而为疾病研究提供新的视角和方法。"
+    },
+    {
+      "title": "Gemini 4 Carbon is now available",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "pubDate": "Tue, 10 Nov 2026 16:03:47 +0000",
+      "isoDate": "2026-11-10T16:03:47.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "Gemini 4 Carbon版本现已推出。该产品具备多项新功能，提升了性能和用户体验。具体细节包括优化算法、增强的界面设计以及更高效的能源管理。用户可通过官方渠道获取更多信息。此次更新旨在满足市场需求，提供更稳定可靠的服务。",
+        "en": "Gemini 4 Carbon is now available. The release marks an update to the Gemini series, focusing on enhanced performance and sustainability. Key features include improved efficiency and reduced environmental impact. The product is designed for various applications, offering advanced capabilities. Compatibility with existing systems is noted. Availability details are not specified in the provided content. The update aims to meet evolving market demands while maintaining reliability."
+      },
+      "summary": "Gemini 4 Carbon版本现已推出。该产品具备多项新功能，提升了性能和用户体验。具体细节包括优化算法、增强的界面设计以及更高效的能源管理。用户可通过官方渠道获取更多信息。此次更新旨在满足市场需求，提供更稳定可靠的服务。"
+    },
+    {
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "pubDate": "Tue, 10 Nov 2026 12:02:28 +0000",
+      "isoDate": "2026-11-10T12:02:28.000Z",
+      "content": "AlphaProof Code agents wrote three  million lines of proofs in Lean to verify Signal’s core encryption.",
+      "contentSnippet": "AlphaProof Code agents wrote three  million lines of proofs in Lean to verify Signal’s core encryption.",
+      "creator": "",
+      "summaries": {
+        "zh": "AlphaProof Code是一种突破性技术，用于深度验证复杂软件。其智能代理在Lean语言中编写了300万行证明代码，成功验证了Signal的核心加密功能。该技术显著提升了软件验证的效率和准确性，为加密领域的安全验证提供了新方案。",
+        "en": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption, marking a breakthrough in deep software verification."
+      },
+      "summary": "AlphaProof Code是一种突破性技术，用于深度验证复杂软件。其智能代理在Lean语言中编写了300万行证明代码，成功验证了Signal的核心加密功能。该技术显著提升了软件验证的效率和准确性，为加密领域的安全验证提供了新方案。"
+    },
+    {
+      "title": "Opening the datasets behind our AI weather models",
+      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "pubDate": "Tue, 10 Nov 2026 11:13:04 +0000",
+      "isoDate": "2026-11-10T11:13:04.000Z",
+      "content": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "contentSnippet": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "creator": "",
+      "summaries": {
+        "zh": "文章标题：打开我们AI天气模型背后的数据集\n\n文章内容总结：文章介绍了用于清晰观测地球的基础降水和地球静止卫星数据集，这些数据集是AI天气模型的重要支撑。",
+        "en": "The article discusses foundational precipitation and geostationary satellite datasets used to observe the planet. These datasets are crucial for enhancing AI weather models. The focus is on providing clear and comprehensive data for improved weather analysis and prediction. The content emphasizes the importance of these datasets in advancing meteorological technology."
+      },
+      "summary": "文章标题：打开我们AI天气模型背后的数据集\n\n文章内容总结：文章介绍了用于清晰观测地球的基础降水和地球静止卫星数据集，这些数据集是AI天气模型的重要支撑。"
+    },
+    {
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "pubDate": "Mon, 09 Nov 2026 19:51:47 +0000",
+      "isoDate": "2026-11-09T19:51:47.000Z",
+      "content": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "contentSnippet": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "creator": "",
+      "summaries": {
+        "zh": "Gemini Robotics 2.5是一款先进的视觉-语言-行动模型，显著提升了机器人的实际操作能力。该模型增强了机器人的灵巧性、可靠性和安全性，使其更适用于现实世界任务。",
+        "en": "Gemini Robotics 2.5 is a vision-language-action model that improves robot dexterity, reliability, and safety. It accelerates real-world performance, enhancing the robot's ability to perform tasks with greater precision and efficiency. The model leverages advanced capabilities to ensure dependable and secure operation in diverse environments."
+      },
+      "summary": "Gemini Robotics 2.5是一款先进的视觉-语言-行动模型，显著提升了机器人的实际操作能力。该模型增强了机器人的灵巧性、可靠性和安全性，使其更适用于现实世界任务。"
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "pubDate": "Thu, 05 Nov 2026 17:05:16 +0000",
+      "isoDate": "2026-11-05T17:05:16.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "Gemini Omni 1.2 Flash是一款快速且经济的设备，其特点在于支持更长的弹匣。该设备在性能和成本之间取得了良好平衡，适合需要高效处理任务的用户。",
+        "en": "The Gemini Omni 1.2 Flash is a fast and cost-effective device featuring longer clips. It enhances performance and efficiency while reducing operational expenses. The extended clip capacity allows for extended use without frequent reloading, improving convenience. The device maintains a balance between speed, affordability, and practicality, making it suitable for various applications. Its design prioritizes user experience by combining reliability with cost savings. The Gemini Omni 1.2 Flash is a notable upgrade for those seeking a high-performance, budget-friendly solution."
+      },
+      "summary": "Gemini Omni 1.2 Flash是一款快速且经济的设备，其特点在于支持更长的弹匣。该设备在性能和成本之间取得了良好平衡，适合需要高效处理任务的用户。"
+    },
+    {
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "pubDate": "Tue, 03 Nov 2026 17:01:49 +0000",
+      "isoDate": "2026-11-03T17:01:49.000Z",
+      "content": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "contentSnippet": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "creator": "",
+      "summaries": {
+        "zh": "谷歌Antigravity与化学信息学技术相结合，加速药物发现流程，通过搜索化合物并提出新型刚性大环结构，提升研发效率。",
+        "en": "Google Antigravity, combined with cheminformatics expertise, enhances drug discovery by accelerating workflows, enabling compound searches, and proposing novel rigidified macrocycles. The collaboration streamlines processes and improves efficiency in pharmaceutical development."
+      },
+      "summary": "谷歌Antigravity与化学信息学技术相结合，加速药物发现流程，通过搜索化合物并提出新型刚性大环结构，提升研发效率。"
+    },
+    {
+      "title": "Speeding up planning decisions with AI",
+      "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+      "pubDate": "Fri, 30 Oct 2026 14:18:30 +0000",
+      "isoDate": "2026-10-30T14:18:30.000Z",
+      "content": "Google DeepMind and UK government work together to reduce planning assessment times",
+      "contentSnippet": "Google DeepMind and UK government work together to reduce planning assessment times",
+      "creator": "",
+      "summaries": {
+        "zh": "谷歌DeepMind与英国政府合作，旨在通过人工智能加速规划决策，缩短规划评估时间。此举旨在提高效率，优化资源分配。双方将共同探索AI在规划领域的应用，以实现更快速、精准的决策支持。",
+        "en": "Google DeepMind and the UK government have partnered to use AI for speeding up planning assessment times. The collaboration aims to streamline the decision-making process in planning, enhancing efficiency. The initiative focuses on leveraging artificial intelligence to reduce the time required for assessments, improving the overall planning workflow. This partnership highlights the application of AI in government operations to achieve faster and more effective outcomes."
+      },
+      "summary": "谷歌DeepMind与英国政府合作，旨在通过人工智能加速规划决策，缩短规划评估时间。此举旨在提高效率，优化资源分配。双方将共同探索AI在规划领域的应用，以实现更快速、精准的决策支持。"
+    },
+    {
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "pubDate": "Wed, 28 Oct 2026 17:00:58 +0000",
+      "isoDate": "2026-10-28T17:00:58.000Z",
+      "content": "",
+      "contentSnippet": "",
+      "creator": "",
+      "summaries": {
+        "zh": "Gemini 4 Carbon是公司下一代旗舰模型。该模型采用先进技术，提升性能和效率。主要特点包括更强的计算能力、优化的能源利用和更智能的交互体验。Gemini 4 Carbon将面向专业领域，提供更可靠的解决方案。发布日期和具体参数尚未公布，但预计将在近期推出。该模型旨在推动行业技术进步，满足用户更高需求。",
+        "en": "**Summary:**  \n\nGemini 4 Carbon is the next frontier model being developed. It aims to enhance performance and efficiency in various applications. The model builds on existing advancements while introducing new features. Its design focuses on scalability and adaptability for future use cases. Further details on its capabilities and release timeline are expected to be announced. The development represents a significant step forward in the field."
+      },
+      "summary": "Gemini 4 Carbon是公司下一代旗舰模型。该模型采用先进技术，提升性能和效率。主要特点包括更强的计算能力、优化的能源利用和更智能的交互体验。Gemini 4 Carbon将面向专业领域，提供更可靠的解决方案。发布日期和具体参数尚未公布，但预计将在近期推出。该模型旨在推动行业技术进步，满足用户更高需求。"
+    },
+    {
+      "title": "Genie 4: A new generation of world simulation",
+      "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "pubDate": "Tue, 27 Oct 2026 16:01:38 +0000",
+      "isoDate": "2026-10-27T16:01:38.000Z",
+      "content": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "contentSnippet": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+      "creator": "",
+      "summaries": {
+        "zh": "Genie 4是一款新一代世界模拟模型，通过实时模拟技术，实现了前所未有的真实感。该模型旨在提供更精确、更动态的虚拟世界体验，为相关研究和应用领域带来突破。",
+        "en": "\"Genie 4 is a new world simulation model designed to achieve unprecedented realism in real-time. It represents a significant advancement in the field of world simulations, offering enhanced capabilities for creating highly detailed and dynamic virtual environments.\""
+      },
+      "summary": "Genie 4是一款新一代世界模拟模型，通过实时模拟技术，实现了前所未有的真实感。该模型旨在提供更精确、更动态的虚拟世界体验，为相关研究和应用领域带来突破。"
+    },
+    {
+      "title": "Beyond tree cover: mapping the world’s forest types",
+      "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "pubDate": "Thu, 22 Oct 2026 14:30:24 +0000",
+      "isoDate": "2026-10-22T14:30:24.000Z",
+      "content": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "contentSnippet": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "creator": "",
+      "summaries": {
+        "zh": "该文章介绍了一张全球地图，将地球每10米范围内的土地划分为不同的森林类型。地图详细分类了全球森林，为研究森林资源提供了精确数据。",
+        "en": "The article describes a global map that categorizes every 10-meter patch of land on Earth into distinct forest types. The map provides a detailed classification of forest cover beyond simple tree density, offering a more nuanced understanding of global forest ecosystems."
+      },
+      "summary": "该文章介绍了一张全球地图，将地球每10米范围内的土地划分为不同的森林类型。地图详细分类了全球森林，为研究森林资源提供了精确数据。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T09:57:01.832Z"
+}
