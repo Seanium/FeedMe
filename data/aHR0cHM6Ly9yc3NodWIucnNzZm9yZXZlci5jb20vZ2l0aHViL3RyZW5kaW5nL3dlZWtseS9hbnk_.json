@@ -1,0 +1,191 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3618dabb0d0d8c620df7a63451d40e9fa641dc3d2ecbe936c8b599154e3d40fc/0x0funky/agent-sprite-forge\" referrerpolicy=\"no-referrer\"><br>Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.<br><br>Language: Python<br>Stars: 16937<br>Forks: 1366",
+      "contentSnippet": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.\nLanguage: Python\nStars: 16937\nForks: 1366",
+      "creator": "0x0funky",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Thysrael/Horizon",
+      "link": "https://github.com/Thysrael/Horizon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/73b8cd36b729a8b53788ff819f85a6a818da3801e2e1773849425053c4071cd4/Thysrael/Horizon\" referrerpolicy=\"no-referrer\"><br>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达<br><br>Language: Python<br>Stars: 25394<br>Forks: 3252",
+      "contentSnippet": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\nLanguage: Python\nStars: 25394\nForks: 3252",
+      "creator": "Thysrael",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "link": "https://github.com/opendatalab/MinerU",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c\" referrerpolicy=\"no-referrer\"><br>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.<br><br>Language: Python<br>Stars: 91142<br>Forks: 7312",
+      "contentSnippet": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\nLanguage: Python\nStars: 91142\nForks: 7312",
+      "creator": "opendatalab",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/997390194/8e122245-829a-4f9e-b1be-65771b4a5e38\" referrerpolicy=\"no-referrer\"><br>Autonomous Hacking Agent for Red Team<br><br>Language: Python<br>Stars: 34702<br>Forks: 6134",
+      "contentSnippet": "Autonomous Hacking Agent for Red Team\nLanguage: Python\nStars: 34702\nForks: 6134",
+      "creator": "BitterSecurity",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959\" referrerpolicy=\"no-referrer\"><br>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.<br><br>Language: Python<br>Stars: 18718<br>Forks: 1713",
+      "contentSnippet": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\nLanguage: Python\nStars: 18718\nForks: 1713",
+      "creator": "kalil0321",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "link": "https://github.com/shinyobjectz/raea",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2\" referrerpolicy=\"no-referrer\"><br>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.<br><br>Language: TypeScript<br>Stars: 10501<br>Forks: 745",
+      "contentSnippet": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\nLanguage: TypeScript\nStars: 10501\nForks: 745",
+      "creator": "shinyobjectz",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Panniantong/Agent-Reach",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/e013855a75d9020b74884159aa6699fa3cf34486b4912ce029372ad1dfc982b3/Panniantong/Agent-Reach\" referrerpolicy=\"no-referrer\"><br>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.<br><br>Language: Python<br>Stars: 132430<br>Forks: 11895",
+      "contentSnippet": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\nLanguage: Python\nStars: 132430\nForks: 11895",
+      "creator": "Panniantong",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "anhao/ai-pose-gallery-zh",
+      "link": "https://github.com/anhao/ai-pose-gallery-zh",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/01e0b59e18c6c9be048c5a3acae0d8daaaf820591e8dee720e14fe9cd3ba1b2e/anhao/ai-pose-gallery-zh\" referrerpolicy=\"no-referrer\"><br>Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)<br><br>Language: TypeScript<br>Stars: 14111<br>Forks: 3517",
+      "contentSnippet": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)\nLanguage: TypeScript\nStars: 14111\nForks: 3517",
+      "creator": "anhao",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "sergebulaev/linkedin-skills",
+      "link": "https://github.com/sergebulaev/linkedin-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1210670063/eb04efa1-74b3-4b55-b380-d5fc2a858979\" referrerpolicy=\"no-referrer\"><br>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.<br><br>Language: Python<br>Stars: 10032<br>Forks: 1251",
+      "contentSnippet": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\nLanguage: Python\nStars: 10032\nForks: 1251",
+      "creator": "sergebulaev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "OpenBMB/VoxCPM",
+      "link": "https://github.com/OpenBMB/VoxCPM",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/85cad80a51cbd2919338e408b23cefbdb5ca8a93a1984cbe3201666431da4073/OpenBMB/VoxCPM\" referrerpolicy=\"no-referrer\"><br>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning<br><br>Language: Python<br>Stars: 47352<br>Forks: 5343",
+      "contentSnippet": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning\nLanguage: Python\nStars: 47352\nForks: 5343",
+      "creator": "OpenBMB",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "bytedance/deer-flow",
+      "link": "https://github.com/bytedance/deer-flow",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/56218712c5ca21626c326045ae118eb68fe9bf59d7756133f1be7c364bbb4efc/bytedance/deer-flow\" referrerpolicy=\"no-referrer\"><br>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.<br><br>Language: Python<br>Stars: 88715<br>Forks: 12724",
+      "contentSnippet": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.\nLanguage: Python\nStars: 88715\nForks: 12724",
+      "creator": "bytedance",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "NVIDIA/warp",
+      "link": "https://github.com/NVIDIA/warp",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/914f4e236728bff76ef48fbc59337a1013ed9ba5195dd2d93033bc4e16774b9d/NVIDIA/warp\" referrerpolicy=\"no-referrer\"><br>A Python framework for GPU-accelerated simulation, robotics, and machine learning.<br><br>Language: Python<br>Stars: 9124<br>Forks: 906",
+      "contentSnippet": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.\nLanguage: Python\nStars: 9124\nForks: 906",
+      "creator": "NVIDIA",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "soxoj/maigret",
+      "link": "https://github.com/soxoj/maigret",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db\" referrerpolicy=\"no-referrer\"><br>🕵️‍♂️ Collect a dossier on a person by username from 30K websites<br><br>Language: Python<br>Stars: 44075<br>Forks: 3649",
+      "contentSnippet": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\nLanguage: Python\nStars: 44075\nForks: 3649",
+      "creator": "soxoj",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2027-01-02T11:29:18.358Z"
+}

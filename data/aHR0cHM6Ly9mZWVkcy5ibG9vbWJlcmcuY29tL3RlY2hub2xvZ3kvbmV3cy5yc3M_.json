@@ -1,0 +1,65 @@
+{
+  "sourceUrl": "https://feeds.bloomberg.com/technology/news.rss",
+  "title": "Bloomberg Technology",
+  "description": "Bloomberg Technology",
+  "link": "http://bloomberg.com/technology/",
+  "items": [
+    {
+      "title": "China Tightens Oversight of Mini-App Commerce Platforms",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/china-tightens-oversight-of-mini-app-commerce-platforms",
+      "pubDate": "Sat, 02 Jan 2027 08:21:01 GMT",
+      "isoDate": "2027-01-02T08:21:01.000Z",
+      "content": "China has issued new compliance guidelines for mini-app commerce platforms, requiring operators to strengthen merchant verification, transaction monitoring and consumer protection.",
+      "contentSnippet": "China has issued new compliance guidelines for mini-app commerce platforms, requiring operators to strengthen merchant verification, transaction monitoring and consumer protection.",
+      "creator": "Bloomberg News",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "pubDate": "Fri, 01 Jan 2027 20:12:38 GMT",
+      "isoDate": "2027-01-01T20:12:38.000Z",
+      "content": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+      "contentSnippet": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+      "creator": "Ava Benny-Morrison",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+      "pubDate": "Fri, 01 Jan 2027 17:38:20 GMT",
+      "isoDate": "2027-01-01T17:38:20.000Z",
+      "content": "Democratic Representative Hakeem Jeffries, who’s poised to become speaker of the US House, called on artificial intelligence companies to pause the development of advanced models, the Financial Times reported.",
+      "contentSnippet": "Democratic Representative Hakeem Jeffries, who’s poised to become speaker of the US House, called on artificial intelligence companies to pause the development of advanced models, the Financial Times reported.",
+      "creator": "Ava Benny-Morrison",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
+      "pubDate": "Fri, 01 Jan 2027 11:47:01 GMT",
+      "isoDate": "2027-01-01T11:47:01.000Z",
+      "content": "It was a fast-moving year for agentic AI development. In December, OpenAI rolled out Skydive, which allows you to control your computer with your voice.\n\nPanic World co-host Ryan Broderick Ryan Broderick and longtime technology journalist Katie Notopoulos join Max Chafkin on the Everybody’s Business podcast to look back on 2026 and discuss all the best and the worst of the year. (Source: Bloomberg)",
+      "contentSnippet": "It was a fast-moving year for agentic AI development. In December, OpenAI rolled out Skydive, which allows you to control your computer with your voice.\n\nPanic World co-host Ryan Broderick Ryan Broderick and longtime technology journalist Katie Notopoulos join Max Chafkin on the Everybody’s Business podcast to look back on 2026 and discuss all the best and the worst of the year. (Source: Bloomberg)",
+      "creator": "",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2027-01-02T11:29:05.685Z"
+}

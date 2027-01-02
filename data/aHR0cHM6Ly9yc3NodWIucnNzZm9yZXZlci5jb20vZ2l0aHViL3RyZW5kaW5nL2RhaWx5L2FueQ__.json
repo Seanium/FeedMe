@@ -1,0 +1,219 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/94737cbb3f25050671d1ea8d4e68328df50329f1ee6cfe3dc13b594dffad3fe2/physicsdolphin/nv-uefi-unlocker\" referrerpolicy=\"no-referrer\"><br>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 10 Series.<br><br>Language: Rust<br>Stars: 10345<br>Forks: 685",
+      "contentSnippet": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.\nLanguage: Rust\nStars: 10345\nForks: 685",
+      "creator": "physicsdolphin",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "soxoj/maigret",
+      "link": "https://github.com/soxoj/maigret",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db\" referrerpolicy=\"no-referrer\"><br>🕵️‍♂️ Collect a dossier on a person by username from 30K websites<br><br>Language: Python<br>Stars: 44075<br>Forks: 3649",
+      "contentSnippet": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\nLanguage: Python\nStars: 44075\nForks: 3649",
+      "creator": "soxoj",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "NVIDIA/SkillEvaluator",
+      "link": "https://github.com/NVIDIA/SkillEvaluator",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/538ef79f9f9720d6dc1bcdc562295993fb3b67a64d131e65c36c025d22a21dec/NVIDIA/SkillEvaluator\" referrerpolicy=\"no-referrer\"><br>Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.<br><br>Language: Python<br>Stars: 6178<br>Forks: 535",
+      "contentSnippet": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.\nLanguage: Python\nStars: 6178\nForks: 535",
+      "creator": "NVIDIA",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b\" referrerpolicy=\"no-referrer\"><br>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.<br><br>Language: TypeScript<br>Stars: 228828<br>Forks: 11951",
+      "contentSnippet": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\nLanguage: TypeScript\nStars: 228828\nForks: 11951",
+      "creator": "firecrawl",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "hatchet-dev/hatchet",
+      "link": "https://github.com/hatchet-dev/hatchet",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/aaee50b7e1b44c6b95fc35f6c78fe6cddf8b8765eedc7179053cc61963115045/hatchet-dev/hatchet\" referrerpolicy=\"no-referrer\"><br>🪓 An orchestration engine for background tasks, AI agents, and durable workflows<br><br>Language: Go<br>Stars: 9290<br>Forks: 631",
+      "contentSnippet": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows\nLanguage: Go\nStars: 9290\nForks: 631",
+      "creator": "hatchet-dev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/7050fd5a75f73333d37b25257130f7a3ea5400bd1c727fb63e396b6e284120f6/mattpocock/skills\" referrerpolicy=\"no-referrer\"><br>Skills for Real Engineers. Straight from my .agents directory.<br><br>Language: Shell<br>Stars: 365515<br>Forks: 30893",
+      "contentSnippet": "Skills for Real Engineers. Straight from my .agents directory.\nLanguage: Shell\nStars: 365515\nForks: 30893",
+      "creator": "mattpocock",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "link": "https://github.com/shinyobjectz/raea",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2\" referrerpolicy=\"no-referrer\"><br>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.<br><br>Language: TypeScript<br>Stars: 10498<br>Forks: 745",
+      "contentSnippet": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\nLanguage: TypeScript\nStars: 10498\nForks: 745",
+      "creator": "shinyobjectz",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "LadybirdBrowser/ladybird",
+      "link": "https://github.com/LadybirdBrowser/ladybird",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/a3e06d83d2f949e5c8d845ea4857f9e30faa9de184068156744866afc54a49ef/LadybirdBrowser/ladybird\" referrerpolicy=\"no-referrer\"><br>Truly independent web browser<br><br>Language: Rust<br>Stars: 73772<br>Forks: 3565",
+      "contentSnippet": "Truly independent web browser\nLanguage: Rust\nStars: 73772\nForks: 3565",
+      "creator": "LadybirdBrowser",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "AlexsJones/llmfit",
+      "link": "https://github.com/AlexsJones/llmfit",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ff02bd04d2c85a29213ca369f0947dc77ba7ae7154bf320c400699d1bf3d6fa6/AlexsJones/llmfit\" referrerpolicy=\"no-referrer\"><br>Hundreds of models &amp; providers. One command to find what runs on your hardware.<br><br>Language: Rust<br>Stars: 42639<br>Forks: 2819",
+      "contentSnippet": "Hundreds of models & providers. One command to find what runs on your hardware.\nLanguage: Rust\nStars: 42639\nForks: 2819",
+      "creator": "AlexsJones",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "anefzaoui/misterdownloadmanager",
+      "link": "https://github.com/anefzaoui/misterdownloadmanager",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1437814166/d7475d2f-0a7c-4842-812f-27b72e1d77f3\" referrerpolicy=\"no-referrer\"><br>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux<br><br>Language: Rust<br>Stars: 29214<br>Forks: 2364",
+      "contentSnippet": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux\nLanguage: Rust\nStars: 29214\nForks: 2364",
+      "creator": "anefzaoui",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "storytold/craft-anything",
+      "link": "https://github.com/storytold/craft-anything",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/57941d776a6cf07c82d13bca52eaadf85fad48cf4f86c3d27ce1702c2eed483b/storytold/craft-anything\" referrerpolicy=\"no-referrer\"><br>Craft Anything: understand how any software works, and craft your own.<br><br>Language: Rust<br>Stars: 58815<br>Forks: 11367",
+      "contentSnippet": "Craft Anything: understand how any software works, and craft your own.\nLanguage: Rust\nStars: 58815\nForks: 11367",
+      "creator": "storytold",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "stanfordnlp/dspy",
+      "link": "https://github.com/stanfordnlp/dspy",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/208f6b36fc412ff1bb84ef86969f0fe9dcba67dafbd63384db3c12ef1cb62e93/stanfordnlp/dspy\" referrerpolicy=\"no-referrer\"><br>DSPy: The framework for programming—not prompting—language models<br><br>Language: Python<br>Stars: 40211<br>Forks: 3730",
+      "contentSnippet": "DSPy: The framework for programming—not prompting—language models\nLanguage: Python\nStars: 40211\nForks: 3730",
+      "creator": "stanfordnlp",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "monicahq/monica",
+      "link": "https://github.com/monicahq/monica",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/82238168/57d16680-5333-11ea-9c6f-b1f2e7f8b45c\" referrerpolicy=\"no-referrer\"><br>Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.<br><br>Language: PHP<br>Stars: 26596<br>Forks: 2729",
+      "contentSnippet": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.\nLanguage: PHP\nStars: 26596\nForks: 2729",
+      "creator": "monicahq",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "t8y2/motty",
+      "link": "https://github.com/t8y2/motty",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/836d16f7e3b4aa0b72ad3e11bb848606609c224055c0328b29e443297fdc8b88/t8y2/motty\" referrerpolicy=\"no-referrer\"><br>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.<br><br>Language: Go<br>Stars: 7207<br>Forks: 651",
+      "contentSnippet": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.\nLanguage: Go\nStars: 7207\nForks: 651",
+      "creator": "t8y2",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f5255960adccaeeea3519e74788f744c6c9ef60c549226a6c6547f48e26b34b8/unslothai/unsloth\" referrerpolicy=\"no-referrer\"><br>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.<br><br>Language: Python<br>Stars: 86770<br>Forks: 8145",
+      "contentSnippet": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.\nLanguage: Python\nStars: 86770\nForks: 8145",
+      "creator": "unslothai",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2027-01-02T11:29:18.040Z"
+}

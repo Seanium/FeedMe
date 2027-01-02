@@ -1,0 +1,429 @@
+{
+  "sourceUrl": "https://hnrss.org/best",
+  "title": "Hacker News: Best",
+  "description": "Hacker News RSS",
+  "link": "https://news.ycombinator.com/best",
+  "items": [
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "pubDate": "Sat, 02 Jan 2027 02:42:33 +0000",
+      "isoDate": "2027-01-02T02:42:33.000Z",
+      "content": "\n<p><a href=\"https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-brand-dead.html\" rel=\"nofollow\">https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra...</a>, <a href=\"https://archive.ph/U14RQ\" rel=\"nofollow\">https://archive.ph/U14RQ</a><p><a href=\"http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html\" rel=\"nofollow\">http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51155532\">https://news.ycombinator.com/item?id=51155532</a></p>\n<p>Points: 547</p>\n<p># Comments: 96</p>\n",
+      "contentSnippet": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra..., https://archive.ph/U14RQ\nhttp://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht...\nComments URL: https://news.ycombinator.com/item?id=51155532\nPoints: 547\n# Comments: 96",
+      "creator": "loganfrederick",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "pubDate": "Sat, 02 Jan 2027 01:59:26 +0000",
+      "isoDate": "2027-01-02T01:59:26.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.petervijeh.com/projects/iran-strike\">https://www.petervijeh.com/projects/iran-strike</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51155182\">https://news.ycombinator.com/item?id=51155182</a></p>\n<p>Points: 315</p>\n<p># Comments: 171</p>\n",
+      "contentSnippet": "Article URL: https://www.petervijeh.com/projects/iran-strike\nComments URL: https://news.ycombinator.com/item?id=51155182\nPoints: 315\n# Comments: 171",
+      "creator": "p-s-v",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "pubDate": "Fri, 01 Jan 2027 18:48:35 +0000",
+      "isoDate": "2027-01-01T18:48:35.000Z",
+      "content": "\n<p>I've been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51150413\">https://news.ycombinator.com/item?id=51150413</a></p>\n<p>Points: 397</p>\n<p># Comments: 103</p>\n",
+      "contentSnippet": "I've been using Travis CI for a while now. Yesterday I got this notification:\nDear Customer,\nFirst, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.\nThe competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.\nThe Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.\nComments URL: https://news.ycombinator.com/item?id=51150413\nPoints: 397\n# Comments: 103",
+      "creator": "smsm42",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "link": "https://twitter.com/Senerman/status/2138786177440219534",
+      "pubDate": "Fri, 01 Jan 2027 17:37:41 +0000",
+      "isoDate": "2027-01-01T17:37:41.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/Senerman/status/2138786177440219534\">https://twitter.com/Senerman/status/2138786177440219534</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51149357\">https://news.ycombinator.com/item?id=51149357</a></p>\n<p>Points: 312</p>\n<p># Comments: 98</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/Senerman/status/2138786177440219534\nComments URL: https://news.ycombinator.com/item?id=51149357\nPoints: 312\n# Comments: 98",
+      "creator": "xqcgrek2",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "pubDate": "Fri, 01 Jan 2027 17:06:58 +0000",
+      "isoDate": "2027-01-01T17:06:58.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://microsoft.github.io/TRELLIS.3/\">https://microsoft.github.io/TRELLIS.3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148915\">https://news.ycombinator.com/item?id=51148915</a></p>\n<p>Points: 805</p>\n<p># Comments: 253</p>\n",
+      "contentSnippet": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 805\n# Comments: 253",
+      "creator": "lasajar",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "pubDate": "Fri, 01 Jan 2027 15:43:02 +0000",
+      "isoDate": "2027-01-01T15:43:02.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/\">https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51147917\">https://news.ycombinator.com/item?id=51147917</a></p>\n<p>Points: 616</p>\n<p># Comments: 534</p>\n",
+      "contentSnippet": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/\nComments URL: https://news.ycombinator.com/item?id=51147917\nPoints: 616\n# Comments: 534",
+      "creator": "lokicik",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "pubDate": "Fri, 01 Jan 2027 15:42:20 +0000",
+      "isoDate": "2027-01-01T15:42:20.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://timjansen.id/p/feed/post/21\">https://timjansen.id/p/feed/post/21</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51147905\">https://news.ycombinator.com/item?id=51147905</a></p>\n<p>Points: 396</p>\n<p># Comments: 232</p>\n",
+      "contentSnippet": "Article URL: https://timjansen.id/p/feed/post/21\nComments URL: https://news.ycombinator.com/item?id=51147905\nPoints: 396\n# Comments: 232",
+      "creator": "tjansen",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "pubDate": "Fri, 01 Jan 2027 15:04:49 +0000",
+      "isoDate": "2027-01-01T15:04:49.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\">https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51147543\">https://news.ycombinator.com/item?id=51147543</a></p>\n<p>Points: 456</p>\n<p># Comments: 401</p>\n",
+      "contentSnippet": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nComments URL: https://news.ycombinator.com/item?id=51147543\nPoints: 456\n# Comments: 401",
+      "creator": "kordlessagain",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "pubDate": "Fri, 01 Jan 2027 14:12:19 +0000",
+      "isoDate": "2027-01-01T14:12:19.000Z",
+      "content": "\n<p>If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.<p>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.<p>With all of that in mind, what tools and models are you using to avoid vendor lock in?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51147014\">https://news.ycombinator.com/item?id=51147014</a></p>\n<p>Points: 567</p>\n<p># Comments: 499</p>\n",
+      "contentSnippet": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.\nFurthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.\nWith all of that in mind, what tools and models are you using to avoid vendor lock in?\nComments URL: https://news.ycombinator.com/item?id=51147014\nPoints: 567\n# Comments: 499",
+      "creator": "newswangerd",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "pubDate": "Fri, 01 Jan 2027 13:04:49 +0000",
+      "isoDate": "2027-01-01T13:04:49.000Z",
+      "content": "\n<p>Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51146328\">https://news.ycombinator.com/item?id=51146328</a></p>\n<p>Points: 561</p>\n<p># Comments: 1098</p>\n",
+      "contentSnippet": "Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779\nComments URL: https://news.ycombinator.com/item?id=51146328\nPoints: 561\n# Comments: 1098",
+      "creator": "DGAP",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "pubDate": "Fri, 01 Jan 2027 12:46:10 +0000",
+      "isoDate": "2027-01-01T12:46:10.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51146184\">https://news.ycombinator.com/item?id=51146184</a></p>\n<p>Points: 972</p>\n<p># Comments: 214</p>\n",
+      "contentSnippet": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/\nComments URL: https://news.ycombinator.com/item?id=51146184\nPoints: 972\n# Comments: 214",
+      "creator": "michalc",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "pubDate": "Fri, 01 Jan 2027 12:02:37 +0000",
+      "isoDate": "2027-01-01T12:02:37.000Z",
+      "content": "\n<p>I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one\".<p>I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem.<p>See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account<p>> \"It's not possible to change the email address associated with your Claude account at this time.\"</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51145835\">https://news.ycombinator.com/item?id=51145835</a></p>\n<p>Points: 426</p>\n<p># Comments: 290</p>\n",
+      "contentSnippet": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one\".\nI cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem.\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account\n> \"It's not possible to change the email address associated with your Claude account at this time.\"\nComments URL: https://news.ycombinator.com/item?id=51145835\nPoints: 426\n# Comments: 290",
+      "creator": "azalemeth",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "pubDate": "Fri, 01 Jan 2027 08:13:18 +0000",
+      "isoDate": "2027-01-01T08:13:18.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home\">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51144190\">https://news.ycombinator.com/item?id=51144190</a></p>\n<p>Points: 353</p>\n<p># Comments: 119</p>\n",
+      "contentSnippet": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home\nComments URL: https://news.ycombinator.com/item?id=51144190\nPoints: 353\n# Comments: 119",
+      "creator": "felineflock",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "pubDate": "Fri, 01 Jan 2027 07:21:10 +0000",
+      "isoDate": "2027-01-01T07:21:10.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/openai/codex/issues/71902\">https://github.com/openai/codex/issues/71902</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51143884\">https://news.ycombinator.com/item?id=51143884</a></p>\n<p>Points: 972</p>\n<p># Comments: 2</p>\n",
+      "contentSnippet": "Article URL: https://github.com/openai/codex/issues/71902\nComments URL: https://news.ycombinator.com/item?id=51143884\nPoints: 972\n# Comments: 2",
+      "creator": "aiunpacks",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "pubDate": "Fri, 01 Jan 2027 05:54:22 +0000",
+      "isoDate": "2027-01-01T05:54:22.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/\">https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51143406\">https://news.ycombinator.com/item?id=51143406</a></p>\n<p>Points: 616</p>\n<p># Comments: 226</p>\n",
+      "contentSnippet": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/\nComments URL: https://news.ycombinator.com/item?id=51143406\nPoints: 616\n# Comments: 226",
+      "creator": "Jimmc414",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "What do people do all day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "pubDate": "Thu, 31 Dec 2026 23:45:18 +0000",
+      "isoDate": "2026-12-31T23:45:18.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/\">https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51140369\">https://news.ycombinator.com/item?id=51140369</a></p>\n<p>Points: 367</p>\n<p># Comments: 345</p>\n",
+      "contentSnippet": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/\nComments URL: https://news.ycombinator.com/item?id=51140369\nPoints: 367\n# Comments: 345",
+      "creator": "todsacerdoti",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "pubDate": "Thu, 31 Dec 2026 22:33:02 +0000",
+      "isoDate": "2026-12-31T22:33:02.000Z",
+      "content": "\n<p>Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I'll switch to codex.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139671\">https://news.ycombinator.com/item?id=51139671</a></p>\n<p>Points: 896</p>\n<p># Comments: 652</p>\n",
+      "contentSnippet": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.\nI removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.\nI didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6\nPretty much untrustable now... Maybe I'll switch to codex.\nComments URL: https://news.ycombinator.com/item?id=51139671\nPoints: 896\n# Comments: 652",
+      "creator": "matt3210",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "pubDate": "Thu, 31 Dec 2026 22:05:00 +0000",
+      "isoDate": "2026-12-31T22:05:00.000Z",
+      "content": "\n<p>OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I <i>really</i> liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.<p>Astra is currently ... <i>OK</i>, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139409\">https://news.ycombinator.com/item?id=51139409</a></p>\n<p>Points: 544</p>\n<p># Comments: 355</p>\n",
+      "contentSnippet": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.\nAstra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?\nComments URL: https://news.ycombinator.com/item?id=51139409\nPoints: 544\n# Comments: 355",
+      "creator": "Michelangelo11",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "pubDate": "Thu, 31 Dec 2026 21:12:35 +0000",
+      "isoDate": "2026-12-31T21:12:35.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://twitter.com/thdxr/status/2138493207973376212\">https://twitter.com/thdxr/status/2138493207973376212</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138850\">https://news.ycombinator.com/item?id=51138850</a></p>\n<p>Points: 412</p>\n<p># Comments: 165</p>\n",
+      "contentSnippet": "Article URL: https://twitter.com/thdxr/status/2138493207973376212\nComments URL: https://news.ycombinator.com/item?id=51138850\nPoints: 412\n# Comments: 165",
+      "creator": "babelfish",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "pubDate": "Thu, 31 Dec 2026 20:43:39 +0000",
+      "isoDate": "2026-12-31T20:43:39.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://spacexsi.com/news/grok-5\">https://spacexsi.com/news/grok-5</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138528\">https://news.ycombinator.com/item?id=51138528</a></p>\n<p>Points: 1213</p>\n<p># Comments: 848</p>\n",
+      "contentSnippet": "Article URL: https://spacexsi.com/news/grok-5\nComments URL: https://news.ycombinator.com/item?id=51138528\nPoints: 1213\n# Comments: 848",
+      "creator": "jdoliner",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/",
+      "pubDate": "Thu, 31 Dec 2026 19:19:02 +0000",
+      "isoDate": "2026-12-31T19:19:02.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://thelastshelf.org/\">https://thelastshelf.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51137492\">https://news.ycombinator.com/item?id=51137492</a></p>\n<p>Points: 1059</p>\n<p># Comments: 236</p>\n",
+      "contentSnippet": "Article URL: https://thelastshelf.org/\nComments URL: https://news.ycombinator.com/item?id=51137492\nPoints: 1059\n# Comments: 236",
+      "creator": "rzk",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "pubDate": "Thu, 31 Dec 2026 19:00:34 +0000",
+      "isoDate": "2026-12-31T19:00:34.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic\">https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51137223\">https://news.ycombinator.com/item?id=51137223</a></p>\n<p>Points: 339</p>\n<p># Comments: 177</p>\n",
+      "contentSnippet": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic\nComments URL: https://news.ycombinator.com/item?id=51137223\nPoints: 339\n# Comments: 177",
+      "creator": "miohtama",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
+      "isoDate": "2026-12-31T18:35:42.000Z",
+      "content": "\n<p><a href=\"https://x.com/river_ai_inc/status/2138699338805301254\" rel=\"nofollow\">https://x.com/river_ai_inc/status/2138699338805301254</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51136885\">https://news.ycombinator.com/item?id=51136885</a></p>\n<p>Points: 1115</p>\n<p># Comments: 269</p>\n",
+      "contentSnippet": "https://x.com/river_ai_inc/status/2138699338805301254\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 1115\n# Comments: 269",
+      "creator": "jasondavies",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "link": "https://awfulaitools.com/blog",
+      "pubDate": "Thu, 31 Dec 2026 17:22:05 +0000",
+      "isoDate": "2026-12-31T17:22:05.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://awfulaitools.com/blog\">https://awfulaitools.com/blog</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51135759\">https://news.ycombinator.com/item?id=51135759</a></p>\n<p>Points: 476</p>\n<p># Comments: 245</p>\n",
+      "contentSnippet": "Article URL: https://awfulaitools.com/blog\nComments URL: https://news.ycombinator.com/item?id=51135759\nPoints: 476\n# Comments: 245",
+      "creator": "ajbt200128",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "pubDate": "Thu, 31 Dec 2026 16:22:24 +0000",
+      "isoDate": "2026-12-31T16:22:24.000Z",
+      "content": "\n<p><a href=\"https://x.com/DavidRBellamy/status/2138458339247833340\" rel=\"nofollow\">https://x.com/DavidRBellamy/status/2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><a href=\"https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\" rel=\"nofollow\">https://www.tomshardware.com/tech-industry/cyber-security/cl...</a><p><i>Chat titles and location data erroneously shared with fraud prevention provider</i>:<p><a href=\"https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\" rel=\"nofollow\">https://support.claude.com/en/articles/19350237-chat-titles-...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51134890\">https://news.ycombinator.com/item?id=51134890</a></p>\n<p>Points: 970</p>\n<p># Comments: 623</p>\n",
+      "contentSnippet": "https://x.com/DavidRBellamy/status/2138458339247833340\nClaude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:\nhttps://www.tomshardware.com/tech-industry/cyber-security/cl...\nChat titles and location data erroneously shared with fraud prevention provider:\nhttps://support.claude.com/en/articles/19350237-chat-titles-...\nComments URL: https://news.ycombinator.com/item?id=51134890\nPoints: 970\n# Comments: 623",
+      "creator": "saaaaaam",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
+      "isoDate": "2026-12-31T15:01:25.000Z",
+      "content": "\n<p><a href=\"https://github.com/openai/codex/issues/71902\" rel=\"nofollow\">https://github.com/openai/codex/issues/71902</a><p><a href=\"https://x.com/thsottiaux/status/2138705110570336332\" rel=\"nofollow\">https://x.com/thsottiaux/status/2138705110570336332</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133672\">https://news.ycombinator.com/item?id=51133672</a></p>\n<p>Points: 1492</p>\n<p># Comments: 742</p>\n",
+      "contentSnippet": "https://github.com/openai/codex/issues/71902\nhttps://x.com/thsottiaux/status/2138705110570336332\nComments URL: https://news.ycombinator.com/item?id=51133672\nPoints: 1492\n# Comments: 742",
+      "creator": "ff00rr",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "pubDate": "Thu, 31 Dec 2026 14:48:13 +0000",
+      "isoDate": "2026-12-31T14:48:13.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html\">https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133483\">https://news.ycombinator.com/item?id=51133483</a></p>\n<p>Points: 443</p>\n<p># Comments: 315</p>\n",
+      "contentSnippet": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html\nComments URL: https://news.ycombinator.com/item?id=51133483\nPoints: 443\n# Comments: 315",
+      "creator": "cainxinth",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "4chan has now banned real pornography site-wide",
+      "link": "https://news.ycombinator.com/item?id=51131916",
+      "pubDate": "Thu, 31 Dec 2026 12:31:39 +0000",
+      "isoDate": "2026-12-31T12:31:39.000Z",
+      "content": "\n<p>Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\").\n2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards.\nWe will be removing all \"real\" sexually explicit content from the site. You can help by reporting such content.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131916\">https://news.ycombinator.com/item?id=51131916</a></p>\n<p>Points: 498</p>\n<p># Comments: 799</p>\n",
+      "contentSnippet": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\").\n2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards.\nWe will be removing all \"real\" sexually explicit content from the site. You can help by reporting such content.\nComments URL: https://news.ycombinator.com/item?id=51131916\nPoints: 498\n# Comments: 799",
+      "creator": "daniel_j",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "pubDate": "Thu, 31 Dec 2026 12:15:39 +0000",
+      "isoDate": "2026-12-31T12:15:39.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\">https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131787\">https://news.ycombinator.com/item?id=51131787</a></p>\n<p>Points: 363</p>\n<p># Comments: 63</p>\n",
+      "contentSnippet": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\nComments URL: https://news.ycombinator.com/item?id=51131787\nPoints: 363\n# Comments: 63",
+      "creator": "mfrw",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Tell HN: Happy New Year",
+      "link": "https://news.ycombinator.com/item?id=51130763",
+      "pubDate": "Thu, 31 Dec 2026 10:11:24 +0000",
+      "isoDate": "2026-12-31T10:11:24.000Z",
+      "content": "\n<p>from sympy import nextprime<p>print(nextprime(2017))</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130763\">https://news.ycombinator.com/item?id=51130763</a></p>\n<p>Points: 754</p>\n<p># Comments: 262</p>\n",
+      "contentSnippet": "from sympy import nextprime\nprint(nextprime(2017))\nComments URL: https://news.ycombinator.com/item?id=51130763\nPoints: 754\n# Comments: 262",
+      "creator": "pranshuchittora",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2027-01-02T11:29:01.426Z"
+}
